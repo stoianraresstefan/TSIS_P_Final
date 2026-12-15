@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# RAG-MCP embedding cache
+rag_mcp/.cache/
