@@ -45,7 +45,7 @@ Chosen on `dev`. All new: the paper does not name its models.
 | Embedder | `Qwen/Qwen3-Embedding-0.6B` |
 | Reranker | `Qwen/Qwen3-Reranker-0.6B`, depth 20 |
 | Indexed text | `{server} {name}: {description}` + `Parameters: {names}` |
-| BM25 | Lowercase, English stopwords removed |
+| BM25 | `bm25s` library; lowercase words of 2+ characters, also split on `_`; English stopwords removed. Chosen over `rank_bm25` with a custom tokenizer (dev R@5 0.48 vs 0.44) |
 | Random seed | 2505 |
 
 ## Experiments
