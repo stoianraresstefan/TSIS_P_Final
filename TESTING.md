@@ -1,103 +1,95 @@
-# Testing
+# How we tested
 
-How we test RAG-MCP on Claude.
+Each run gives the model one question and records the **first tool it calls**. The tool itself is never run. The model is told to use a tool and not to answer from memory.
 
-Source: **Paper** = taken from RAG-MCP, **Adapted** = paper idea, changed here, **New** = ours.
-
-## Data (`data/`)
-
-| File | Content | Source |
-|---|---|---|
-| `tools.json` | 525 MCP tools (69 servers): `id`, `server`, `name`, `description`, `input_schema` | Adapted (paper: mcp.so registry) |
-| `queries.csv` | 125 single-tool queries; `split` = `dev` (25) or `test` (100); `accepted` = correct tool ids, space-separated | New |
-| `tasks.json` | 90 human-written multi-tool tasks; `targets` = one list of accepted ids per needed tool | New |
-| `web_questions.csv` | 20 web-search questions; correct tool: `duckduckgo-search__duckduckgo_web_search` | Paper (same task family) |
-| `web_pools.json` | Tool ids per pool size (1, 10, 50, 100, 250, full = 496); smaller pools are subsets of larger ones | Adapted (paper: up to 11,100) |
-
-Rules:
-
-- Tune on `dev` only. Run `test` once, after settings are frozen.
-- Do not edit `accepted` after a test run.
-
-Sources: [LiveMCPBench](https://github.com/icip-cas/LiveMCPBench) (tools, tasks), [MCPBench](https://github.com/modelscope/MCPBench) (web questions). Both Apache-2.0.
+Results: [RESULTS.md](RESULTS.md)
 
 ## Methods
 
-| ID | Tools the model sees | Source |
+| Method | Tools the model sees | From the paper? |
 |---|---|---|
-| A | All tools | Paper ("Blank") |
-| B | Claude Code's built-in tool search | New |
-| C | BM25, top 5 | Adapted ("Actual Match"; paper does not specify the method) |
-| D1 | Dense retrieval, top 1 | Paper (RAG-MCP) |
-| D5 | Dense retrieval, top 5 | New |
-| E1 / E5 | Dense top 20, reranked, top 1 / 5 | New (our improvement) |
-| G / GR | `find_tools` + `call_tool` gateway, without / with reranker | Adapted (paper Figure 1) |
+| No RAG-MCP | All tools | Yes |
+| RAG-MCP, 1 tool | Best search result | Yes, the paper's method |
+| RAG-MCP, 5 tools | 5 best search results | No |
+| RAG-MCP, 1 tool + reranking | Best result after reranking | No |
+| RAG-MCP, 5 tools + reranking | 5 best results after reranking | No |
 
-Retrieval uses the raw user query, except in G/GR, where Claude writes the search query.
+- **Search** compares the meaning of the question with each tool's name, description and parameters.
+- **Reranking** uses a second model to reorder the first 20 search results.
 
-## Frozen settings
+## Tests
 
-Chosen on `dev`. All new: the paper uses qwen-max-0125 as the main model and DeepSeek-v3 as the evaluator, and does not name its exact retriever.
-
-| Setting | Value |
-|---|---|
-| Models tested | `claude-haiku-5-5`, `claude-sonnet-5-5`, `claude-opus-5-5`, effort `medium` |
-| Embedder | `Qwen/Qwen3-Embedding-0.6B` |
-| Reranker | `Qwen/Qwen3-Reranker-0.6B`, depth 20 |
-| Indexed text | `{server} {name}: {description}` + `Parameters: {names}` |
-| BM25 | `bm25s` library; lowercase words of 2+ characters, also split on `_`; English stopwords removed. Chosen over `rank_bm25` with a custom tokenizer (dev R@5 0.48 vs 0.44) |
-| Random seed | 2505 |
-
-## Experiments
-
-| ID | What | Size | Source |
-|---|---|---|---|
-| E0 | Retrieval only, no LLM; pool sizes 50, 100, 250, 525 | `test` + `tasks.json` | New |
-| E1 | Stress test: A, D1, D5, E1 and E5 on each pool in `web_pools.json`; A on the full pool with the target first, natural and last | 20 questions | Paper (section 4.1) |
-| E2 | Main comparison: all methods at 525 tools | 100 `test` queries | Adapted (paper Table 1) |
-| E3 | Gateway G vs GR | 100 `test` queries | New |
-| E4 | Error labels for every failed run | E2 + E3 | New |
-
-## Metrics
-
-### Retrieval (E0) — all new
-
-| Metric | Definition |
-|---|---|
-| recall@k | Share of targets with an accepted tool in the top k (k = 1, 3, 5, 10, 20) |
-| MRR | 1 / rank of the first hit |
-| nDCG@5 | Hits in the top 5, discounted by rank |
-| Latency | Seconds per query |
-
-### Model runs (E1–E3)
-
-One run = one query → Claude's **first tool call**. The run stops there.
-
-| Metric | Definition | Source |
+| Test | Questions | Tools |
 |---|---|---|
-| Accuracy | First tool called is in `accepted` (search tools do not count) | Adapted (paper: LLM judge) |
-| Prompt tokens | Input tokens of the selecting request, and the total over all requests | Paper |
-| Completion tokens | Output tokens, total | Paper |
-| Valid arguments | Arguments pass the tool's `input_schema` (JSON Schema 2020-12) | New |
-| No call | Claude answered without calling a tool | New |
-| Turns | Requests until the first tool call | New |
-| Latency | Model time and retrieval time, in seconds | New |
+| Main test | 100 requests, each needing one specific tool | 525 |
+| Stress test | 20 web questions that do not say they need a web search | 1, 10, 50, 100, 250 and 496 |
 
-### Error labels (E4) — all new
+In the stress test, web search is the only correct tool. Similar tools, such as Wikipedia, are left out. With 496 tools shown, we also moved it to the start and end of the list: accuracy stayed at 100%.
 
-| Label | Meaning |
+## Models
+
+| Role | Ours | Paper |
+|---|---|---|
+| Picks the tool | `claude-sonnet-5-5`, effort `medium` | qwen-max-0125 |
+| Search | `Qwen/Qwen3-Embedding-0.6B` | Not named exactly |
+| Reranking | `Qwen/Qwen3-Reranker-0.6B` | None |
+| Judges the answer | None, we compare with a list of correct tools | DeepSeek-v3 |
+
+## Measures
+
+| Measure | Meaning |
 |---|---|
-| not retrieved | No accepted tool was shown to Claude |
-| wrong choice | An accepted tool was shown, but a different tool was called |
-| invalid arguments | Right tool, arguments fail the schema |
-| no call | No tool called |
+| Accuracy | Share of questions where the first tool called is correct |
+| Prompt tokens | Size of the input sent to the model |
+| Time | Search time plus model time |
+| Cost | What the run would cost through the Claude API |
+| 95% interval | Range that likely holds the true accuracy (Wilson) |
+| Significance | Exact McNemar test on the same questions, Holm-corrected |
 
-## Statistics — all new
+## Data
 
-The paper reports no uncertainty.
+| File in `data/` | Content | Source |
+|---|---|---|
+| `tools.json` | 525 tools from 69 MCP servers | [LiveMCPBench](https://github.com/icip-cas/LiveMCPBench) |
+| `queries.csv` | 125 requests: 100 for the main test (`test`), 25 for choosing settings (`dev`). `accepted` lists the correct tools | Ours |
+| `web_questions.csv` | 20 stress test questions | [MCPBench](https://github.com/modelscope/MCPBench) |
+| `web_pools.json` | Tools in each stress test size | Ours |
+| `tasks.json` | 90 tasks that need several tools, not used in the results | LiveMCPBench |
 
-| Item | Method |
+LiveMCPBench and MCPBench use the Apache-2.0 license.
+
+## Run the tests
+
+Set up [rag_mcp/](rag_mcp/README.md) first, then run in that folder:
+
+| Command | Runs |
 |---|---|
-| Accuracy interval | Wilson, 95% |
-| Primary tests, per model | D1 vs A, E1 vs D1: exact McNemar on paired queries, Holm-corrected |
-| Token differences | Paired bootstrap, 10,000 resamples |
+| `python run_tests.py main MODEL` | Main test |
+| `python run_tests.py stress MODEL` | Stress test |
+| `python run_tests.py dev MODEL` | The 25 `dev` questions |
+
+| Model | What it needs |
+|---|---|
+| Name starts with `claude`, such as `claude-sonnet-5-5` | Claude Code, installed and signed in. Uses your plan or API credit |
+| Any other | An OpenAI-compatible server. Set `OPENAI_BASE_URL` and `OPENAI_API_KEY` |
+
+| Option | Meaning |
+|---|---|
+| `--methods 1 5+rerank` | Run only some methods: `all`, `1`, `1+rerank`, `5`, `5+rerank` |
+| `--limit 5` | Use only the first 5 questions |
+| `--workers 3` | Ask the model up to 3 questions at the same time |
+
+- Results go to `results/MODEL_TEST.csv`. If a run stops, use the same command to continue.
+- Method `all` needs room for about 160,000 tokens. Some servers, such as Ollama, silently cut longer prompts, so set the context size or skip `all`.
+
+## Rules
+
+- Choose settings on the `dev` questions only.
+- Do not change the correct tools after a test run.
+
+## Not done yet
+
+- Other models, including open-source ones.
+- Keyword search, as in the paper's third method.
+- Letting the model write the search query itself.
+

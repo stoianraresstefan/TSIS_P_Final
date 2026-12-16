@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1030 1168" width="1030" height="1168" role="img" aria-labelledby="title desc">
+  <title id="title">Our RAG-MCP server in full detail</title>
+  <desc id="desc">Before any question, 525 tools are turned into vectors. The LLM asks for a tool with its own query, the server searches, reranks and returns 5 tools, the LLM picks one, the server checks the call and sends a placeholder reply, and the LLM answers the user.</desc>
+  <style>
+    .background { fill: #1a1a19; stroke: #3a3a37 }
+    .gray { fill: #444441; stroke: #888780 }
+    .teal { fill: #085041; stroke: #1d9e75 }
+    .purple { fill: #3c3489; stroke: #7f77dd }
+    .optional { stroke-dasharray: 6 4 }
+    .arrow { fill: none; stroke: #a3a29a; stroke-width: 1.5; marker-end: url(#head) }
+    .error { fill: none; stroke: #f0997b; stroke-width: 1.5; marker-end: url(#head-error) }
+    text { font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 14.5px; fill: #c2c0b6 }
+    .heading { font-size: 17px; font-weight: 600; fill: #faf9f5 }
+    .title { font-size: 17px; font-weight: 600 }
+    .gray-title { fill: #d3d1c7 }  .gray-text { fill: #b4b2a9 }
+    .teal-title { fill: #9fe1cb }  .teal-text { fill: #5dcaa5 }
+    .purple-title { fill: #cecbf6 }  .purple-text { fill: #afa9ec }
+    .error-text { fill: #f0997b }
+    .score { font-size: 24px; font-weight: 600; fill: #faf9f5 }
+  </style>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M2 1 L8.5 5 L2 9" fill="none" stroke="#a3a29a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="head-error" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M2 1 L8.5 5 L2 9" fill="none" stroke="#f0997b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="1029" height="1167" rx="10" class="background"/>
+  <text x="30" y="34" class="heading">Before any question</text>
+  <g>
+    <rect x="30" y="52" width="284" height="98" rx="8" class="gray"/>
+  <text x="172.0" y="87.0" class="title gray-title" text-anchor="middle">Tool list</text>
+  <text x="172.0" y="107.0" class="gray-text" text-anchor="middle">525 tools from 69 servers</text>
+  <text x="172.0" y="126.0" class="gray-text" text-anchor="middle">tools.json</text>
+  </g>
+  <g>
+    <rect x="362" y="52" width="284" height="98" rx="8" class="teal"/>
+  <text x="504.0" y="87.0" class="title teal-title" text-anchor="middle">One text per tool</text>
+  <text x="504.0" y="107.0" class="teal-text" text-anchor="middle">Server, name, description</text>
+  <text x="504.0" y="126.0" class="teal-text" text-anchor="middle">and parameter names</text>
+  </g>
+  <g>
+    <rect x="694" y="52" width="284" height="98" rx="8" class="teal"/>
+  <text x="836.0" y="87.0" class="title teal-title" text-anchor="middle">Embedding model</text>
+  <text x="836.0" y="107.0" class="teal-text" text-anchor="middle">Qwen3-Embedding-0.6B, up to 1,024</text>
+  <text x="836.0" y="126.0" class="teal-text" text-anchor="middle">tokens per tool. Vectors saved on disk</text>
+  </g>
+  <text x="30" y="194" class="heading">1. Ask</text>
+  <g>
+    <rect x="30" y="212" width="284" height="98" rx="8" class="gray"/>
+  <text x="172.0" y="256.5" class="title gray-title" text-anchor="middle">Question</text>
+  <text x="172.0" y="276.5" class="gray-text" text-anchor="middle">From the user</text>
+  </g>
+  <g>
+    <rect x="362" y="212" width="284" height="98" rx="8" class="purple"/>
+  <text x="504.0" y="247.0" class="title purple-title" text-anchor="middle">LLM</text>
+  <text x="504.0" y="267.0" class="purple-text" text-anchor="middle">Sees only find_tools and call_tool</text>
+  <text x="504.0" y="286.0" class="purple-text" text-anchor="middle">Calls find_tools with its own query</text>
+  </g>
+  <g>
+    <rect x="694" y="212" width="284" height="98" rx="8" class="teal"/>
+  <text x="836.0" y="256.5" class="title teal-title" text-anchor="middle">Check the query</text>
+  <text x="836.0" y="276.5" class="teal-text" text-anchor="middle">It must be text</text>
+  </g>
+  <path d="M744 310 V332 H504 V313" class="error"/>
+  <text x="518.0" y="351" class="error-text">Not valid: error message, try again</text>
+  <path d="M836 310 V370 H90 V431" class="arrow"/>
+  <path d="M978 101 H1004 V396 H504 V431" class="arrow"/>
+  <text x="836.0" y="414" text-anchor="middle">525 tool vectors</text>
+  <text x="120" y="416" class="heading">2. Search</text>
+  <g>
+    <rect x="30" y="434" width="284" height="98" rx="8" class="teal"/>
+  <text x="172.0" y="469.0" class="title teal-title" text-anchor="middle">Embedding model</text>
+  <text x="172.0" y="489.0" class="teal-text" text-anchor="middle">Same model, turns the query into</text>
+  <text x="172.0" y="508.0" class="teal-text" text-anchor="middle">a vector. Told to find a fitting tool</text>
+  </g>
+  <g>
+    <rect x="362" y="434" width="284" height="98" rx="8" class="teal"/>
+  <text x="504.0" y="469.0" class="title teal-title" text-anchor="middle">Compare by meaning</text>
+  <text x="504.0" y="489.0" class="teal-text" text-anchor="middle">Cosine similarity with all 525 tools</text>
+  <text x="504.0" y="508.0" class="teal-text" text-anchor="middle">Keeps the 20 best</text>
+  </g>
+  <g>
+    <rect x="694" y="434" width="284" height="98" rx="8" class="teal"/>
+  <text x="836.0" y="469.0" class="title teal-title" text-anchor="middle">Reranking model</text>
+  <text x="836.0" y="489.0" class="teal-text" text-anchor="middle">Qwen3-Reranker-0.6B reads query and</text>
+  <text x="836.0" y="508.0" class="teal-text" text-anchor="middle">tool text (512 tokens). Keeps the 5 best</text>
+  </g>
+  <path d="M836 532 V558 H90 V613" class="arrow"/>
+  <text x="120" y="598" class="heading">3. Pick</text>
+  <g>
+    <rect x="30" y="616" width="284" height="98" rx="8" class="teal optional"/>
+  <text x="172.0" y="660.5" class="title teal-title" text-anchor="middle">Log</text>
+  <text x="172.0" y="680.5" class="teal-text" text-anchor="middle">Query, tools found, time</text>
+  </g>
+  <g>
+    <rect x="362" y="616" width="284" height="98" rx="8" class="gray"/>
+  <text x="504.0" y="660.5" class="title gray-title" text-anchor="middle">5 tools, as JSON</text>
+  <text x="504.0" y="680.5" class="gray-text" text-anchor="middle">Name, description and input schema</text>
+  </g>
+  <g>
+    <rect x="694" y="616" width="284" height="98" rx="8" class="purple"/>
+  <text x="836.0" y="651.0" class="title purple-title" text-anchor="middle">LLM</text>
+  <text x="836.0" y="671.0" class="purple-text" text-anchor="middle">Picks one of the 5 tools</text>
+  <text x="836.0" y="690.0" class="purple-text" text-anchor="middle">Calls call_tool with its arguments</text>
+  </g>
+  <path d="M836 714 V740 H90 V819" class="arrow"/>
+  <path d="M280 822 V788" fill="none" stroke="#f0997b" stroke-width="1.5"/>
+  <path d="M612 822 V788" fill="none" stroke="#f0997b" stroke-width="1.5"/>
+  <path d="M944 822 V788" fill="none" stroke="#f0997b" stroke-width="1.5"/>
+  <path d="M280 788 H1004 V665 H981" class="error"/>
+  <text x="504.0" y="778" class="error-text" text-anchor="middle">No: error message, try again</text>
+  <text x="120" y="804" class="heading">4. Check</text>
+  <g>
+    <rect x="30" y="822" width="284" height="98" rx="8" class="teal"/>
+  <text x="172.0" y="866.5" class="title teal-title" text-anchor="middle">Complete?</text>
+  <text x="172.0" y="886.5" class="teal-text" text-anchor="middle">Name and arguments are given</text>
+  </g>
+  <g>
+    <rect x="362" y="822" width="284" height="98" rx="8" class="teal"/>
+  <text x="504.0" y="866.5" class="title teal-title" text-anchor="middle">Known tool?</text>
+  <text x="504.0" y="886.5" class="teal-text" text-anchor="middle">The name is one of the 525 tools</text>
+  </g>
+  <g>
+    <rect x="694" y="822" width="284" height="98" rx="8" class="teal"/>
+  <text x="836.0" y="857.0" class="title teal-title" text-anchor="middle">Valid arguments?</text>
+  <text x="836.0" y="877.0" class="teal-text" text-anchor="middle">They match the tool's input schema</text>
+  <text x="836.0" y="896.0" class="teal-text" text-anchor="middle">Errors here are logged too</text>
+  </g>
+  <text x="336" y="863.0" text-anchor="middle">yes</text>
+  <text x="668" y="863.0" text-anchor="middle">yes</text>
+  <path d="M836 920 V946 H90 V1001" class="arrow"/>
+  <text x="846.0" y="940">yes</text>
+  <text x="120" y="986" class="heading">5. Answer</text>
+  <g>
+    <rect x="30" y="1004" width="284" height="98" rx="8" class="teal optional"/>
+  <text x="172.0" y="1048.5" class="title teal-title" text-anchor="middle">Log</text>
+  <text x="172.0" y="1068.5" class="teal-text" text-anchor="middle">Tool and arguments</text>
+  </g>
+  <g>
+    <rect x="362" y="1004" width="284" height="98" rx="8" class="teal"/>
+  <text x="504.0" y="1039.0" class="title teal-title" text-anchor="middle">Placeholder reply</text>
+  <text x="504.0" y="1059.0" class="teal-text" text-anchor="middle">Says the call was recorded</text>
+  <text x="504.0" y="1078.0" class="teal-text" text-anchor="middle">The tool is never run</text>
+  </g>
+  <g>
+    <rect x="694" y="1004" width="284" height="98" rx="8" class="purple"/>
+  <text x="836.0" y="1048.5" class="title purple-title" text-anchor="middle">LLM</text>
+  <text x="836.0" y="1068.5" class="purple-text" text-anchor="middle">Writes the answer for the user</text>
+  </g>
+  <path d="M314 101 H359" class="arrow"/>
+  <path d="M646 101 H691" class="arrow"/>
+  <path d="M314 261 H359" class="arrow"/>
+  <path d="M646 261 H691" class="arrow"/>
+  <path d="M314 483 H359" class="arrow"/>
+  <path d="M646 483 H691" class="arrow"/>
+  <path d="M314 665 H359" class="arrow"/>
+  <path d="M646 665 H691" class="arrow"/>
+  <path d="M314 871 H359" class="arrow"/>
+  <path d="M646 871 H691" class="arrow"/>
+  <path d="M314 1053 H359" class="arrow"/>
+  <path d="M646 1053 H691" class="arrow"/>
+  <rect x="200" y="1134" width="12" height="12" rx="3" fill="#1d9e75"/>
+  <text x="220" y="1145">Our server</text>
+  <rect x="322" y="1134" width="12" height="12" rx="3" fill="#7f77dd"/>
+  <text x="342" y="1145">LLM</text>
+  <rect x="402" y="1134" width="12" height="12" rx="3" fill="#888780"/>
+  <text x="422" y="1145">Input and data</text>
+  <path d="M542 1140 h24" fill="none" stroke="#a3a29a" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="574" y="1145">Only with --log</text>
+  <path d="M700 1140 h24" class="error"/>
+  <text x="732" y="1145">Error</text>
+</svg>

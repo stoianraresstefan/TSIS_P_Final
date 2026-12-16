@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 958 520" width="958" height="520" role="img" aria-labelledby="title desc">
+  <title id="title">How our RAG-MCP server works</title>
+  <desc id="desc">The LLM writes a search query. Our server finds the 20 best of 525 tools by meaning, reranks them and returns 5. The LLM picks one, the server checks the call and replies, and the LLM answers the user.</desc>
+  <style>
+    .background { fill: #1a1a19; stroke: #3a3a37 }
+    .gray { fill: #444441; stroke: #888780 }
+    .teal { fill: #085041; stroke: #1d9e75 }
+    .purple { fill: #3c3489; stroke: #7f77dd }
+    .optional { stroke-dasharray: 6 4 }
+    .arrow { fill: none; stroke: #a3a29a; stroke-width: 1.5; marker-end: url(#head) }
+    .error { fill: none; stroke: #f0997b; stroke-width: 1.5; marker-end: url(#head-error) }
+    text { font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 14px; fill: #c2c0b6 }
+    .heading { font-size: 16px; font-weight: 600; fill: #faf9f5 }
+    .title { font-size: 16px; font-weight: 600 }
+    .gray-title { fill: #d3d1c7 }  .gray-text { fill: #b4b2a9 }
+    .teal-title { fill: #9fe1cb }  .teal-text { fill: #5dcaa5 }
+    .purple-title { fill: #cecbf6 }  .purple-text { fill: #afa9ec }
+    .error-text { fill: #f0997b }
+    .score { font-size: 24px; font-weight: 600; fill: #faf9f5 }
+  </style>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M2 1 L8.5 5 L2 9" fill="none" stroke="#a3a29a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="head-error" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M2 1 L8.5 5 L2 9" fill="none" stroke="#f0997b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="957" height="519" rx="10" class="background"/>
+  <text x="30" y="36" class="heading">Prepared once</text>
+  <g>
+    <rect x="30" y="54" width="196" height="76" rx="8" class="gray"/>
+  <text x="128.0" y="87.5" class="title gray-title" text-anchor="middle">Tool list</text>
+  <text x="128.0" y="107.5" class="gray-text" text-anchor="middle">525 tools</text>
+  </g>
+  <g>
+    <rect x="264" y="54" width="196" height="76" rx="8" class="teal"/>
+  <text x="362.0" y="87.5" class="title teal-title" text-anchor="middle">Embedding model</text>
+  <text x="362.0" y="107.5" class="teal-text" text-anchor="middle">Turns tools into vectors</text>
+  </g>
+  <g>
+    <rect x="498" y="54" width="196" height="76" rx="8" class="teal"/>
+  <text x="596.0" y="87.5" class="title teal-title" text-anchor="middle">Tool vectors</text>
+  <text x="596.0" y="107.5" class="teal-text" text-anchor="middle">Saved on disk</text>
+  </g>
+  <path d="M226 92 H261" class="arrow"/>
+  <path d="M460 92 H495" class="arrow"/>
+  <text x="30" y="186" class="heading">Find the tools</text>
+  <g>
+    <rect x="30" y="204" width="196" height="76" rx="8" class="gray"/>
+  <text x="128.0" y="237.5" class="title gray-title" text-anchor="middle">Question</text>
+  <text x="128.0" y="257.5" class="gray-text" text-anchor="middle">From the user</text>
+  </g>
+  <g>
+    <rect x="264" y="204" width="196" height="76" rx="8" class="purple"/>
+  <text x="362.0" y="237.5" class="title purple-title" text-anchor="middle">1. LLM</text>
+  <text x="362.0" y="257.5" class="purple-text" text-anchor="middle">Writes a search query</text>
+  </g>
+  <g>
+    <rect x="498" y="204" width="196" height="76" rx="8" class="teal"/>
+  <text x="596.0" y="237.5" class="title teal-title" text-anchor="middle">2. Search by meaning</text>
+  <text x="596.0" y="257.5" class="teal-text" text-anchor="middle">Keeps the 20 best</text>
+  </g>
+  <g>
+    <rect x="732" y="204" width="196" height="76" rx="8" class="teal"/>
+  <text x="830.0" y="237.5" class="title teal-title" text-anchor="middle">3. Rerank</text>
+  <text x="830.0" y="257.5" class="teal-text" text-anchor="middle">Keeps the 5 best</text>
+  </g>
+  <path d="M226 242 H261" class="arrow"/>
+  <path d="M460 242 H495" class="arrow"/>
+  <path d="M694 242 H729" class="arrow"/>
+  <path d="M596 130 V201" class="arrow"/>
+  <path d="M830 280 V310 H196 V371" class="arrow"/>
+  <text x="479" y="330" text-anchor="middle">5 tools</text>
+  <text x="30" y="356" class="heading">Call the tool</text>
+  <g>
+    <rect x="30" y="374" width="196" height="76" rx="8" class="purple"/>
+  <text x="128.0" y="407.5" class="title purple-title" text-anchor="middle">4. LLM</text>
+  <text x="128.0" y="427.5" class="purple-text" text-anchor="middle">Picks one of the 5 tools</text>
+  </g>
+  <g>
+    <rect x="264" y="374" width="196" height="76" rx="8" class="teal"/>
+  <text x="362.0" y="407.5" class="title teal-title" text-anchor="middle">5. Check the call</text>
+  <text x="362.0" y="427.5" class="teal-text" text-anchor="middle">Right name and input?</text>
+  </g>
+  <g>
+    <rect x="498" y="374" width="196" height="76" rx="8" class="teal"/>
+  <text x="596.0" y="407.5" class="title teal-title" text-anchor="middle">6. Reply</text>
+  <text x="596.0" y="427.5" class="teal-text" text-anchor="middle">The tool is never run</text>
+  </g>
+  <g>
+    <rect x="732" y="374" width="196" height="76" rx="8" class="purple"/>
+  <text x="830.0" y="407.5" class="title purple-title" text-anchor="middle">7. LLM</text>
+  <text x="830.0" y="427.5" class="purple-text" text-anchor="middle">Answers the user</text>
+  </g>
+  <path d="M226 412 H261" class="arrow"/>
+  <path d="M460 412 H495" class="arrow"/>
+  <path d="M694 412 H729" class="arrow"/>
+  <path d="M362 450 V476 H128 V453" class="error"/>
+  <text x="245" y="495" class="error-text" text-anchor="middle">Wrong: try again</text>
+  <rect x="498" y="485" width="12" height="12" rx="3" fill="#1d9e75"/>
+  <text x="518" y="496">Our server</text>
+  <rect x="618" y="485" width="12" height="12" rx="3" fill="#7f77dd"/>
+  <text x="638" y="496">LLM</text>
+  <rect x="698" y="485" width="12" height="12" rx="3" fill="#888780"/>
+  <text x="718" y="496">Input</text>
+</svg>
