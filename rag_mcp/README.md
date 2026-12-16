@@ -1,17 +1,17 @@
 # RAG-MCP server
 
-Local MCP server over the 525 tools in `../data/tools.json`. Calls are checked against the tool's schema and logged, never run. Works with any model.
+A local MCP server that lets a model search 525 tools instead of seeing them all. Works with any model. It checks and logs tool calls but never runs them.
 
-| File | Does |
+| File | Content |
 |---|---|
-| `server.py` | The MCP server |
-| `retrieval.py` | Tool search: BM25, dense, reranker |
-| `chat.py` | Connects an OpenAI-compatible model (Ollama, vLLM, LM Studio) to the server |
+| `server.py` | MCP server |
+| `retrieval.py` | Tool search |
+| `chat.py` | Connects a model with an OpenAI-compatible API (Ollama, vLLM, LM Studio) |
 | `tests/` | Tests |
 
 ## Setup
 
-Python 3.10 or newer. Run from `rag_mcp/`, in its own virtual environment:
+Needs Python 3.10 or newer. Run in `rag_mcp/`:
 
 ```
 python -m venv .venv
@@ -21,36 +21,36 @@ python -m venv .venv
 
 On Windows, use `.venv\Scripts\` instead of `.venv/bin/`.
 
-`Qwen/Qwen3-Embedding-0.6B` and `Qwen/Qwen3-Reranker-0.6B` (2.4 GB) download from Hugging Face on the first search. `--method bm25` needs neither.
+The first search downloads two models from Hugging Face (2.4 GB). `--method bm25` needs neither.
 
 ## Use
 
 | Client | How |
 |---|---|
-| Open-source model | Set `OPENAI_BASE_URL` (Ollama: `http://localhost:11434/v1`) and `OPENAI_API_KEY` (any text), then `python chat.py MODEL "QUESTION"` |
-| Any MCP client, stdio | Command: `<path>/.venv/bin/python <path>/server.py` |
-| Any MCP client, HTTP | `python server.py --port 8765`, then connect to `http://127.0.0.1:8765/mcp` |
+| Open-source model | Set `OPENAI_BASE_URL` (Ollama: `http://localhost:11434/v1`) and `OPENAI_API_KEY` (any text), then run `python chat.py MODEL "QUESTION"` |
 | Claude Code | `claude mcp add rag-mcp -- <path>/.venv/bin/python <path>/server.py` |
-| Python, search only | `Retriever(load_tools()).search(query, "dense", 1)` |
+| Other MCP client, stdio | Command: `<path>/.venv/bin/python <path>/server.py` |
+| Other MCP client, HTTP | Run `python server.py --port 8765`, then connect to `http://127.0.0.1:8765/mcp` |
 
 ## Settings
 
-`chat.py` passes these on to the server.
+`chat.py` accepts the same flags and passes them to the server.
 
-| Flag | Default | Values |
+| Flag | Default | Meaning |
 |---|---|---|
-| `--mode` | `gateway` | `gateway`: the model sees only `find_tools` and `call_tool` (RAG-MCP). `catalog`: it sees every tool (baseline) |
-| `--tools` | all | JSON file `{exposed name: tool id}` that limits the tools |
-| `--method` | `dense+rerank` | `bm25`, `dense`, `bm25+rerank`, `dense+rerank` |
-| `--k` | `5` | Tools returned by `find_tools` |
-| `--log` | none | JSONL file of searches and calls |
-| `--port` | none | Serve over HTTP instead of stdio |
+| `--mode` | `gateway` | `gateway`: the model searches for tools. `catalog`: it sees every tool |
+| `--method` | `dense+rerank` | `bm25`: search by keywords. `dense`: search by meaning. Add `+rerank` to reorder the results with a second model |
+| `--k` | `5` | Number of tools a search returns |
+| `--tools` | all | JSON file `{shown name: tool id}` that limits the tools |
+| `--log` | none | File that records searches and calls |
+| `--port` | none | Use HTTP on this port instead of stdio |
 
 ## Speed
 
-| Case | Note |
+| Case | Time |
 |---|---|
-| First dense search | Embeds all tools once: about 4 minutes on CPU, then cached in `.cache/`. Run one search before connecting a client with a short timeout |
-| Later searches, CPU | `dense` under 1 second, `dense+rerank` about 20 seconds |
-| GPU | Used if torch sees one. On Windows, `pip` installs CPU-only torch; get the CUDA build from pytorch.org |
-| GPU needed for the LLM | Set `CUDA_VISIBLE_DEVICES=-1` to keep the search models off it |
+| First `dense` search on a CPU | About 4 minutes, then cached. Run one search before connecting a client |
+| Later searches on a CPU | `dense`: under 1 second. `dense+rerank`: about 20 seconds |
+
+- A GPU is used if PyTorch finds one. On Windows, install the CUDA build from [pytorch.org](https://pytorch.org).
+- To keep the GPU free for your model, set `CUDA_VISIBLE_DEVICES=-1`.
