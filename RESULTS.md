@@ -5,6 +5,7 @@
 | Does the paper's method help Sonnet 5.5? | No. Accuracy drops from 98% to 63% |
 | Does showing 5 tools instead of 1 help? | Yes. Accuracy rises to 92% |
 | Does reranking help? | Yes with 1 tool. Unclear with 5 |
+| Does it hold up with more tools? | Not when the question gives no hint about the tool |
 | What does RAG-MCP save? | 98–99% of prompt tokens |
 
 **RAG-MCP** shows the model only the tools a search finds. **Reranking** adds a second model that reorders the search results.
@@ -42,21 +43,32 @@ The search often puts a similar tool first, such as `git_checkout` instead of `g
 
 ![The right tool is first in 63% of searches, or 76% with reranking, and in the top 5 in 92% or 97%](results/search.png)
 
+## Stress test
+
+Harder questions, such as "Who is the NHL's chief legal officer?". They need web search but do not say so.
+
+![With 496 tools: 100% with all tools shown, 40% with 5 tools and reranking, 15% or less with the other methods](results/stress.png)
+
+- **5 tools + reranking is the best RAG-MCP version**, but it weakens above 100 tools.
+- **Reason:** the reranker only sees the first 20 search results, and the right tool is often not among them.
+
 ## Setup
 
 | Item | Value |
 |---|---|
 | Model | `claude-sonnet-5-5`, effort `medium` |
-| Test | 100 queries, 525 tools, one run per method |
+| Main test | 100 queries, 525 tools, one run per method |
+| Stress test | 20 web questions from the paper's benchmark, 10 to 496 tools, web search as the only correct tool |
 | Correct | The first tool called is an accepted one |
 | Significance | Exact McNemar test, Holm-corrected, p < 0.05 |
-| Files | [runs.csv](results/runs.csv), [plots.py](results/plots.py), [TESTING.md](TESTING.md) |
+| Files | [runs.csv](results/runs.csv), [stress_runs.csv](results/stress_runs.csv), [plots.py](results/plots.py), [TESTING.md](TESTING.md) |
 
 ## Limits
 
 - The paper used another model, other tasks and probably far fewer tools.
-- RAG-MCP may do better with more than 525 tools.
-- The 5-tool comparisons were chosen after seeing the 1-tool results.
+- We did not test more than 525 tools; the paper goes up to 11,100.
+- The stress test is small: each question is worth 5 points.
+- In both tests, the 5-tool comparisons were chosen after seeing the 1-tool results.
 - An LLM drafted the queries; we checked them by hand.
 - We measured only the choice of tool, not the final answer.
 

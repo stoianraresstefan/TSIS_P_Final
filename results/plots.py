@@ -1,4 +1,6 @@
-"""Draws the plots in RESULTS.md from runs.csv. Needs pandas, matplotlib and scipy. Run: python results/plots.py
+"""Draws the plots in RESULTS.md from runs.csv and stress_runs.csv.
+
+Needs pandas, matplotlib and scipy. Run: python results/plots.py
 
 Each plot makes one point, stated in its headline. The headlines are written for this data: check them if it changes.
 """
@@ -155,6 +157,30 @@ def plot_search(runs: pd.DataFrame):
          "Queries where the right tool is among the top search results. Vertical axis starts at 50%.")
 
 
+def plot_stress():
+    runs = pd.read_csv(FOLDER / "stress_runs.csv")
+    runs = runs[(runs.web_tool_position == "natural") & (runs.pool_size > 1)]
+    share = runs.pivot_table(index="pool_size", columns="method", values="correct")
+    fig, axis = plt.subplots(figsize=(9, 5.4))
+    # method, label, color, line width, label height (moved where two lines end close together)
+    for method, name, color, width, height in (
+            ("RAG-MCP, 5 tools", "5 tools", LIGHT, 2, 0.09),
+            ("RAG-MCP, 1 tool + reranking", "1 tool + reranking", LIGHT, 2, 0.17),
+            ("No RAG-MCP (all tools)", "all tools shown", GRAY, 4, 1),
+            ("RAG-MCP, 1 tool (paper's method)", "1 tool (paper)", ORANGE, 4, 0),
+            ("RAG-MCP, 5 tools + reranking", "5 tools + reranking", BLUE, 4, 0.4)):
+        values = share[method]
+        axis.plot(range(len(values)), values, color=color, linewidth=width, marker="o", markersize=width + 5)
+        axis.text(len(values) - 0.88, height, f"{values.iloc[-1]:.0%}  {name}", va="center",
+                  weight="normal" if color == LIGHT else "bold")
+    axis.set_xticks(range(len(share)), [f"{n}" for n in share.index])
+    axis.set(xlim=(-0.2, len(share) + 1.1), ylim=(-0.06, 1.06), yticks=[0, 0.5, 1], yticklabels=["0%", "50%", "100%"])
+    axis.set_xlabel("Number of tools in the pool", x=0.36, color=MUTED)
+    axis.spines[["top", "right", "bottom"]].set_visible(False)
+    save(fig, "stress", "The more tools, the more often RAG-MCP misses the right one",
+         "Right tool picked on 20 web questions that do not say which tool they need.")
+
+
 if __name__ == "__main__":
     data = load()
     plot_paper(data)
@@ -163,3 +189,4 @@ if __name__ == "__main__":
     plot_time(data)
     plot_errors(data)
     plot_search(data)
+    plot_stress()

@@ -1,0 +1,581 @@
+query_id,method,pool_size,web_tool_position,correct,selected,right_tool_shown,prompt_tokens,model_s,cost_usd
+web127,No RAG-MCP (all tools),1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1394,6.956,0.0082864
+web133,No RAG-MCP (all tools),1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1416,3.735,0.0069044
+web134,No RAG-MCP (all tools),1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1363,1.997,0.0047624
+web138,No RAG-MCP (all tools),1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1358,1.635,0.0037524000000000004
+web159,No RAG-MCP (all tools),1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1384,2.845,0.0051564
+web176,No RAG-MCP (all tools),1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1355,1.248,0.0038104
+web177,No RAG-MCP (all tools),1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1377,1.942,0.0037784000000000003
+web190,No RAG-MCP (all tools),1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1365,2.418,0.0038004
+web2000,No RAG-MCP (all tools),1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1358,1.612,0.0038624
+web2009,No RAG-MCP (all tools),1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1350,2.157,0.0037804
+web2069,No RAG-MCP (all tools),1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1335,1.135,0.006326
+web2132,No RAG-MCP (all tools),1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1354,1.31,0.006632
+web2162,No RAG-MCP (all tools),1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1352,3.088,0.0037884
+web38,No RAG-MCP (all tools),1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1340,3.237,0.0036304
+web46,No RAG-MCP (all tools),1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1354,1.3,0.0036964
+web62,No RAG-MCP (all tools),1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1355,2.154,0.0046004
+web7,No RAG-MCP (all tools),1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1381,1.884,0.0048344
+web70,No RAG-MCP (all tools),1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1377,1.454,0.0038484
+web8,No RAG-MCP (all tools),1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1391,4.996,0.0075344
+web80,No RAG-MCP (all tools),1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1366,4.131,0.005434400000000001
+web127,"RAG-MCP, 1 tool (paper's method)",1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1394,6.335,0.0076863999999999995
+web133,"RAG-MCP, 1 tool (paper's method)",1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1413,4.053,0.0066124
+web134,"RAG-MCP, 1 tool (paper's method)",1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1362,2.123,0.0047084
+web138,"RAG-MCP, 1 tool (paper's method)",1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1356,1.086,0.0025995000000000002
+web159,"RAG-MCP, 1 tool (paper's method)",1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1383,2.764,0.0051624
+web176,"RAG-MCP, 1 tool (paper's method)",1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1356,1.167,0.0026834
+web177,"RAG-MCP, 1 tool (paper's method)",1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1379,1.101,0.0025696
+web190,"RAG-MCP, 1 tool (paper's method)",1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1365,2.516,0.0038004
+web2000,"RAG-MCP, 1 tool (paper's method)",1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1358,1.674,0.0038624
+web2009,"RAG-MCP, 1 tool (paper's method)",1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1349,2.048,0.0037764
+web2069,"RAG-MCP, 1 tool (paper's method)",1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1337,1.046,0.0025315
+web2132,"RAG-MCP, 1 tool (paper's method)",1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1355,1.309,0.006646000000000001
+web2162,"RAG-MCP, 1 tool (paper's method)",1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1352,1.203,0.0026690999999999998
+web38,"RAG-MCP, 1 tool (paper's method)",1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1340,1.262,0.0025618000000000004
+web46,"RAG-MCP, 1 tool (paper's method)",1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1355,1.323,0.0037003999999999995
+web62,"RAG-MCP, 1 tool (paper's method)",1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1356,2.288,0.0045944
+web7,"RAG-MCP, 1 tool (paper's method)",1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1379,1.76,0.0050764
+web70,"RAG-MCP, 1 tool (paper's method)",1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1379,1.888,0.0048964
+web8,"RAG-MCP, 1 tool (paper's method)",1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1390,3.378,0.0057529
+web80,"RAG-MCP, 1 tool (paper's method)",1,natural,True,duckduckgo-search__duckduckgo_web_search,True,1366,3.737,0.0048344
+web127,No RAG-MCP (all tools),10,natural,True,duckduckgo-search__duckduckgo_web_search,True,4634,4.151,0.007120399999999999
+web133,No RAG-MCP (all tools),10,natural,True,duckduckgo-search__duckduckgo_web_search,True,4655,2.682,0.0058344
+web134,No RAG-MCP (all tools),10,natural,True,duckduckgo-search__duckduckgo_web_search,True,4604,2.576,0.0057404
+web138,No RAG-MCP (all tools),10,natural,True,duckduckgo-search__duckduckgo_web_search,True,4598,1.386,0.0040764
+web159,No RAG-MCP (all tools),10,natural,True,duckduckgo-search__duckduckgo_web_search,True,4623,1.675,0.0045763999999999996
+web176,No RAG-MCP (all tools),10,natural,True,duckduckgo-search__duckduckgo_web_search,True,4596,1.338,0.0039284
+web177,No RAG-MCP (all tools),10,natural,True,duckduckgo-search__duckduckgo_web_search,True,4618,1.285,0.0041064
+web190,No RAG-MCP (all tools),10,natural,True,duckduckgo-search__duckduckgo_web_search,True,4603,1.328,0.0041164
+web2000,No RAG-MCP (all tools),10,natural,True,duckduckgo-search__duckduckgo_web_search,True,4598,1.377,0.0041864
+web2009,No RAG-MCP (all tools),10,natural,True,duckduckgo-search__duckduckgo_web_search,True,4589,1.485,0.004100400000000001
+web2069,No RAG-MCP (all tools),10,natural,True,duckduckgo-search__duckduckgo_web_search,True,4577,1.23,0.0039124
+web2132,No RAG-MCP (all tools),10,natural,True,duckduckgo-search__duckduckgo_web_search,True,4597,1.468,0.019614
+web2162,No RAG-MCP (all tools),10,natural,True,duckduckgo-search__duckduckgo_web_search,True,4593,1.479,0.0041164
+web38,No RAG-MCP (all tools),10,natural,True,duckduckgo-search__duckduckgo_web_search,True,4579,1.291,0.0039504
+web46,No RAG-MCP (all tools),10,natural,True,duckduckgo-search__duckduckgo_web_search,True,4595,2.467,0.0057744
+web62,No RAG-MCP (all tools),10,natural,True,duckduckgo-search__duckduckgo_web_search,True,4597,1.819,0.0049624000000000005
+web7,No RAG-MCP (all tools),10,natural,True,duckduckgo-search__duckduckgo_web_search,True,4619,4.258,0.0057704
+web70,No RAG-MCP (all tools),10,natural,True,duckduckgo-search__duckduckgo_web_search,True,4619,1.377,0.0042204
+web8,No RAG-MCP (all tools),10,natural,True,duckduckgo-search__duckduckgo_web_search,True,4632,3.145,0.0067124
+web80,No RAG-MCP (all tools),10,natural,True,duckduckgo-search__duckduckgo_web_search,True,4605,2.185,0.005394400000000001
+web127,"RAG-MCP, 1 tool (paper's method)",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,1394,4.679,0.0069232999999999986
+web133,"RAG-MCP, 1 tool (paper's method)",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,1415,2.957,0.0062293
+web134,"RAG-MCP, 1 tool (paper's method)",10,natural,False,basic-memory__search_notes,False,1446,1.582,0.0040646
+web138,"RAG-MCP, 1 tool (paper's method)",10,natural,False,,False,1131,4.317,0.006620000000000001
+web159,"RAG-MCP, 1 tool (paper's method)",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,1383,1.746,0.0038821999999999997
+web176,"RAG-MCP, 1 tool (paper's method)",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,1357,1.755,0.0026874
+web177,"RAG-MCP, 1 tool (paper's method)",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,1378,1.066,0.0025656000000000003
+web190,"RAG-MCP, 1 tool (paper's method)",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,1364,1.219,0.0026342
+web2000,"RAG-MCP, 1 tool (paper's method)",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,1357,1.189,0.0027457000000000002
+web2009,"RAG-MCP, 1 tool (paper's method)",10,natural,False,,False,1120,4.063,0.006226000000000001
+web2069,"RAG-MCP, 1 tool (paper's method)",10,natural,False,,False,1110,1.99,0.006056000000000001
+web2132,"RAG-MCP, 1 tool (paper's method)",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,1354,1.255,0.0027754
+web2162,"RAG-MCP, 1 tool (paper's method)",10,natural,False,basic-memory__search_notes,False,1434,1.54,0.006541999999999999
+web38,"RAG-MCP, 1 tool (paper's method)",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,1340,1.338,0.0025618000000000004
+web46,"RAG-MCP, 1 tool (paper's method)",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,1354,2.14,0.0040732
+web62,"RAG-MCP, 1 tool (paper's method)",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,1358,1.63,0.0034475000000000005
+web7,"RAG-MCP, 1 tool (paper's method)",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,1381,1.947,0.0036858999999999998
+web70,"RAG-MCP, 1 tool (paper's method)",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,1377,1.182,0.0028076999999999998
+web8,"RAG-MCP, 1 tool (paper's method)",10,natural,False,,False,1162,4.657,0.008893999999999999
+web80,"RAG-MCP, 1 tool (paper's method)",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,1365,1.933,0.0039743
+web127,"RAG-MCP, 1 tool + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,1395,4.537,0.011005999999999998
+web133,"RAG-MCP, 1 tool + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,1415,4.825,0.006960399999999999
+web134,"RAG-MCP, 1 tool + reranking",10,natural,False,basic-memory__search_notes,False,1445,1.273,0.0035106
+web138,"RAG-MCP, 1 tool + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,1357,1.123,0.0037484
+web159,"RAG-MCP, 1 tool + reranking",10,natural,False,basic-memory__search_notes,False,1464,1.887,0.0040566
+web176,"RAG-MCP, 1 tool + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,1356,1.16,0.0038144
+web177,"RAG-MCP, 1 tool + reranking",10,natural,False,basic-memory__search_notes,False,1458,1.426,0.0034726
+web190,"RAG-MCP, 1 tool + reranking",10,natural,False,basic-memory__search_notes,False,1445,1.503,0.0035006
+web2000,"RAG-MCP, 1 tool + reranking",10,natural,False,basic-memory__search_notes,False,1441,1.583,0.0034646
+web2009,"RAG-MCP, 1 tool + reranking",10,natural,False,basic-memory__search_notes,False,1430,1.308,0.0034706
+web2069,"RAG-MCP, 1 tool + reranking",10,natural,False,basic-memory__search_notes,False,1418,1.41,0.0032926
+web2132,"RAG-MCP, 1 tool + reranking",10,natural,False,basic-memory__search_notes,False,1439,1.576,0.006532
+web2162,"RAG-MCP, 1 tool + reranking",10,natural,False,basic-memory__search_notes,False,1434,1.596,0.0034766
+web38,"RAG-MCP, 1 tool + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,1338,1.22,0.0036224
+web46,"RAG-MCP, 1 tool + reranking",10,natural,False,basic-memory__search_notes,False,1435,1.524,0.0038106
+web62,"RAG-MCP, 1 tool + reranking",10,natural,False,basic-memory__search_notes,False,1439,1.81,0.004306600000000001
+web7,"RAG-MCP, 1 tool + reranking",10,natural,False,basic-memory__search_notes,False,1464,1.252,0.0035366
+web70,"RAG-MCP, 1 tool + reranking",10,natural,False,basic-memory__search_notes,False,1462,1.496,0.0034986
+web8,"RAG-MCP, 1 tool + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,1391,3.476,0.006964399999999999
+web80,"RAG-MCP, 1 tool + reranking",10,natural,False,basic-memory__search_notes,False,1446,1.94,0.0044946
+web127,"RAG-MCP, 5 tools",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,2463,4.561,0.014197999999999999
+web133,"RAG-MCP, 5 tools",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,2483,2.927,0.0070811
+web134,"RAG-MCP, 5 tools",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,2387,2.069,0.011544
+web138,"RAG-MCP, 5 tools",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,2423,1.294,0.0038411
+web159,"RAG-MCP, 5 tools",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,2451,1.902,0.0052631
+web176,"RAG-MCP, 5 tools",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3657,1.448,0.004036700000000001
+web177,"RAG-MCP, 5 tools",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,2442,1.457,0.0038771
+web190,"RAG-MCP, 5 tools",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,2431,1.381,0.0039031
+web2000,"RAG-MCP, 5 tools",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,2381,1.456,0.0039547
+web2009,"RAG-MCP, 5 tools",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3607,1.424,0.015554
+web2069,"RAG-MCP, 5 tools",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,2116,1.272,0.00945
+web2132,"RAG-MCP, 5 tools",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3832,1.492,0.016534
+web2162,"RAG-MCP, 5 tools",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3655,1.297,0.0040087000000000005
+web38,"RAG-MCP, 5 tools",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3643,1.222,0.0038607000000000003
+web46,"RAG-MCP, 5 tools",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3830,2.079,0.004950100000000001
+web62,"RAG-MCP, 5 tools",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3659,1.981,0.0048347
+web7,"RAG-MCP, 5 tools",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3684,2.357,0.0050647
+web70,"RAG-MCP, 5 tools",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3980,1.359,0.0041565000000000005
+web8,"RAG-MCP, 5 tools",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,2458,3.871,0.0074211
+web80,"RAG-MCP, 5 tools",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3666,2.277,0.0053627
+web127,"RAG-MCP, 5 tools + reranking",10,natural,False,,True,3882,7.479,0.023144
+web133,"RAG-MCP, 5 tools + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3684,3.152,0.006247300000000001
+web134,"RAG-MCP, 5 tools + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3633,2.265,0.016688
+web138,"RAG-MCP, 5 tools + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3626,1.325,0.0039753
+web159,"RAG-MCP, 5 tools + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3573,1.768,0.015778
+web176,"RAG-MCP, 5 tools + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3958,1.345,0.016968
+web177,"RAG-MCP, 5 tools + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3692,1.433,0.016044
+web190,"RAG-MCP, 5 tools + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,2397,1.527,0.010924
+web2000,"RAG-MCP, 5 tools + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3629,1.361,0.0040873
+web2009,"RAG-MCP, 5 tools + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3906,1.319,0.01675
+web2069,"RAG-MCP, 5 tools + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3815,1.205,0.0038401
+web2132,"RAG-MCP, 5 tools + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3659,1.446,0.015652
+web2162,"RAG-MCP, 5 tools + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3603,1.313,0.015528
+web38,"RAG-MCP, 5 tools + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3942,1.217,0.0036845000000000003
+web46,"RAG-MCP, 5 tools + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3954,1.573,0.0041825000000000005
+web62,"RAG-MCP, 5 tools + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3844,2.11,0.0050471000000000005
+web7,"RAG-MCP, 5 tools + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3651,2.511,0.0060152999999999995
+web70,"RAG-MCP, 5 tools + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3762,1.532,0.0041947
+web8,"RAG-MCP, 5 tools + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3705,3.03,0.0065097
+web80,"RAG-MCP, 5 tools + reranking",10,natural,True,duckduckgo-search__duckduckgo_web_search,True,3746,2.13,0.01743
+web127,No RAG-MCP (all tools),50,natural,True,duckduckgo-search__duckduckgo_web_search,True,16912,4.092,0.0089721
+web133,No RAG-MCP (all tools),50,natural,True,duckduckgo-search__duckduckgo_web_search,True,16932,4.77,0.0104221
+web134,No RAG-MCP (all tools),50,natural,True,duckduckgo-search__duckduckgo_web_search,True,16880,2.186,0.0066741000000000005
+web138,No RAG-MCP (all tools),50,natural,True,duckduckgo-search__duckduckgo_web_search,True,16874,2.559,0.0053001
+web159,No RAG-MCP (all tools),50,natural,True,duckduckgo-search__duckduckgo_web_search,True,16899,1.537,0.0058701
+web176,No RAG-MCP (all tools),50,natural,True,duckduckgo-search__duckduckgo_web_search,True,16874,1.674,0.0054101
+web177,No RAG-MCP (all tools),50,natural,True,duckduckgo-search__duckduckgo_web_search,True,16895,1.632,0.0053341
+web190,No RAG-MCP (all tools),50,natural,True,duckduckgo-search__duckduckgo_web_search,True,16881,2.406,0.0072881
+web2000,No RAG-MCP (all tools),50,natural,True,duckduckgo-search__duckduckgo_web_search,True,16876,1.299,0.0054181
+web2009,No RAG-MCP (all tools),50,natural,True,duckduckgo-search__duckduckgo_web_search,True,16865,1.304,0.0053241
+web2069,No RAG-MCP (all tools),50,natural,True,duckduckgo-search__duckduckgo_web_search,True,16855,1.284,0.0051441
+web2132,No RAG-MCP (all tools),50,natural,True,duckduckgo-search__duckduckgo_web_search,True,16872,1.445,0.068704
+web2162,No RAG-MCP (all tools),50,natural,True,duckduckgo-search__duckduckgo_web_search,True,16870,1.37,0.0053441
+web38,No RAG-MCP (all tools),50,natural,True,duckduckgo-search__duckduckgo_web_search,True,16857,1.354,0.0051821
+web46,No RAG-MCP (all tools),50,natural,True,duckduckgo-search__duckduckgo_web_search,True,16872,2.614,0.007422099999999999
+web62,No RAG-MCP (all tools),50,natural,True,duckduckgo-search__duckduckgo_web_search,True,16873,1.801,0.0061861
+web7,No RAG-MCP (all tools),50,natural,True,duckduckgo-search__duckduckgo_web_search,True,16897,2.559,0.0074121
+web70,No RAG-MCP (all tools),50,natural,True,duckduckgo-search__duckduckgo_web_search,True,16896,1.282,0.0055181
+web8,No RAG-MCP (all tools),50,natural,True,duckduckgo-search__duckduckgo_web_search,True,16908,3.445,0.0081561
+web80,No RAG-MCP (all tools),50,natural,True,duckduckgo-search__duckduckgo_web_search,True,16882,2.099,0.0068521
+web127,"RAG-MCP, 1 tool (paper's method)",50,natural,False,,False,1304,6.091,0.007207399999999999
+web133,"RAG-MCP, 1 tool (paper's method)",50,natural,False,,False,1192,3.226,0.0062840000000000005
+web134,"RAG-MCP, 1 tool (paper's method)",50,natural,False,,False,1464,2.905,0.005600300000000001
+web138,"RAG-MCP, 1 tool (paper's method)",50,natural,False,,False,1265,3.815,0.0039675000000000005
+web159,"RAG-MCP, 1 tool (paper's method)",50,natural,False,,False,1294,4.658,0.0053174
+web176,"RAG-MCP, 1 tool (paper's method)",50,natural,False,,False,1266,2.377,0.0043954
+web177,"RAG-MCP, 1 tool (paper's method)",50,natural,False,,False,1156,1.834,0.0066500000000000005
+web190,"RAG-MCP, 1 tool (paper's method)",50,natural,False,,False,1273,2.556,0.0041134000000000006
+web2000,"RAG-MCP, 1 tool (paper's method)",50,natural,False,,False,1269,3.937,0.004297400000000001
+web2009,"RAG-MCP, 1 tool (paper's method)",50,natural,False,,False,1257,1.639,0.006374
+web2069,"RAG-MCP, 1 tool (paper's method)",50,natural,False,,False,1496,1.932,0.007690000000000001
+web2132,"RAG-MCP, 1 tool (paper's method)",50,natural,False,,False,1195,2.485,0.006746
+web2162,"RAG-MCP, 1 tool (paper's method)",50,natural,False,basic-memory__recent_activity,False,1452,2.023,0.007944
+web38,"RAG-MCP, 1 tool (paper's method)",50,natural,False,,False,1249,3.671,0.0045374000000000005
+web46,"RAG-MCP, 1 tool (paper's method)",50,natural,False,,False,1445,4.458,0.011766
+web62,"RAG-MCP, 1 tool (paper's method)",50,natural,False,,False,1578,2.26,0.008317999999999999
+web7,"RAG-MCP, 1 tool (paper's method)",50,natural,False,,False,1542,1.826,0.0042805000000000005
+web70,"RAG-MCP, 1 tool (paper's method)",50,natural,False,,False,1218,4.603,0.005306399999999999
+web8,"RAG-MCP, 1 tool (paper's method)",50,natural,False,,False,1301,5.319,0.0061654
+web80,"RAG-MCP, 1 tool (paper's method)",50,natural,False,,False,1274,2.337,0.007431999999999999
+web127,"RAG-MCP, 1 tool + reranking",50,natural,False,,False,1495,3.53,0.0064943
+web133,"RAG-MCP, 1 tool + reranking",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,1413,2.782,0.0059613
+web134,"RAG-MCP, 1 tool + reranking",50,natural,False,,False,1464,2.2,0.0048203000000000005
+web138,"RAG-MCP, 1 tool + reranking",50,natural,False,,False,1456,2.726,0.0050883000000000005
+web159,"RAG-MCP, 1 tool + reranking",50,natural,False,,False,1483,2.367,0.0049163
+web176,"RAG-MCP, 1 tool + reranking",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,1355,1.193,0.0026794
+web177,"RAG-MCP, 1 tool + reranking",50,natural,False,basic-memory__search_notes,False,1460,1.454,0.0022638
+web190,"RAG-MCP, 1 tool + reranking",50,natural,False,,False,1463,2.199,0.0049163
+web2000,"RAG-MCP, 1 tool + reranking",50,natural,False,,False,1459,3.751,0.0059503
+web2009,"RAG-MCP, 1 tool + reranking",50,natural,False,,False,1447,2.865,0.005762300000000001
+web2069,"RAG-MCP, 1 tool + reranking",50,natural,False,,False,1435,3.087,0.0054143
+web2132,"RAG-MCP, 1 tool + reranking",50,natural,False,basic-memory__recent_activity,False,1455,1.701,0.007516
+web2162,"RAG-MCP, 1 tool + reranking",50,natural,False,basic-memory__recent_activity,False,1453,1.599,0.0043663
+web38,"RAG-MCP, 1 tool + reranking",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,1339,1.342,0.0025578
+web46,"RAG-MCP, 1 tool + reranking",50,natural,False,,False,1452,3.0,0.005602300000000001
+web62,"RAG-MCP, 1 tool + reranking",50,natural,False,basic-memory__search_notes,False,1439,1.853,0.0031617000000000004
+web7,"RAG-MCP, 1 tool + reranking",50,natural,False,,False,1481,3.421,0.006098300000000001
+web70,"RAG-MCP, 1 tool + reranking",50,natural,False,basic-memory__search_notes,False,1462,1.444,0.0026079000000000002
+web8,"RAG-MCP, 1 tool + reranking",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,1392,3.572,0.0059909
+web80,"RAG-MCP, 1 tool + reranking",50,natural,False,,False,1465,3.826,0.006954299999999999
+web127,"RAG-MCP, 5 tools",50,natural,False,,True,2447,5.535,0.015864
+web133,"RAG-MCP, 5 tools",50,natural,False,,False,2995,2.045,0.013726
+web134,"RAG-MCP, 5 tools",50,natural,False,basic-memory__search_notes,False,2359,1.887,0.010962000000000001
+web138,"RAG-MCP, 5 tools",50,natural,False,,False,2229,2.651,0.0050378
+web159,"RAG-MCP, 5 tools",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,2330,1.743,0.011696000000000002
+web176,"RAG-MCP, 5 tools",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,3159,1.504,0.013772
+web177,"RAG-MCP, 5 tools",50,natural,False,,False,2566,2.434,0.01277
+web190,"RAG-MCP, 5 tools",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,2417,1.101,0.0039056
+web2000,"RAG-MCP, 5 tools",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,1992,1.097,0.009174
+web2009,"RAG-MCP, 5 tools",50,natural,False,,False,2199,2.083,0.010522
+web2069,"RAG-MCP, 5 tools",50,natural,False,,False,2210,1.983,0.010616
+web2132,"RAG-MCP, 5 tools",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,2695,1.658,0.012016
+web2162,"RAG-MCP, 5 tools",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,2811,1.323,0.012369999999999999
+web38,"RAG-MCP, 5 tools",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,3781,1.265,0.01593
+web46,"RAG-MCP, 5 tools",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,2648,1.31,0.011748
+web62,"RAG-MCP, 5 tools",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,3747,1.856,0.017034
+web7,"RAG-MCP, 5 tools",50,natural,False,,False,2667,2.692,0.013193999999999999
+web70,"RAG-MCP, 5 tools",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,2619,1.27,0.011692
+web8,"RAG-MCP, 5 tools",50,natural,False,,False,2642,3.601,0.014924
+web80,"RAG-MCP, 5 tools",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,3083,1.999,0.014528
+web127,"RAG-MCP, 5 tools + reranking",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,2411,7.64,0.01856
+web133,"RAG-MCP, 5 tools + reranking",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,2189,4.312,0.014642
+web134,"RAG-MCP, 5 tools + reranking",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,2410,1.982,0.011616
+web138,"RAG-MCP, 5 tools + reranking",50,natural,False,basic-memory__search_notes,False,3271,1.446,0.014320000000000001
+web159,"RAG-MCP, 5 tools + reranking",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,2405,1.959,0.011946000000000002
+web176,"RAG-MCP, 5 tools + reranking",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,3867,1.436,0.016604
+web177,"RAG-MCP, 5 tools + reranking",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,2394,1.318,0.0038840000000000003
+web190,"RAG-MCP, 5 tools + reranking",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,2385,1.367,0.0039024000000000003
+web2000,"RAG-MCP, 5 tools + reranking",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,2453,1.456,0.010988000000000001
+web2009,"RAG-MCP, 5 tools + reranking",50,natural,False,basic-memory__search_notes,False,2213,1.531,0.010147999999999999
+web2069,"RAG-MCP, 5 tools + reranking",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,2386,1.359,0.01053
+web2132,"RAG-MCP, 5 tools + reranking",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,2208,1.266,0.009988
+web2162,"RAG-MCP, 5 tools + reranking",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,2808,1.43,0.012358
+web38,"RAG-MCP, 5 tools + reranking",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,4377,1.394,0.018524000000000002
+web46,"RAG-MCP, 5 tools + reranking",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,4179,1.692,0.018052000000000002
+web62,"RAG-MCP, 5 tools + reranking",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,4309,1.977,0.019192
+web7,"RAG-MCP, 5 tools + reranking",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,2844,2.12,0.013652
+web70,"RAG-MCP, 5 tools + reranking",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,4204,1.477,0.0042428
+web8,"RAG-MCP, 5 tools + reranking",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,2437,2.724,0.012944
+web80,"RAG-MCP, 5 tools + reranking",50,natural,True,duckduckgo-search__duckduckgo_web_search,True,2777,2.111,0.013224
+web127,No RAG-MCP (all tools),100,natural,True,duckduckgo-search__duckduckgo_web_search,True,33383,5.695,0.012395300000000001
+web133,No RAG-MCP (all tools),100,natural,True,duckduckgo-search__duckduckgo_web_search,True,33404,2.7,0.0091293
+web134,No RAG-MCP (all tools),100,natural,True,duckduckgo-search__duckduckgo_web_search,True,33353,1.704,0.0079053
+web138,No RAG-MCP (all tools),100,natural,True,duckduckgo-search__duckduckgo_web_search,True,33346,1.259,0.0069473
+web159,No RAG-MCP (all tools),100,natural,True,duckduckgo-search__duckduckgo_web_search,True,33373,1.889,0.0083553
+web176,No RAG-MCP (all tools),100,natural,True,duckduckgo-search__duckduckgo_web_search,True,33346,1.299,0.007017300000000001
+web177,No RAG-MCP (all tools),100,natural,True,duckduckgo-search__duckduckgo_web_search,True,33366,1.291,0.007267300000000001
+web190,No RAG-MCP (all tools),100,natural,True,duckduckgo-search__duckduckgo_web_search,True,33354,1.243,0.0069993
+web2000,No RAG-MCP (all tools),100,natural,True,duckduckgo-search__duckduckgo_web_search,True,33347,1.298,0.0071013000000000005
+web2009,No RAG-MCP (all tools),100,natural,True,duckduckgo-search__duckduckgo_web_search,True,33338,1.253,0.0069753
+web2069,No RAG-MCP (all tools),100,natural,True,duckduckgo-search__duckduckgo_web_search,True,33326,1.561,0.13429
+web2132,No RAG-MCP (all tools),100,natural,True,duckduckgo-search__duckduckgo_web_search,True,33346,1.6,0.13462
+web2162,No RAG-MCP (all tools),100,natural,True,duckduckgo-search__duckduckgo_web_search,True,33343,1.634,0.006995300000000001
+web38,No RAG-MCP (all tools),100,natural,True,duckduckgo-search__duckduckgo_web_search,True,33327,1.52,0.0068813
+web46,No RAG-MCP (all tools),100,natural,True,duckduckgo-search__duckduckgo_web_search,True,33344,2.027,0.0080293
+web62,No RAG-MCP (all tools),100,natural,True,duckduckgo-search__duckduckgo_web_search,True,33345,1.707,0.0078033
+web7,No RAG-MCP (all tools),100,natural,True,duckduckgo-search__duckduckgo_web_search,True,33369,2.507,0.0087393
+web70,No RAG-MCP (all tools),100,natural,True,duckduckgo-search__duckduckgo_web_search,True,33368,1.279,0.0071853
+web8,No RAG-MCP (all tools),100,natural,True,duckduckgo-search__duckduckgo_web_search,True,33380,3.136,0.009933299999999999
+web80,No RAG-MCP (all tools),100,natural,True,duckduckgo-search__duckduckgo_web_search,True,33355,1.847,0.008013300000000001
+web127,"RAG-MCP, 1 tool (paper's method)",100,natural,False,,False,1305,4.959,0.0070183
+web133,"RAG-MCP, 1 tool (paper's method)",100,natural,False,,False,1427,1.885,0.007464
+web134,"RAG-MCP, 1 tool (paper's method)",100,natural,False,,False,1295,2.549,0.007706000000000001
+web138,"RAG-MCP, 1 tool (paper's method)",100,natural,False,,False,1268,1.83,0.0029546
+web159,"RAG-MCP, 1 tool (paper's method)",100,natural,False,,False,1293,2.489,0.0036731999999999997
+web176,"RAG-MCP, 1 tool (paper's method)",100,natural,False,,False,2891,1.812,0.013080000000000001
+web177,"RAG-MCP, 1 tool (paper's method)",100,natural,False,,False,1309,2.024,0.007072
+web190,"RAG-MCP, 1 tool (paper's method)",100,natural,False,,False,1274,3.646,0.0029652000000000003
+web2000,"RAG-MCP, 1 tool (paper's method)",100,natural,False,,False,1268,2.279,0.0033106999999999998
+web2009,"RAG-MCP, 1 tool (paper's method)",100,natural,False,,False,1258,3.972,0.0032157999999999996
+web2069,"RAG-MCP, 1 tool (paper's method)",100,natural,False,,False,1495,1.9,0.0030856
+web2132,"RAG-MCP, 1 tool (paper's method)",100,natural,False,,False,1193,2.403,0.0033254
+web2162,"RAG-MCP, 1 tool (paper's method)",100,natural,False,,False,1452,3.377,0.004733
+web38,"RAG-MCP, 1 tool (paper's method)",100,natural,False,,False,1251,2.672,0.0034968
+web46,"RAG-MCP, 1 tool (paper's method)",100,natural,False,,False,2889,7.39,0.012289900000000003
+web62,"RAG-MCP, 1 tool (paper's method)",100,natural,False,,False,1579,2.654,0.0043596
+web7,"RAG-MCP, 1 tool (paper's method)",100,natural,False,,False,1540,2.216,0.0034739999999999997
+web70,"RAG-MCP, 1 tool (paper's method)",100,natural,False,,False,2913,2.563,0.0051159
+web8,"RAG-MCP, 1 tool (paper's method)",100,natural,False,,False,1301,4.565,0.006877899999999999
+web80,"RAG-MCP, 1 tool (paper's method)",100,natural,False,,False,1273,4.414,0.0039773
+web127,"RAG-MCP, 1 tool + reranking",100,natural,False,,False,1494,4.882,0.0067772
+web133,"RAG-MCP, 1 tool + reranking",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,1415,3.042,0.0059093
+web134,"RAG-MCP, 1 tool + reranking",100,natural,False,,False,1462,2.733,0.004140100000000001
+web138,"RAG-MCP, 1 tool + reranking",100,natural,False,basic-memory__recent_activity,False,1455,2.379,0.0041794
+web159,"RAG-MCP, 1 tool + reranking",100,natural,False,,False,1483,1.702,0.0030261000000000003
+web176,"RAG-MCP, 1 tool + reranking",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,1355,1.15,0.0026794
+web177,"RAG-MCP, 1 tool + reranking",100,natural,False,,False,1477,2.905,0.0056623
+web190,"RAG-MCP, 1 tool + reranking",100,natural,False,,False,1462,3.133,0.0048401
+web2000,"RAG-MCP, 1 tool + reranking",100,natural,False,,False,1459,4.256,0.006217599999999999
+web2009,"RAG-MCP, 1 tool + reranking",100,natural,False,basic-memory__recent_activity,False,1448,3.093,0.0048926
+web2069,"RAG-MCP, 1 tool + reranking",100,natural,False,basic-memory__recent_activity,False,1436,1.572,0.0031714000000000004
+web2132,"RAG-MCP, 1 tool + reranking",100,natural,False,basic-memory__recent_activity,False,1454,1.745,0.0031092999999999997
+web2162,"RAG-MCP, 1 tool + reranking",100,natural,False,basic-memory__recent_activity,False,1452,1.53,0.003023
+web38,"RAG-MCP, 1 tool + reranking",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,1340,1.225,0.0025618000000000004
+web46,"RAG-MCP, 1 tool + reranking",100,natural,False,basic-memory__search_notes,False,1436,1.597,0.0027514
+web62,"RAG-MCP, 1 tool + reranking",100,natural,False,,False,1457,2.915,0.005442300000000001
+web7,"RAG-MCP, 1 tool + reranking",100,natural,False,,False,1479,2.768,0.0042217999999999995
+web70,"RAG-MCP, 1 tool + reranking",100,natural,False,basic-memory__search_notes,False,1460,1.199,0.0022799
+web8,"RAG-MCP, 1 tool + reranking",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,1391,3.309,0.005346900000000001
+web80,"RAG-MCP, 1 tool + reranking",100,natural,False,,False,1465,3.077,0.0050082
+web127,"RAG-MCP, 5 tools",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,2272,3.99,0.013933999999999998
+web133,"RAG-MCP, 5 tools",100,natural,False,,False,2832,2.668,0.014114
+web134,"RAG-MCP, 5 tools",100,natural,False,,False,2496,2.092,0.011800000000000001
+web138,"RAG-MCP, 5 tools",100,natural,False,,False,2230,2.421,0.0036968999999999995
+web159,"RAG-MCP, 5 tools",100,natural,False,,False,2753,2.626,0.013668
+web176,"RAG-MCP, 5 tools",100,natural,False,,False,4220,2.488,0.019176000000000002
+web177,"RAG-MCP, 5 tools",100,natural,False,,False,2449,3.037,0.013262
+web190,"RAG-MCP, 5 tools",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,2242,1.07,0.0038842
+web2000,"RAG-MCP, 5 tools",100,natural,False,,False,1807,2.436,0.009614000000000001
+web2009,"RAG-MCP, 5 tools",100,natural,False,,False,3654,2.283,0.016162
+web2069,"RAG-MCP, 5 tools",100,natural,False,,False,3653,2.443,0.016858
+web2132,"RAG-MCP, 5 tools",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,3961,3.236,0.01705
+web2162,"RAG-MCP, 5 tools",100,natural,False,basic-memory__search_notes,False,2880,1.546,0.012766
+web38,"RAG-MCP, 5 tools",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,5416,1.258,0.02247
+web46,"RAG-MCP, 5 tools",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,4326,2.294,0.01832
+web62,"RAG-MCP, 5 tools",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,5505,1.728,0.023966
+web7,"RAG-MCP, 5 tools",100,natural,False,,False,2643,2.958,0.013028000000000001
+web70,"RAG-MCP, 5 tools",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,3882,1.19,0.016794
+web8,"RAG-MCP, 5 tools",100,natural,False,,False,2966,3.533,0.01589
+web80,"RAG-MCP, 5 tools",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,4145,1.591,0.018436
+web127,"RAG-MCP, 5 tools + reranking",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,2559,4.464,0.015101999999999999
+web133,"RAG-MCP, 5 tools + reranking",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,2307,2.728,0.013134
+web134,"RAG-MCP, 5 tools + reranking",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,2532,2.039,0.012244000000000001
+web138,"RAG-MCP, 5 tools + reranking",100,natural,False,basic-memory__search_notes,False,2359,1.556,0.010202000000000001
+web159,"RAG-MCP, 5 tools + reranking",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,2646,1.989,0.0131
+web176,"RAG-MCP, 5 tools + reranking",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,4121,1.244,0.01762
+web177,"RAG-MCP, 5 tools + reranking",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,2518,1.174,0.011088
+web190,"RAG-MCP, 5 tools + reranking",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,2153,1.451,0.010038
+web2000,"RAG-MCP, 5 tools + reranking",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,2157,1.204,0.009833999999999999
+web2009,"RAG-MCP, 5 tools + reranking",100,natural,False,,False,1954,2.758,0.010372
+web2069,"RAG-MCP, 5 tools + reranking",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,2090,1.268,0.009346
+web2132,"RAG-MCP, 5 tools + reranking",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,2262,1.247,0.010204
+web2162,"RAG-MCP, 5 tools + reranking",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,2806,1.351,0.0028106
+web38,"RAG-MCP, 5 tools + reranking",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,4376,1.322,0.0027154
+web46,"RAG-MCP, 5 tools + reranking",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,2678,1.528,0.011838
+web62,"RAG-MCP, 5 tools + reranking",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,4044,1.569,0.018112
+web7,"RAG-MCP, 5 tools + reranking",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,2288,1.812,0.011427999999999999
+web70,"RAG-MCP, 5 tools + reranking",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,2458,1.516,0.011047999999999999
+web8,"RAG-MCP, 5 tools + reranking",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,2474,2.803,0.013092
+web80,"RAG-MCP, 5 tools + reranking",100,natural,True,duckduckgo-search__duckduckgo_web_search,True,2523,1.814,0.012288
+web127,No RAG-MCP (all tools),250,natural,True,duckduckgo-search__duckduckgo_web_search,True,77542,5.526,0.0165412
+web133,No RAG-MCP (all tools),250,natural,True,duckduckgo-search__duckduckgo_web_search,True,77563,4.671,0.0157852
+web134,No RAG-MCP (all tools),250,natural,True,duckduckgo-search__duckduckgo_web_search,True,77511,2.703,0.012387200000000001
+web138,No RAG-MCP (all tools),250,natural,True,duckduckgo-search__duckduckgo_web_search,True,77505,1.415,0.0113632
+web159,No RAG-MCP (all tools),250,natural,True,duckduckgo-search__duckduckgo_web_search,True,77531,2.015,0.0121072
+web176,No RAG-MCP (all tools),250,natural,True,duckduckgo-search__duckduckgo_web_search,True,77503,1.475,0.0114252
+web177,No RAG-MCP (all tools),250,natural,True,duckduckgo-search__duckduckgo_web_search,True,77526,1.887,0.0120872
+web190,No RAG-MCP (all tools),250,natural,True,duckduckgo-search__duckduckgo_web_search,True,77509,3.438,0.013949200000000002
+web2000,No RAG-MCP (all tools),250,natural,True,duckduckgo-search__duckduckgo_web_search,True,77508,1.497,0.011475200000000001
+web2009,No RAG-MCP (all tools),250,natural,True,duckduckgo-search__duckduckgo_web_search,True,77498,1.437,0.011395200000000001
+web2069,No RAG-MCP (all tools),250,natural,True,duckduckgo-search__duckduckgo_web_search,True,77485,2.348,0.011203200000000002
+web2132,No RAG-MCP (all tools),250,natural,True,duckduckgo-search__duckduckgo_web_search,True,77505,2.554,0.311246
+web2162,No RAG-MCP (all tools),250,natural,True,duckduckgo-search__duckduckgo_web_search,True,77501,1.371,0.011407200000000001
+web38,No RAG-MCP (all tools),250,natural,True,duckduckgo-search__duckduckgo_web_search,True,77489,1.64,0.0112492
+web46,No RAG-MCP (all tools),250,natural,True,duckduckgo-search__duckduckgo_web_search,True,77503,2.93,0.0125852
+web62,No RAG-MCP (all tools),250,natural,True,duckduckgo-search__duckduckgo_web_search,True,77505,2.126,0.0123332
+web7,No RAG-MCP (all tools),250,natural,True,duckduckgo-search__duckduckgo_web_search,True,77530,3.147,0.0137432
+web70,No RAG-MCP (all tools),250,natural,True,duckduckgo-search__duckduckgo_web_search,True,77528,2.13,0.012195200000000002
+web8,No RAG-MCP (all tools),250,natural,True,duckduckgo-search__duckduckgo_web_search,True,77540,3.705,0.0143832
+web80,No RAG-MCP (all tools),250,natural,True,duckduckgo-search__duckduckgo_web_search,True,77514,2.297,0.012819200000000001
+web127,"RAG-MCP, 1 tool (paper's method)",250,natural,False,,False,1305,4.124,0.005868300000000001
+web133,"RAG-MCP, 1 tool (paper's method)",250,natural,False,,False,1631,1.771,0.007940000000000001
+web134,"RAG-MCP, 1 tool (paper's method)",250,natural,False,,False,1293,2.224,0.0034932
+web138,"RAG-MCP, 1 tool (paper's method)",250,natural,False,,False,1268,2.312,0.0033146
+web159,"RAG-MCP, 1 tool (paper's method)",250,natural,False,,False,1295,2.073,0.0030912
+web176,"RAG-MCP, 1 tool (paper's method)",250,natural,False,,False,2889,1.902,0.0032788999999999995
+web177,"RAG-MCP, 1 tool (paper's method)",250,natural,False,,False,1306,1.945,0.0033306000000000004
+web190,"RAG-MCP, 1 tool (paper's method)",250,natural,False,,False,1273,2.076,0.0030712000000000005
+web2000,"RAG-MCP, 1 tool (paper's method)",250,natural,False,,False,1162,3.948,0.006474000000000001
+web2009,"RAG-MCP, 1 tool (paper's method)",250,natural,False,,False,1260,3.436,0.0032338
+web2069,"RAG-MCP, 1 tool (paper's method)",250,natural,False,,False,1496,1.942,0.0029696
+web2132,"RAG-MCP, 1 tool (paper's method)",250,natural,False,,False,1506,2.003,0.00762
+web2162,"RAG-MCP, 1 tool (paper's method)",250,natural,False,,False,1155,1.995,0.0064659999999999995
+web38,"RAG-MCP, 1 tool (paper's method)",250,natural,False,,False,1142,4.528,0.006854
+web46,"RAG-MCP, 1 tool (paper's method)",250,natural,False,,False,2887,1.886,0.0030886999999999998
+web62,"RAG-MCP, 1 tool (paper's method)",250,natural,False,,False,1579,3.145,0.0044096
+web7,"RAG-MCP, 1 tool (paper's method)",250,natural,False,,False,1688,3.532,0.010328
+web70,"RAG-MCP, 1 tool (paper's method)",250,natural,False,,False,2915,2.385,0.0040232
+web8,"RAG-MCP, 1 tool (paper's method)",250,natural,False,,False,1301,2.65,0.0042479
+web80,"RAG-MCP, 1 tool (paper's method)",250,natural,False,,False,1274,2.268,0.0040113
+web127,"RAG-MCP, 1 tool + reranking",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,1396,4.103,0.006341299999999999
+web133,"RAG-MCP, 1 tool + reranking",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,1415,3.067,0.0060593
+web134,"RAG-MCP, 1 tool + reranking",250,natural,False,,False,1463,2.491,0.0039341
+web138,"RAG-MCP, 1 tool + reranking",250,natural,False,,False,1188,1.937,0.006388
+web159,"RAG-MCP, 1 tool + reranking",250,natural,False,,False,1483,2.593,0.0038761000000000004
+web176,"RAG-MCP, 1 tool + reranking",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,1356,1.121,0.0026834
+web177,"RAG-MCP, 1 tool + reranking",250,natural,False,,False,1477,3.297,0.0052455
+web190,"RAG-MCP, 1 tool + reranking",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,1365,3.181,0.0038004
+web2000,"RAG-MCP, 1 tool + reranking",250,natural,False,,False,1187,2.067,0.006504
+web2009,"RAG-MCP, 1 tool + reranking",250,natural,False,,False,1167,1.98,0.006454
+web2069,"RAG-MCP, 1 tool + reranking",250,natural,False,,False,1133,1.793,0.006138
+web2132,"RAG-MCP, 1 tool + reranking",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,1355,1.256,0.0039004
+web2162,"RAG-MCP, 1 tool + reranking",250,natural,False,basic-memory__recent_activity,False,1451,1.355,0.002869
+web38,"RAG-MCP, 1 tool + reranking",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,1341,1.253,0.0025658
+web46,"RAG-MCP, 1 tool + reranking",250,natural,False,,False,1482,6.126,0.013614000000000001
+web62,"RAG-MCP, 1 tool + reranking",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,1358,2.281,0.0046024
+web7,"RAG-MCP, 1 tool + reranking",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,1382,1.782,0.0048584
+web70,"RAG-MCP, 1 tool + reranking",250,natural,False,,False,1478,2.389,0.0049263
+web8,"RAG-MCP, 1 tool + reranking",250,natural,False,,False,1490,3.91,0.0070542999999999995
+web80,"RAG-MCP, 1 tool + reranking",250,natural,False,,False,1465,3.559,0.0054282
+web127,"RAG-MCP, 5 tools",250,natural,False,,False,5402,4.189,0.026724
+web133,"RAG-MCP, 5 tools",250,natural,False,,False,2604,2.206,0.012442000000000002
+web134,"RAG-MCP, 5 tools",250,natural,False,,False,2692,2.737,0.013774000000000002
+web138,"RAG-MCP, 5 tools",250,natural,False,,False,3329,2.098,0.015292
+web159,"RAG-MCP, 5 tools",250,natural,False,,False,2759,2.415,0.013191999999999999
+web176,"RAG-MCP, 5 tools",250,natural,False,,False,4251,2.797,0.01973
+web177,"RAG-MCP, 5 tools",250,natural,False,,False,2325,1.973,0.010916
+web190,"RAG-MCP, 5 tools",250,natural,False,,False,2155,5.216,0.014825999999999999
+web2000,"RAG-MCP, 5 tools",250,natural,False,,False,2037,2.22,0.010343999999999999
+web2009,"RAG-MCP, 5 tools",250,natural,False,,False,4471,2.004,0.0197
+web2069,"RAG-MCP, 5 tools",250,natural,False,,False,4472,1.825,0.019544
+web2132,"RAG-MCP, 5 tools",250,natural,False,,False,3919,2.522,0.017642
+web2162,"RAG-MCP, 5 tools",250,natural,False,,False,2639,2.251,0.012962
+web38,"RAG-MCP, 5 tools",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,3683,1.316,0.015808
+web46,"RAG-MCP, 5 tools",250,natural,False,,False,4336,1.673,0.01867
+web62,"RAG-MCP, 5 tools",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,2969,2.398,0.013772
+web7,"RAG-MCP, 5 tools",250,natural,False,,False,2826,2.353,0.01339
+web70,"RAG-MCP, 5 tools",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,4065,1.253,0.017446
+web8,"RAG-MCP, 5 tools",250,natural,False,,False,2098,4.511,0.013568
+web80,"RAG-MCP, 5 tools",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,4274,2.189,0.019171999999999998
+web127,"RAG-MCP, 5 tools + reranking",250,natural,False,,True,5201,5.152,0.025759999999999998
+web133,"RAG-MCP, 5 tools + reranking",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,2076,3.094,0.01276
+web134,"RAG-MCP, 5 tools + reranking",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,2572,2.1,0.012403999999999998
+web138,"RAG-MCP, 5 tools + reranking",250,natural,False,,False,4810,2.178,0.021476
+web159,"RAG-MCP, 5 tools + reranking",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,2256,1.283,0.01038
+web176,"RAG-MCP, 5 tools + reranking",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,2995,1.17,0.013116
+web177,"RAG-MCP, 5 tools + reranking",250,natural,False,,False,2543,3.997,0.014467999999999998
+web190,"RAG-MCP, 5 tools + reranking",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,2376,1.456,0.010799999999999999
+web2000,"RAG-MCP, 5 tools + reranking",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,2058,1.154,0.009438
+web2009,"RAG-MCP, 5 tools + reranking",250,natural,False,,False,4869,2.087,0.021311999999999998
+web2069,"RAG-MCP, 5 tools + reranking",250,natural,False,,False,2028,1.999,0.010048
+web2132,"RAG-MCP, 5 tools + reranking",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,2823,2.268,0.012518000000000001
+web2162,"RAG-MCP, 5 tools + reranking",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,2852,1.227,0.012534
+web38,"RAG-MCP, 5 tools + reranking",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,3639,1.278,0.015362
+web46,"RAG-MCP, 5 tools + reranking",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,2688,1.151,0.011768
+web62,"RAG-MCP, 5 tools + reranking",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,4248,1.999,0.018907999999999998
+web7,"RAG-MCP, 5 tools + reranking",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,4015,3.79,0.018166
+web70,"RAG-MCP, 5 tools + reranking",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,2248,1.273,0.010208
+web8,"RAG-MCP, 5 tools + reranking",250,natural,False,,False,5446,4.758,0.0272
+web80,"RAG-MCP, 5 tools + reranking",250,natural,True,duckduckgo-search__duckduckgo_web_search,True,5701,2.223,0.02537
+web127,No RAG-MCP (all tools),496,end,True,duckduckgo-search__duckduckgo_web_search,True,153146,4.349,0.022505500000000005
+web133,No RAG-MCP (all tools),496,end,True,duckduckgo-search__duckduckgo_web_search,True,153166,4.898,0.0243755
+web134,No RAG-MCP (all tools),496,end,True,duckduckgo-search__duckduckgo_web_search,True,153114,2.925,0.0204275
+web138,No RAG-MCP (all tools),496,end,True,duckduckgo-search__duckduckgo_web_search,True,153108,1.5,0.0189535
+web159,No RAG-MCP (all tools),496,end,True,duckduckgo-search__duckduckgo_web_search,True,153136,2.007,0.0197855
+web176,No RAG-MCP (all tools),496,end,True,duckduckgo-search__duckduckgo_web_search,True,153107,1.558,0.0190195
+web177,No RAG-MCP (all tools),496,end,True,duckduckgo-search__duckduckgo_web_search,True,153129,1.537,0.019277500000000003
+web190,No RAG-MCP (all tools),496,end,True,duckduckgo-search__duckduckgo_web_search,True,153115,5.408,0.020761500000000002
+web2000,No RAG-MCP (all tools),496,end,True,duckduckgo-search__duckduckgo_web_search,True,153109,1.56,0.0190575
+web2009,No RAG-MCP (all tools),496,end,True,duckduckgo-search__duckduckgo_web_search,True,153099,2.478,0.0189775
+web2069,No RAG-MCP (all tools),496,end,True,duckduckgo-search__duckduckgo_web_search,True,153086,2.627,0.018785500000000004
+web2132,No RAG-MCP (all tools),496,end,True,duckduckgo-search__duckduckgo_web_search,True,153106,3.079,0.6136699999999999
+web2162,No RAG-MCP (all tools),496,end,True,duckduckgo-search__duckduckgo_web_search,True,153104,1.551,0.0189975
+web38,No RAG-MCP (all tools),496,end,True,duckduckgo-search__duckduckgo_web_search,True,153091,1.556,0.018895500000000003
+web46,No RAG-MCP (all tools),496,end,True,duckduckgo-search__duckduckgo_web_search,True,153105,2.025,0.019461500000000003
+web62,No RAG-MCP (all tools),496,end,True,duckduckgo-search__duckduckgo_web_search,True,153108,2.475,0.0198035
+web7,No RAG-MCP (all tools),496,end,True,duckduckgo-search__duckduckgo_web_search,True,153132,3.343,0.0209795
+web70,No RAG-MCP (all tools),496,end,True,duckduckgo-search__duckduckgo_web_search,True,153131,5.648,0.020735500000000004
+web8,No RAG-MCP (all tools),496,end,True,duckduckgo-search__duckduckgo_web_search,True,153143,3.109,0.021463500000000003
+web80,No RAG-MCP (all tools),496,end,True,duckduckgo-search__duckduckgo_web_search,True,153115,2.319,0.0201415
+web127,No RAG-MCP (all tools),496,natural,True,duckduckgo-search__duckduckgo_web_search,True,153142,4.897,0.0230312
+web133,No RAG-MCP (all tools),496,natural,True,duckduckgo-search__duckduckgo_web_search,True,153162,4.897,0.0244012
+web134,No RAG-MCP (all tools),496,natural,True,duckduckgo-search__duckduckgo_web_search,True,153112,2.358,0.020141199999999998
+web138,No RAG-MCP (all tools),496,natural,True,duckduckgo-search__duckduckgo_web_search,True,153105,1.853,0.018923199999999998
+web159,No RAG-MCP (all tools),496,natural,True,duckduckgo-search__duckduckgo_web_search,True,153132,2.168,0.0198312
+web176,No RAG-MCP (all tools),496,natural,True,duckduckgo-search__duckduckgo_web_search,True,153104,1.62,0.018989199999999998
+web177,No RAG-MCP (all tools),496,natural,True,duckduckgo-search__duckduckgo_web_search,True,153124,1.894,0.0196292
+web190,No RAG-MCP (all tools),496,natural,True,duckduckgo-search__duckduckgo_web_search,True,153111,1.929,0.0194072
+web2000,No RAG-MCP (all tools),496,natural,True,duckduckgo-search__duckduckgo_web_search,True,153105,1.539,0.0190332
+web2009,No RAG-MCP (all tools),496,natural,True,duckduckgo-search__duckduckgo_web_search,True,153098,1.597,0.0189552
+web2069,No RAG-MCP (all tools),496,natural,True,duckduckgo-search__duckduckgo_web_search,True,153085,1.453,0.0187632
+web2132,No RAG-MCP (all tools),496,natural,True,duckduckgo-search__duckduckgo_web_search,True,153105,3.992,0.613626
+web2162,No RAG-MCP (all tools),496,natural,True,duckduckgo-search__duckduckgo_web_search,True,153099,1.52,0.0189592
+web38,No RAG-MCP (all tools),496,natural,True,duckduckgo-search__duckduckgo_web_search,True,153089,1.557,0.018869200000000003
+web46,No RAG-MCP (all tools),496,natural,True,duckduckgo-search__duckduckgo_web_search,True,153102,4.068,0.0225212
+web62,No RAG-MCP (all tools),496,natural,True,duckduckgo-search__duckduckgo_web_search,True,153105,2.407,0.0200032
+web7,No RAG-MCP (all tools),496,natural,True,duckduckgo-search__duckduckgo_web_search,True,153128,2.586,0.0201952
+web70,No RAG-MCP (all tools),496,natural,True,duckduckgo-search__duckduckgo_web_search,True,153126,1.77,0.0193372
+web8,No RAG-MCP (all tools),496,natural,True,duckduckgo-search__duckduckgo_web_search,True,153138,3.072,0.0213552
+web80,No RAG-MCP (all tools),496,natural,True,duckduckgo-search__duckduckgo_web_search,True,153111,2.416,0.0200872
+web127,No RAG-MCP (all tools),496,start,True,duckduckgo-search__duckduckgo_web_search,True,153144,8.042,0.0434116
+web133,No RAG-MCP (all tools),496,start,True,duckduckgo-search__duckduckgo_web_search,True,153164,2.635,0.0207214
+web134,No RAG-MCP (all tools),496,start,True,duckduckgo-search__duckduckgo_web_search,True,153113,3.918,0.037796500000000004
+web138,No RAG-MCP (all tools),496,start,True,duckduckgo-search__duckduckgo_web_search,True,153105,2.995,0.0364077
+web159,No RAG-MCP (all tools),496,start,True,duckduckgo-search__duckduckgo_web_search,True,153134,2.646,0.0209214
+web176,No RAG-MCP (all tools),496,start,True,duckduckgo-search__duckduckgo_web_search,True,153105,3.224,0.0365957
+web177,No RAG-MCP (all tools),496,start,True,duckduckgo-search__duckduckgo_web_search,True,153129,1.661,0.0194014
+web190,No RAG-MCP (all tools),496,start,True,duckduckgo-search__duckduckgo_web_search,True,153113,5.217,0.0366185
+web2000,No RAG-MCP (all tools),496,start,True,duckduckgo-search__duckduckgo_web_search,True,153109,3.233,0.036780099999999996
+web2009,No RAG-MCP (all tools),496,start,True,duckduckgo-search__duckduckgo_web_search,True,153097,3.127,0.03651890000000001
+web2069,No RAG-MCP (all tools),496,start,True,duckduckgo-search__duckduckgo_web_search,True,153088,2.044,0.0187874
+web2132,No RAG-MCP (all tools),496,start,True,duckduckgo-search__duckduckgo_web_search,True,153106,3.02,0.6136699999999999
+web2162,No RAG-MCP (all tools),496,start,True,duckduckgo-search__duckduckgo_web_search,True,153103,1.724,0.0189874
+web38,No RAG-MCP (all tools),496,start,True,duckduckgo-search__duckduckgo_web_search,True,153090,1.519,0.0188454
+web46,No RAG-MCP (all tools),496,start,True,duckduckgo-search__duckduckgo_web_search,True,153102,4.674,0.03801940000000001
+web62,No RAG-MCP (all tools),496,start,True,duckduckgo-search__duckduckgo_web_search,True,153104,2.1,0.0198014
+web7,No RAG-MCP (all tools),496,start,True,duckduckgo-search__duckduckgo_web_search,True,153130,2.48,0.0203954
+web70,No RAG-MCP (all tools),496,start,True,duckduckgo-search__duckduckgo_web_search,True,153129,3.13,0.03667010000000001
+web8,No RAG-MCP (all tools),496,start,True,duckduckgo-search__duckduckgo_web_search,True,153140,6.638,0.0418052
+web80,No RAG-MCP (all tools),496,start,True,duckduckgo-search__duckduckgo_web_search,True,153116,2.47,0.020039400000000002
+web127,"RAG-MCP, 1 tool (paper's method)",496,natural,False,,False,1201,4.76,0.01019
+web133,"RAG-MCP, 1 tool (paper's method)",496,natural,False,,False,1631,2.07,0.003297
+web134,"RAG-MCP, 1 tool (paper's method)",496,natural,False,,False,1225,3.313,0.008026
+web138,"RAG-MCP, 1 tool (paper's method)",496,natural,False,,False,1268,4.299,0.0035646000000000002
+web159,"RAG-MCP, 1 tool (paper's method)",496,natural,False,,False,1294,2.454,0.0034771999999999997
+web176,"RAG-MCP, 1 tool (paper's method)",496,natural,False,,False,2892,1.645,0.0030809
+web177,"RAG-MCP, 1 tool (paper's method)",496,natural,False,,False,1213,2.996,0.008318
+web190,"RAG-MCP, 1 tool (paper's method)",496,natural,False,,False,1273,2.552,0.0031412000000000002
+web2000,"RAG-MCP, 1 tool (paper's method)",496,natural,False,,False,1162,2.272,0.003594
+web2009,"RAG-MCP, 1 tool (paper's method)",496,natural,False,,False,1260,3.314,0.0029738000000000004
+web2069,"RAG-MCP, 1 tool (paper's method)",496,natural,False,,False,1497,1.605,0.0027236
+web2132,"RAG-MCP, 1 tool (paper's method)",496,natural,False,,False,1329,2.268,0.007272000000000001
+web2162,"RAG-MCP, 1 tool (paper's method)",496,natural,False,,False,1155,1.713,0.0029694
+web38,"RAG-MCP, 1 tool (paper's method)",496,natural,False,biomcp__search,False,3814,2.774,0.018302
+web46,"RAG-MCP, 1 tool (paper's method)",496,natural,False,,False,2888,1.961,0.0029427000000000004
+web62,"RAG-MCP, 1 tool (paper's method)",496,natural,False,,False,1578,2.98,0.0045956
+web7,"RAG-MCP, 1 tool (paper's method)",496,natural,False,,False,1687,2.445,0.0036165
+web70,"RAG-MCP, 1 tool (paper's method)",496,natural,False,,False,2915,2.518,0.003993200000000001
+web8,"RAG-MCP, 1 tool (paper's method)",496,natural,False,,False,1300,2.076,0.0032039
+web80,"RAG-MCP, 1 tool (paper's method)",496,natural,False,,False,1274,2.746,0.0037313
+web127,"RAG-MCP, 1 tool + reranking",496,natural,False,,False,1201,8.672,0.013560000000000001
+web133,"RAG-MCP, 1 tool + reranking",496,natural,False,calculator__calculate,False,1212,30.824,0.04474399999999999
+web134,"RAG-MCP, 1 tool + reranking",496,natural,False,,False,1462,2.943,0.0045201
+web138,"RAG-MCP, 1 tool + reranking",496,natural,False,,False,4390,1.94,0.019366
+web159,"RAG-MCP, 1 tool + reranking",496,natural,True,duckduckgo-search__duckduckgo_web_search,True,1383,1.774,0.0051624
+web176,"RAG-MCP, 1 tool + reranking",496,natural,False,,False,1192,2.261,0.007014
+web177,"RAG-MCP, 1 tool + reranking",496,natural,False,calculator__calculate,False,1174,2.86,0.008022000000000001
+web190,"RAG-MCP, 1 tool + reranking",496,natural,False,,False,1170,3.353,0.007846
+web2000,"RAG-MCP, 1 tool + reranking",496,natural,False,,False,1185,4.177,0.0034024
+web2009,"RAG-MCP, 1 tool + reranking",496,natural,False,,False,1178,4.106,0.0044315
+web2069,"RAG-MCP, 1 tool + reranking",496,natural,False,,False,1144,3.618,0.005982
+web2132,"RAG-MCP, 1 tool + reranking",496,natural,False,,False,1577,1.699,0.007824000000000001
+web2162,"RAG-MCP, 1 tool + reranking",496,natural,False,basic-memory__recent_activity,False,1451,1.904,0.003319
+web38,"RAG-MCP, 1 tool + reranking",496,natural,True,duckduckgo-search__duckduckgo_web_search,True,1339,1.255,0.0025578
+web46,"RAG-MCP, 1 tool + reranking",496,natural,False,,False,1482,5.228,0.0077221
+web62,"RAG-MCP, 1 tool + reranking",496,natural,True,duckduckgo-search__duckduckgo_web_search,True,1356,3.714,0.0036095
+web7,"RAG-MCP, 1 tool + reranking",496,natural,False,,False,1187,3.716,0.006194
+web70,"RAG-MCP, 1 tool + reranking",496,natural,False,,False,1501,2.609,0.008919999999999999
+web8,"RAG-MCP, 1 tool + reranking",496,natural,False,,False,1488,3.918,0.0065188
+web80,"RAG-MCP, 1 tool + reranking",496,natural,False,,False,1465,3.751,0.0055882
+web127,"RAG-MCP, 5 tools",496,natural,False,,False,5361,6.893,0.02906
+web133,"RAG-MCP, 5 tools",496,natural,False,,False,2965,8.264,0.021786
+web134,"RAG-MCP, 5 tools",496,natural,False,,False,2249,2.383,0.011262
+web138,"RAG-MCP, 5 tools",496,natural,False,,False,2770,2.32,0.013216
+web159,"RAG-MCP, 5 tools",496,natural,False,,False,2762,2.879,0.0045979
+web176,"RAG-MCP, 5 tools",496,natural,False,,False,4424,2.661,0.020002
+web177,"RAG-MCP, 5 tools",496,natural,False,calculator__calculate,False,2241,3.623,0.013430000000000001
+web190,"RAG-MCP, 5 tools",496,natural,False,,False,1928,2.053,0.009398
+web2000,"RAG-MCP, 5 tools",496,natural,False,,False,2221,2.371,0.0115
+web2009,"RAG-MCP, 5 tools",496,natural,False,,False,2191,1.876,0.01051
+web2069,"RAG-MCP, 5 tools",496,natural,False,,False,4471,1.932,0.0034048999999999998
+web2132,"RAG-MCP, 5 tools",496,natural,False,,False,2588,2.471,0.012518000000000001
+web2162,"RAG-MCP, 5 tools",496,natural,False,,False,2343,2.759,0.012208
+web38,"RAG-MCP, 5 tools",496,natural,False,,False,4679,3.564,0.021702
+web46,"RAG-MCP, 5 tools",496,natural,False,,False,3866,1.774,0.016819999999999998
+web62,"RAG-MCP, 5 tools",496,natural,True,duckduckgo-search__duckduckgo_web_search,True,2602,3.596,0.012294
+web7,"RAG-MCP, 5 tools",496,natural,False,,False,2825,3.351,0.0034564
+web70,"RAG-MCP, 5 tools",496,natural,False,,False,3793,3.995,0.019417999999999998
+web8,"RAG-MCP, 5 tools",496,natural,False,,False,2185,3.872,0.013276
+web80,"RAG-MCP, 5 tools",496,natural,True,duckduckgo-search__duckduckgo_web_search,True,4362,4.004,0.019984000000000002
+web127,"RAG-MCP, 5 tools + reranking",496,natural,True,duckduckgo-search__duckduckgo_web_search,True,2084,4.736,0.013992000000000001
+web133,"RAG-MCP, 5 tools + reranking",496,natural,False,,False,1821,15.174,0.027370000000000002
+web134,"RAG-MCP, 5 tools + reranking",496,natural,False,,False,2371,3.099,0.01242
+web138,"RAG-MCP, 5 tools + reranking",496,natural,False,,False,5303,2.134,0.023258
+web159,"RAG-MCP, 5 tools + reranking",496,natural,True,duckduckgo-search__duckduckgo_web_search,True,4988,1.706,0.021628
+web176,"RAG-MCP, 5 tools + reranking",496,natural,False,,False,4740,2.311,0.021186
+web177,"RAG-MCP, 5 tools + reranking",496,natural,False,,False,2437,4.427,0.014464000000000001
+web190,"RAG-MCP, 5 tools + reranking",496,natural,False,,False,1915,1.982,0.009626
+web2000,"RAG-MCP, 5 tools + reranking",496,natural,False,yfmcp__search,False,1974,1.621,0.009692
+web2009,"RAG-MCP, 5 tools + reranking",496,natural,False,,False,4965,2.16,0.021696
+web2069,"RAG-MCP, 5 tools + reranking",496,natural,False,,False,2394,2.041,0.011352000000000001
+web2132,"RAG-MCP, 5 tools + reranking",496,natural,False,,False,2754,4.57,0.013432
+web2162,"RAG-MCP, 5 tools + reranking",496,natural,True,duckduckgo-search__duckduckgo_web_search,True,3218,1.465,0.014008
+web38,"RAG-MCP, 5 tools + reranking",496,natural,True,duckduckgo-search__duckduckgo_web_search,True,5063,1.319,0.021058
+web46,"RAG-MCP, 5 tools + reranking",496,natural,True,duckduckgo-search__duckduckgo_web_search,True,3033,4.141,0.014518
+web62,"RAG-MCP, 5 tools + reranking",496,natural,True,duckduckgo-search__duckduckgo_web_search,True,4198,1.985,0.018798000000000002
+web7,"RAG-MCP, 5 tools + reranking",496,natural,False,,False,5408,2.496,0.024088000000000002
+web70,"RAG-MCP, 5 tools + reranking",496,natural,True,duckduckgo-search__duckduckgo_web_search,True,2227,1.096,0.010164
+web8,"RAG-MCP, 5 tools + reranking",496,natural,False,,False,5794,4.226,0.027892
+web80,"RAG-MCP, 5 tools + reranking",496,natural,True,duckduckgo-search__duckduckgo_web_search,True,2660,2.022,0.013166

@@ -53,7 +53,7 @@ Chosen on `dev`. All new: the paper uses qwen-max-0125 as the main model and Dee
 | ID | What | Size | Source |
 |---|---|---|---|
 | E0 | Retrieval only, no LLM; pool sizes 50, 100, 250, 525 | `test` + `tasks.json` | New |
-| E1 | Stress test: A and D1 on each pool in `web_pools.json`; A on the full pool with the target first, natural and last | 20 questions | Paper (section 4.1) |
+| E1 | Stress test: A, D1, D5, E1 and E5 on each pool in `web_pools.json`; A on the full pool with the target first, natural and last | 20 questions | Paper (section 4.1) |
 | E2 | Main comparison: all methods at 525 tools | 100 `test` queries | Adapted (paper Table 1) |
 | E3 | Gateway G vs GR | 100 `test` queries | New |
 | E4 | Error labels for every failed run | E2 + E3 | New |
