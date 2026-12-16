@@ -7,7 +7,8 @@ A local MCP server that lets a model search 525 tools instead of seeing them all
 | `server.py` | MCP server |
 | `retrieval.py` | Tool search |
 | `chat.py` | Connects a model with an OpenAI-compatible API (Ollama, vLLM, LM Studio) |
-| `tests/` | Tests |
+| `run_tests.py` | Runs the [accuracy tests](../TESTING.md#run-the-tests) on any model |
+| `tests/` | Checks that the code works |
 
 ## Setup
 

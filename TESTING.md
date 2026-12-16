@@ -58,6 +58,30 @@ In the stress test, web search is the only correct tool. Similar tools, such as 
 
 LiveMCPBench and MCPBench use the Apache-2.0 license.
 
+## Run the tests
+
+Set up [rag_mcp/](rag_mcp/README.md) first, then run in that folder:
+
+| Command | Runs |
+|---|---|
+| `python run_tests.py main MODEL` | Main test |
+| `python run_tests.py stress MODEL` | Stress test |
+| `python run_tests.py dev MODEL` | The 25 `dev` questions |
+
+| Model | What it needs |
+|---|---|
+| Name starts with `claude`, such as `claude-sonnet-5-5` | Claude Code, installed and signed in. Uses your plan or API credit |
+| Any other | An OpenAI-compatible server. Set `OPENAI_BASE_URL` and `OPENAI_API_KEY` |
+
+| Option | Meaning |
+|---|---|
+| `--methods 1 5+rerank` | Run only some methods: `all`, `1`, `1+rerank`, `5`, `5+rerank` |
+| `--limit 5` | Use only the first 5 questions |
+| `--workers 3` | Ask the model up to 3 questions at the same time |
+
+- Results go to `results/MODEL_TEST.csv`. If a run stops, use the same command to continue.
+- Method `all` needs room for about 160,000 tokens. Some servers, such as Ollama, silently cut longer prompts, so set the context size or skip `all`.
+
 ## Rules
 
 - Choose settings on the `dev` questions only.
@@ -69,4 +93,3 @@ LiveMCPBench and MCPBench use the Apache-2.0 license.
 - Keyword search, as in the paper's third method.
 - Letting the model write the search query itself.
 
-The script that runs the tests is not in this repo.
