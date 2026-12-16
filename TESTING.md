@@ -37,7 +37,7 @@ Retrieval uses the raw user query, except in G/GR, where Claude writes the searc
 
 ## Frozen settings
 
-Chosen on `dev`. All new: the paper does not name its models.
+Chosen on `dev`. All new: the paper uses qwen-max-0125 as the main model and DeepSeek-v3 as the evaluator, and does not name its exact retriever.
 
 | Setting | Value |
 |---|---|
