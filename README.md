@@ -20,57 +20,18 @@ Full results: [RESULTS.md](RESULTS.md)
 
 This is what happens in our [MCP server](rag_mcp/README.md) with its default settings, from question to answer.
 
-```mermaid
-%%{init: {"flowchart": {"wrappingWidth": 420, "subGraphTitleMargin": {"top": 4, "bottom": 24}}}}%%
-flowchart TD
-    user(["User asks a question"]) --> model1["<b>Model</b><br/>sees only 2 tools: find_tools and call_tool"]
-    model1 -->|"find_tools(query)<br/>the model writes the query"| valid1
+![The model searches 525 tools through our server, gets the 5 best, calls one and answers the user](diagrams/how_it_works.svg)
 
-    subgraph group0["Prepared once"]
-        pool[("tools.json<br/>525 tools")] --> text["<b>Build one text per tool</b><br/>server, name, description, parameter names"]
-        text -->|"on the first search"| embedtools["<b>Embedding model</b><br/>Qwen3-Embedding-0.6B<br/>reads up to 1,024 tokens per tool"]
-        embedtools --> vectors[("525 tool vectors<br/>cached on disk")]
-    end
-
-    subgraph group1["Step 1: find the tools"]
-        valid1{"Query is<br/>valid?"}
-        valid1 -->|yes| embedquery["<b>Embedding model</b><br/>turns the query into a vector, with the instruction<br/>'retrieve the tool that can fulfil it'"]
-        embedquery --> compare["<b>Compare by meaning</b><br/>cosine similarity with all 525 tool vectors"]
-        compare -->|"20 best tools"| rerank["<b>Reranking model</b><br/>Qwen3-Reranker-0.6B<br/>reads the query with each tool's text, up to 512 tokens,<br/>and scores how well they fit"]
-        rerank -->|"5 best tools"| log1["<b>Log</b> the query, tools found and time"]
-    end
-
-    vectors --> compare
-    text --> rerank
-    log1 -->|"name, description and input schema<br/>of 5 tools, as JSON"| model2["<b>Model</b><br/>picks a tool and fills in its arguments"]
-    valid1 -->|"no: error message"| model1
-
-    model2 -->|"call_tool(name, arguments)"| valid2
-
-    subgraph group2["Step 2: call the tool"]
-        valid2{"Name and<br/>arguments given?"} -->|yes| exists{"Tool<br/>exists?"}
-        exists -->|yes| schema{"Arguments match<br/>the tool's schema?"}
-        schema -->|yes| log2["<b>Log</b> the tool and arguments"]
-        log2 --> stub["<b>Placeholder reply</b><br/>'OK, the call was recorded but nothing was executed'"]
-        schema -->|no| log3["<b>Log</b> the call and its error"]
-        valid2 -->|no| error["<b>Error message</b><br/>says what is wrong"]
-        exists -->|no| error
-        log3 --> error
-    end
-
-    error -->|"the model can try again"| model2
-    stub --> model3["<b>Model</b><br/>writes the answer"]
-    model3 --> result(["User gets the result"])
-
-    classDef llm fill:#257de0,stroke:#1757ac,color:#ffffff
-    classDef search fill:#6a4ce2,stroke:#4a32b0,color:#ffffff
-    classDef problem fill:#f47230,stroke:#b84d15,color:#191919
-    class model1,model2,model3 llm
-    class embedtools,embedquery,compare,rerank search
-    class error problem
-```
-
-Blue: the model that answers the user. Violet: our search. Orange: errors.
+| Step | Details |
+|---|---|
+| Prepared once | Each tool becomes one text: server, name, description and parameter names. `Qwen3-Embedding-0.6B` turns it into a vector, reading up to 1,024 tokens |
+| 1. LLM | Sees only two tools, `find_tools` and `call_tool`. It calls `find_tools` with its own query. A query that is not text returns an error |
+| 2. Search by meaning | The same embedding model turns the query into a vector. Cosine similarity compares it with all 525 tools |
+| 3. Rerank | `Qwen3-Reranker-0.6B` reads the query next to each tool's text, up to 512 tokens, and scores the match |
+| 4. LLM | Gets the name, description and input schema of the 5 tools. It calls `call_tool` with a name and arguments |
+| 5. Check the call | Are the name and arguments given? Does the tool exist? Do the arguments match its schema? If not, the LLM gets an error and can try again |
+| 6. Reply | A placeholder that says the call was recorded |
+| 7. LLM | Writes the answer for the user |
 
 - **Tools are never run.** The server checks each call, then sends a placeholder reply. We only study which tool the model picks.
 - **Logging is optional.** Turn it on with `--log`.
@@ -84,5 +45,6 @@ Blue: the model that answers the user. Violet: our search. Orange: errors.
 | [RESULTS.md](RESULTS.md) | Results and plots |
 | [TESTING.md](TESTING.md) | How we tested |
 | [rag_mcp/](rag_mcp/README.md) | MCP server with tool search, works with any model |
+| [diagrams/](diagrams/) | Diagrams as SVG files, free to reuse and edit |
 | `data/` | Tools and test questions |
 | `results/` | Data of every run and the plot script |

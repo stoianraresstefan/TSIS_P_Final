@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 318" width="1180" height="318" role="img" aria-labelledby="title desc">
+  <title id="title">The paper&#x27;s method and ours</title>
+  <desc id="desc">The paper shows the LLM the 1 best tool. We rerank the 20 best and show the LLM 5. On Claude Sonnet 5.5 with 525 tools, accuracy is 63% for the paper&#x27;s method and 96% for ours.</desc>
+  <style>
+    .background { fill: #1a1a19; stroke: #3a3a37 }
+    .gray { fill: #444441; stroke: #888780 }
+    .teal { fill: #085041; stroke: #1d9e75 }
+    .purple { fill: #3c3489; stroke: #7f77dd }
+    .optional { stroke-dasharray: 6 4 }
+    .arrow { fill: none; stroke: #a3a29a; stroke-width: 1.5; marker-end: url(#head) }
+    .error { fill: none; stroke: #f0997b; stroke-width: 1.5; marker-end: url(#head-error) }
+    text { font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 13px; fill: #c2c0b6 }
+    .heading { font-size: 15px; font-weight: 600; fill: #faf9f5 }
+    .title { font-size: 15px; font-weight: 600 }
+    .gray-title { fill: #d3d1c7 }  .gray-text { fill: #b4b2a9 }
+    .teal-title { fill: #9fe1cb }  .teal-text { fill: #5dcaa5 }
+    .purple-title { fill: #cecbf6 }  .purple-text { fill: #afa9ec }
+    .error-text { fill: #f0997b }
+    .score { font-size: 24px; font-weight: 600; fill: #faf9f5 }
+  </style>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M2 1 L8.5 5 L2 9" fill="none" stroke="#a3a29a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="head-error" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M2 1 L8.5 5 L2 9" fill="none" stroke="#f0997b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="1179" height="317" rx="10" class="background"/>
+  <text x="45" y="44" class="heading">Paper</text>
+  <g>
+    <rect x="45" y="62" width="210" height="64" rx="8" class="gray"/>
+  <text x="150.0" y="89.5" class="title gray-title" text-anchor="middle">Question</text>
+  <text x="150.0" y="109.5" class="gray-text" text-anchor="middle">From the user</text>
+  </g>
+  <g>
+    <rect x="305" y="62" width="210" height="64" rx="8" class="teal"/>
+  <text x="410.0" y="89.5" class="title teal-title" text-anchor="middle">Search by meaning</text>
+  <text x="410.0" y="109.5" class="teal-text" text-anchor="middle">Keeps the 1 best</text>
+  </g>
+  <g>
+    <rect x="825" y="62" width="210" height="64" rx="8" class="purple"/>
+  <text x="930.0" y="89.5" class="title purple-title" text-anchor="middle">LLM</text>
+  <text x="930.0" y="109.5" class="purple-text" text-anchor="middle">Sees only that tool</text>
+  </g>
+  <path d="M255 94 H302" class="arrow"/>
+  <path d="M515 94 H822" class="arrow"/>
+  <text x="45" y="172" class="heading">Ours</text>
+  <g>
+    <rect x="45" y="190" width="210" height="64" rx="8" class="gray"/>
+  <text x="150.0" y="217.5" class="title gray-title" text-anchor="middle">Question</text>
+  <text x="150.0" y="237.5" class="gray-text" text-anchor="middle">From the user</text>
+  </g>
+  <g>
+    <rect x="305" y="190" width="210" height="64" rx="8" class="teal"/>
+  <text x="410.0" y="217.5" class="title teal-title" text-anchor="middle">Search by meaning</text>
+  <text x="410.0" y="237.5" class="teal-text" text-anchor="middle">Keeps the 20 best</text>
+  </g>
+  <g>
+    <rect x="565" y="190" width="210" height="64" rx="8" class="teal"/>
+  <text x="670.0" y="217.5" class="title teal-title" text-anchor="middle">Rerank</text>
+  <text x="670.0" y="237.5" class="teal-text" text-anchor="middle">Keeps the 5 best</text>
+  </g>
+  <g>
+    <rect x="825" y="190" width="210" height="64" rx="8" class="purple"/>
+  <text x="930.0" y="217.5" class="title purple-title" text-anchor="middle">LLM</text>
+  <text x="930.0" y="237.5" class="purple-text" text-anchor="middle">Picks one of the 5</text>
+  </g>
+  <path d="M255 222 H302" class="arrow"/>
+  <path d="M515 222 H562" class="arrow"/>
+  <path d="M775 222 H822" class="arrow"/>
+  <text x="670.0" y="180" class="error-text" text-anchor="middle">New</text>
+  <text x="1110" y="44" class="heading" text-anchor="middle">Accuracy*</text>
+  <text x="1110" y="103" class="score" text-anchor="middle">63%</text>
+  <text x="1110" y="231" class="score" text-anchor="middle">96%</text>
+  <rect x="45" y="284" width="12" height="12" rx="3" fill="#1d9e75"/>
+  <text x="65" y="295">Search</text>
+  <rect x="135" y="284" width="12" height="12" rx="3" fill="#7f77dd"/>
+  <text x="155" y="295">LLM</text>
+  <text x="1150" y="295" text-anchor="end">* Claude Sonnet 5.5, 100 questions, 525 tools</text>
+</svg>

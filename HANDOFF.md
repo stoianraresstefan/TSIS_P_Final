@@ -34,26 +34,9 @@ The paper also grows the number of tools from 1 to 11,100. Below 30 tools the mo
 
 ## 3. What we do differently
 
-```mermaid
-%%{init: {"flowchart": {"wrappingWidth": 320}}}%%
-flowchart LR
-    subgraph paper["Paper"]
-        direction TB
-        p1["User question"] --> p2["Search all tools"]
-        p2 -->|"1 best tool"| p3["Model uses that tool"]
-    end
-    subgraph ours["Our best version"]
-        direction TB
-        o1["User question"] --> o2["Search 525 tools"]
-        o2 -->|"20 best tools"| o3["<b>New:</b> reranking model reorders them"]
-        o3 -->|"<b>New:</b> 5 best tools"| o4["Model picks one of the 5"]
-    end
-    paper ~~~ ours
-    classDef added fill:#257de0,stroke:#1757ac,color:#ffffff
-    class o3,o4 added
-```
+![The paper shows the model the 1 best tool. We rerank the 20 best and show the model 5](diagrams/paper_vs_ours.svg)
 
-Blue marks what we added. The [README](README.md#how-it-works) has the full diagram of our server.
+The [README](README.md#how-it-works) has the full diagram of our server. Both diagrams are SVG files in [diagrams/](diagrams/), so you can reuse them in slides.
 
 ## 4. What we found
 
@@ -86,15 +69,15 @@ One difference to remember: we check which tool the model picks and stop there, 
 
 ## 6. How to continue
 
-1. Set up the server with [rag_mcp/README.md](rag_mcp/README.md).
-2. Run an open-source model on the 100 `test` questions in `data/queries.csv`.
-3. Count an answer as correct if the **first** tool called is in the `accepted` column.
-4. Compare with our numbers in [RESULTS.md](RESULTS.md).
+1. Set up `rag_mcp/` with its [README](rag_mcp/README.md).
+2. Start your model in Ollama, vLLM or LM Studio.
+3. Run the main test with [run_tests.py](rag_mcp/run_tests.py). The commands are in [TESTING.md](TESTING.md#run-the-tests).
+4. Compare the accuracy it prints with [RESULTS.md](RESULTS.md).
 
 | Keep in mind | Reason |
 |---|---|
 | Choose settings on the 25 `dev` questions only | Tuning on `test` makes the results look better than they are |
 | Our numbers skip the `find_tools` step | We searched with the user's exact question, while the server lets the model write the search |
-| The script that ran our tests is not in the repo | You need a small loop over `queries.csv` |
+| Showing all 525 tools needs room for about 160,000 tokens | Many open-source models cannot fit that, so skip that method if needed |
 
 Test rules and data sources are in [TESTING.md](TESTING.md).
