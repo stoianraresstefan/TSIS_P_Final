@@ -1,0 +1,501 @@
+query_id,method,correct,selected,right_tool_shown,search_rank,prompt_tokens,completion_tokens,search_s,model_s,cost_usd
+q001,No RAG-MCP (all 525 tools),True,yahoo-finance__get_dividends,True,,159017,67,0.0,1.53,0.0190715
+q001,"RAG-MCP, 1 tool (paper's method)",True,yahoo-finance__get_dividends,True,1,1151,67,19.128,1.045,0.00527
+q001,"RAG-MCP, 1 tool + reranking",True,yahoo-finance__get_dividends,True,1,1152,67,4.706,1.054,0.005274
+q001,"RAG-MCP, 5 tools",True,yahoo-finance__get_dividends,True,1,1886,67,19.567,1.088,0.00821
+q001,"RAG-MCP, 5 tools + reranking",True,yahoo-finance__get_dividends,True,1,2331,67,4.671,1.093,0.009989999999999999
+q002,No RAG-MCP (all 525 tools),True,yahoo-finance__get_recommendations,True,,159018,133,0.0,1.579,0.0197355
+q002,"RAG-MCP, 1 tool (paper's method)",True,yahoo-finance__get_recommendations,True,1,1156,70,0.066,0.983,0.00532
+q002,"RAG-MCP, 1 tool + reranking",True,investor__get_ticker_data,True,1,1390,118,1.007,1.088,0.006736
+q002,"RAG-MCP, 5 tools",True,yahoo-finance__get_recommendations,True,1,1859,70,0.064,1.132,0.008132
+q002,"RAG-MCP, 5 tools + reranking",True,investor__get_ticker_data,True,1,2077,66,1.006,1.054,0.008964
+q003,No RAG-MCP (all 525 tools),True,npm-sentinel-mcp__npmVulnerabilities,True,,159008,78,0.0,1.957,0.019145500000000003
+q003,"RAG-MCP, 1 tool (paper's method)",False,npm-sentinel-mcp__npmPackageReadme,False,2,1188,141,0.064,1.47,0.006158
+q003,"RAG-MCP, 1 tool + reranking",True,npm-sentinel-mcp__npmVulnerabilities,True,1,1193,78,1.306,0.971,0.005548
+q003,"RAG-MCP, 5 tools",True,npm-sentinel-mcp__npmVulnerabilities,True,2,1863,78,0.062,1.009,0.008228
+q003,"RAG-MCP, 5 tools + reranking",True,npm-sentinel-mcp__npmVulnerabilities,True,1,1847,78,1.303,1.004,0.008164000000000001
+q007,No RAG-MCP (all 525 tools),True,npm-sentinel-mcp__npmLicenseCompatibility,True,,159030,91,0.0,1.418,0.019363500000000002
+q007,"RAG-MCP, 1 tool (paper's method)",True,npm-sentinel-mcp__npmLicenseCompatibility,True,1,1223,91,0.061,1.178,0.005798
+q007,"RAG-MCP, 1 tool + reranking",True,npm-sentinel-mcp__npmLicenseCompatibility,True,1,1221,91,1.408,1.078,0.00579
+q007,"RAG-MCP, 5 tools",True,npm-sentinel-mcp__npmLicenseCompatibility,True,1,1865,91,0.06,1.1,0.008366
+q007,"RAG-MCP, 5 tools + reranking",True,npm-sentinel-mcp__npmLicenseCompatibility,True,1,1870,91,1.408,1.051,0.008386000000000001
+q008,No RAG-MCP (all 525 tools),True,hugeicons__search_icons,True,,159013,65,0.0,1.44,0.0190355
+q008,"RAG-MCP, 1 tool (paper's method)",False,hugeicons__list_icons,False,3,1107,40,0.062,0.909,0.004824
+q008,"RAG-MCP, 1 tool + reranking",True,hugeicons__search_icons,True,1,1171,65,1.01,0.947,0.00533
+q008,"RAG-MCP, 5 tools",True,hugeicons__search_icons,True,3,1733,65,0.062,1.02,0.007578
+q008,"RAG-MCP, 5 tools + reranking",True,hugeicons__search_icons,True,1,1792,65,1.009,1.003,0.007814
+q009,No RAG-MCP (all 525 tools),True,opgg-mcp__esports-lol-schedules,True,,159008,47,0.0,1.524,0.018835499999999998
+q009,"RAG-MCP, 1 tool (paper's method)",True,opgg-mcp__esports-lol-schedules,True,1,1110,47,0.061,0.938,0.004906
+q009,"RAG-MCP, 1 tool + reranking",True,opgg-mcp__esports-lol-schedules,True,1,1109,47,1.136,0.954,0.004901999999999999
+q009,"RAG-MCP, 5 tools",True,opgg-mcp__esports-lol-schedules,True,1,2707,47,0.062,1.008,0.011294
+q009,"RAG-MCP, 5 tools + reranking",True,opgg-mcp__esports-lol-schedules,True,1,3829,47,1.137,1.052,0.015782
+q010,No RAG-MCP (all 525 tools),True,opgg-mcp__tft-recommend-champion-for-item,True,,159037,87,0.0,1.393,0.0193515
+q010,"RAG-MCP, 1 tool (paper's method)",True,opgg-mcp__tft-recommend-champion-for-item,True,1,4398,87,0.061,1.064,0.018458
+q010,"RAG-MCP, 1 tool + reranking",True,opgg-mcp__tft-recommend-champion-for-item,True,1,4399,87,1.194,1.108,0.018462
+q010,"RAG-MCP, 5 tools",True,opgg-mcp__tft-recommend-champion-for-item,True,1,7576,87,0.062,1.129,0.03117
+q010,"RAG-MCP, 5 tools + reranking",True,opgg-mcp__tft-recommend-champion-for-item,True,1,5758,87,1.193,1.099,0.023898
+q012,No RAG-MCP (all 525 tools),True,pdf-reader-mcp__read_pdf,True,,159021,148,0.0,2.78,0.0198975
+q012,"RAG-MCP, 1 tool (paper's method)",False,,False,6,1192,158,0.061,1.637,0.006344000000000001
+q012,"RAG-MCP, 1 tool + reranking",True,pdf-reader-mcp__read_pdf,True,1,1569,93,1.011,1.054,0.007202
+q012,"RAG-MCP, 5 tools",False,,False,6,1602,242,0.062,3.187,0.008824
+q012,"RAG-MCP, 5 tools + reranking",True,pdf-reader-mcp__read_pdf,True,1,2472,143,1.012,1.493,0.011314
+q013,No RAG-MCP (all 525 tools),True,howtocook-mcp__mcp_howtocook_getRecipesByCategory,True,,159013,79,0.0,1.732,0.0191755
+q013,"RAG-MCP, 1 tool (paper's method)",False,howtocook-mcp__mcp_howtocook_getAllRecipes,False,2,1167,77,0.062,1.013,0.0054340000000000005
+q013,"RAG-MCP, 1 tool + reranking",True,howtocook-mcp__mcp_howtocook_getRecipesByCategory,True,1,1309,79,1.08,0.975,0.006022
+q013,"RAG-MCP, 5 tools",True,howtocook-mcp__mcp_howtocook_getRecipesByCategory,True,2,2158,79,0.06,1.014,0.009418
+q013,"RAG-MCP, 5 tools + reranking",True,howtocook-mcp__mcp_howtocook_getRecipesByCategory,True,1,2263,79,1.096,1.006,0.009838
+q014,No RAG-MCP (all 525 tools),True,biomcp__trial_locations_getter,True,,159022,72,0.0,1.784,0.0191415
+q014,"RAG-MCP, 1 tool (paper's method)",False,biomcp__trial_searcher,False,2,2657,113,0.068,1.322,0.011753999999999999
+q014,"RAG-MCP, 1 tool + reranking",False,biomcp__trial_getter,False,3,1345,69,2.046,1.113,0.006066
+q014,"RAG-MCP, 5 tools",True,biomcp__trial_locations_getter,True,2,6241,72,0.063,1.033,0.025679999999999998
+q014,"RAG-MCP, 5 tools + reranking",True,biomcp__trial_locations_getter,True,3,3669,72,2.043,0.991,0.015392000000000001
+q015,No RAG-MCP (all 525 tools),True,biomcp__trial_outcomes_getter,True,,159017,74,0.0,1.475,0.019141500000000002
+q015,"RAG-MCP, 1 tool (paper's method)",True,biomcp__trial_outcomes_getter,True,1,1284,74,0.062,1.035,0.005872
+q015,"RAG-MCP, 1 tool + reranking",True,biomcp__trial_outcomes_getter,True,1,1284,74,2.035,1.028,0.005872
+q015,"RAG-MCP, 5 tools",True,biomcp__trial_outcomes_getter,True,1,3681,74,0.062,1.141,0.01546
+q015,"RAG-MCP, 5 tools + reranking",True,biomcp__trial_outcomes_getter,True,1,3650,74,2.036,1.056,0.015336
+q016,No RAG-MCP (all 525 tools),True,ygocdb__search_cards,True,,159020,63,0.0,1.423,0.0190435
+q016,"RAG-MCP, 1 tool (paper's method)",True,ygocdb__search_cards,True,1,1173,63,0.063,0.969,0.005318
+q016,"RAG-MCP, 1 tool + reranking",True,ygocdb__search_cards,True,1,1172,63,1.183,1.353,0.0021472
+q016,"RAG-MCP, 5 tools",True,ygocdb__search_cards,True,1,1738,63,0.063,1.013,0.007578
+q016,"RAG-MCP, 5 tools + reranking",True,ygocdb__search_cards,True,1,1899,63,1.183,1.048,0.008222
+q017,No RAG-MCP (all 525 tools),True,ygocdb__get_card_image,True,,159024,64,0.0,1.462,0.0190695
+q017,"RAG-MCP, 1 tool (paper's method)",True,ygocdb__get_card_image,True,1,1167,64,0.063,1.024,0.005304
+q017,"RAG-MCP, 1 tool + reranking",False,ygocdb__get_card_by_id,False,2,1166,66,1.234,0.943,0.00532
+q017,"RAG-MCP, 5 tools",True,ygocdb__get_card_image,True,1,1684,64,0.061,0.985,0.007371999999999999
+q017,"RAG-MCP, 5 tools + reranking",True,ygocdb__get_card_image,True,2,1804,64,1.233,0.972,0.007852
+q018,No RAG-MCP (all 525 tools),True,image-extractor__extract_image_from_url,True,,159019,74,0.0,1.672,0.019149500000000003
+q018,"RAG-MCP, 1 tool (paper's method)",True,image-extractor__extract_image_from_url,True,1,1419,74,0.064,0.987,0.006412
+q018,"RAG-MCP, 1 tool + reranking",False,,False,2,1573,131,1.067,1.591,0.007598
+q018,"RAG-MCP, 5 tools",True,image-extractor__extract_image_from_url,True,1,3266,74,0.062,1.142,0.0138
+q018,"RAG-MCP, 5 tools + reranking",True,image-extractor__extract_image_from_url,True,2,3450,74,1.063,1.044,0.014536
+q020,No RAG-MCP (all 525 tools),True,trends-hub__get-weibo-trending,True,,159008,44,0.0,1.693,0.018805500000000003
+q020,"RAG-MCP, 1 tool (paper's method)",True,trends-hub__get-weibo-trending,True,1,1172,44,0.062,0.92,0.005124
+q020,"RAG-MCP, 1 tool + reranking",True,trends-hub__get-weibo-trending,True,1,1173,44,0.937,2.018,0.005128
+q020,"RAG-MCP, 5 tools",True,trends-hub__get-weibo-trending,True,1,1853,44,0.062,0.983,0.007848
+q020,"RAG-MCP, 5 tools + reranking",True,trends-hub__get-weibo-trending,True,1,1925,44,0.934,0.965,0.008136000000000001
+q021,No RAG-MCP (all 525 tools),True,trends-hub__get-theverge-news,True,,159004,43,0.0,1.722,0.0187795
+q021,"RAG-MCP, 1 tool (paper's method)",False,hackernews__getStories,False,4,1195,270,0.061,4.659,0.007476
+q021,"RAG-MCP, 1 tool + reranking",True,trends-hub__get-theverge-news,True,1,1164,43,0.926,0.968,0.005082000000000001
+q021,"RAG-MCP, 5 tools",True,trends-hub__get-theverge-news,True,4,1655,43,0.062,0.915,0.007046
+q021,"RAG-MCP, 5 tools + reranking",True,trends-hub__get-theverge-news,True,1,1761,43,0.923,0.904,0.00747
+q022,No RAG-MCP (all 525 tools),True,trends-hub__get-weread-rank,True,,159010,64,0.0,1.382,0.0190135
+q022,"RAG-MCP, 1 tool (paper's method)",True,trends-hub__get-weread-rank,True,1,1333,64,0.065,0.977,0.005967999999999999
+q022,"RAG-MCP, 1 tool + reranking",True,trends-hub__get-weread-rank,True,1,1332,64,0.902,1.022,0.005964
+q022,"RAG-MCP, 5 tools",True,trends-hub__get-weread-rank,True,1,2491,64,0.065,1.02,0.0106
+q022,"RAG-MCP, 5 tools + reranking",True,trends-hub__get-weread-rank,True,1,2419,64,0.899,0.982,0.010312
+q024,No RAG-MCP (all 525 tools),True,osm-mcp-server__geocode_address,True,,159018,81,0.0,1.65,0.0192155
+q024,"RAG-MCP, 1 tool (paper's method)",False,,False,2,1439,264,0.064,2.537,0.008392
+q024,"RAG-MCP, 1 tool + reranking",False,osm-mcp-server__explore_area,False,2,1469,259,1.833,2.136,0.008462
+q024,"RAG-MCP, 5 tools",True,osm-mcp-server__geocode_address,True,2,3445,77,0.065,1.019,0.014546
+q024,"RAG-MCP, 5 tools + reranking",True,osm-mcp-server__geocode_address,True,2,3510,77,1.827,1.037,0.014806
+q025,No RAG-MCP (all 525 tools),True,osm-mcp-server__find_ev_charging_stations,True,,159013,101,0.0,1.403,0.019395500000000003
+q025,"RAG-MCP, 1 tool (paper's method)",True,osm-mcp-server__find_ev_charging_stations,True,1,1630,101,0.061,1.082,0.007526000000000001
+q025,"RAG-MCP, 1 tool + reranking",True,osm-mcp-server__find_ev_charging_stations,True,1,1631,101,1.873,1.146,0.00753
+q025,"RAG-MCP, 5 tools",True,osm-mcp-server__find_ev_charging_stations,True,1,3896,101,0.061,1.201,0.01659
+q025,"RAG-MCP, 5 tools + reranking",True,osm-mcp-server__find_ev_charging_stations,True,1,3999,101,1.865,1.057,0.017002
+q026,No RAG-MCP (all 525 tools),True,osm-mcp-server__suggest_meeting_point,True,,159049,162,0.0,1.611,0.0201495
+q026,"RAG-MCP, 1 tool (paper's method)",True,osm-mcp-server__suggest_meeting_point,True,1,1585,154,0.077,1.249,0.007876000000000001
+q026,"RAG-MCP, 1 tool + reranking",True,osm-mcp-server__suggest_meeting_point,True,1,1586,154,2.643,1.254,0.00788
+q026,"RAG-MCP, 5 tools",True,osm-mcp-server__suggest_meeting_point,True,1,3890,154,0.076,1.383,0.017096
+q026,"RAG-MCP, 5 tools + reranking",True,osm-mcp-server__suggest_meeting_point,True,1,3758,154,2.631,1.227,0.016568
+q027,No RAG-MCP (all 525 tools),True,osm-mcp-server__analyze_commute,True,,159034,188,0.0,2.164,0.0203495
+q027,"RAG-MCP, 1 tool (paper's method)",True,osm-mcp-server__analyze_commute,True,1,1751,188,0.074,1.384,0.008879999999999999
+q027,"RAG-MCP, 1 tool + reranking",True,osm-mcp-server__analyze_commute,True,1,1749,188,2.098,1.387,0.008872
+q027,"RAG-MCP, 5 tools",True,osm-mcp-server__analyze_commute,True,1,4116,188,0.079,1.41,0.01834
+q027,"RAG-MCP, 5 tools + reranking",True,osm-mcp-server__analyze_commute,True,1,3813,190,2.09,1.439,0.017148
+q028,No RAG-MCP (all 525 tools),True,osm-mcp-server__find_schools_nearby,True,,159018,150,0.0,1.557,0.0199055
+q028,"RAG-MCP, 1 tool (paper's method)",True,osm-mcp-server__find_schools_nearby,True,1,1567,150,0.062,1.186,0.007764
+q028,"RAG-MCP, 1 tool + reranking",True,osm-mcp-server__find_schools_nearby,True,1,1569,150,1.901,1.246,0.007772
+q028,"RAG-MCP, 5 tools",True,osm-mcp-server__find_schools_nearby,True,1,3680,150,0.061,1.266,0.016215999999999998
+q028,"RAG-MCP, 5 tools + reranking",True,osm-mcp-server__find_schools_nearby,True,1,3770,150,1.901,1.192,0.016576
+q029,No RAG-MCP (all 525 tools),True,Bazi__getChineseCalendar,True,,159021,84,0.0,1.448,0.019257500000000004
+q029,"RAG-MCP, 1 tool (paper's method)",False,,False,2,1279,325,0.062,3.246,0.008362
+q029,"RAG-MCP, 1 tool + reranking",True,Bazi__getChineseCalendar,True,1,1212,84,1.107,0.968,0.005684
+q029,"RAG-MCP, 5 tools",True,Bazi__getChineseCalendar,True,2,2417,84,0.061,1.021,0.010504
+q029,"RAG-MCP, 5 tools + reranking",True,Bazi__getChineseCalendar,True,1,2429,84,1.107,1.107,0.010551999999999999
+q031,No RAG-MCP (all 525 tools),True,maven-deps-server__check_maven_version_exists,True,,159023,85,0.0,1.398,0.0192755
+q031,"RAG-MCP, 1 tool (paper's method)",False,maven-deps-server__get_latest_release,False,3,1300,127,0.063,1.357,0.0064659999999999995
+q031,"RAG-MCP, 1 tool + reranking",True,maven-deps-server__check_maven_version_exists,True,1,1255,85,1.415,0.977,0.005866
+q031,"RAG-MCP, 5 tools",True,maven-deps-server__check_maven_version_exists,True,3,2507,85,0.061,1.036,0.010874
+q031,"RAG-MCP, 5 tools + reranking",True,maven-deps-server__check_maven_version_exists,True,1,2498,85,1.416,1.124,0.010838
+q032,No RAG-MCP (all 525 tools),True,met-museum__search-museum-objects,True,,159018,91,0.0,2.993,0.019315500000000003
+q032,"RAG-MCP, 1 tool (paper's method)",True,met-museum__search-museum-objects,True,1,1424,91,0.063,1.088,0.006602
+q032,"RAG-MCP, 1 tool + reranking",True,met-museum__search-museum-objects,True,1,1427,90,0.964,1.091,0.0066040000000000005
+q032,"RAG-MCP, 5 tools",True,met-museum__search-museum-objects,True,1,2052,90,0.063,1.057,0.009104000000000001
+q032,"RAG-MCP, 5 tools + reranking",True,met-museum__search-museum-objects,True,1,2442,90,0.965,1.108,0.010664
+q033,No RAG-MCP (all 525 tools),True,met-museum__list-departments,True,,159022,39,0.0,1.323,0.0188115
+q033,"RAG-MCP, 1 tool (paper's method)",True,met-museum__list-departments,True,1,1155,39,0.061,0.917,0.005006
+q033,"RAG-MCP, 1 tool + reranking",True,met-museum__list-departments,True,1,1153,39,1.014,1.052,0.004998
+q033,"RAG-MCP, 5 tools",True,met-museum__list-departments,True,1,1954,39,0.063,0.911,0.008202
+q033,"RAG-MCP, 5 tools + reranking",True,met-museum__list-departments,True,1,2212,39,1.015,0.926,0.009234000000000001
+q035,No RAG-MCP (all 525 tools),True,mcp-github-trending__get_github_trending_developers,True,,159010,70,0.0,1.783,0.0190735
+q035,"RAG-MCP, 1 tool (paper's method)",True,mcp-github-trending__get_github_trending_developers,True,1,1205,70,0.063,1.052,0.005516
+q035,"RAG-MCP, 1 tool + reranking",True,mcp-github-trending__get_github_trending_developers,True,1,1204,70,0.874,0.987,0.0055119999999999995
+q035,"RAG-MCP, 5 tools",True,mcp-github-trending__get_github_trending_developers,True,1,1808,70,0.062,1.03,0.007928000000000001
+q035,"RAG-MCP, 5 tools + reranking",True,mcp-github-trending__get_github_trending_developers,True,1,2196,70,0.871,1.019,0.00948
+q036,No RAG-MCP (all 525 tools),True,searxng__pdf_merger,True,,159047,132,0.0,1.666,0.019841499999999998
+q036,"RAG-MCP, 1 tool (paper's method)",True,searxng__pdf_merger,True,1,1226,181,0.064,1.505,0.006710000000000001
+q036,"RAG-MCP, 1 tool + reranking",True,searxng__pdf_merger,True,1,1225,190,1.023,1.701,0.006796
+q036,"RAG-MCP, 5 tools",True,searxng__pdf_merger,True,1,2425,132,0.066,1.227,0.011016
+q036,"RAG-MCP, 5 tools + reranking",True,searxng__pdf_merger,True,1,2247,132,1.024,1.184,0.010304
+q037,No RAG-MCP (all 525 tools),False,pdf-reader-mcp__read_pdf,True,,159023,214,0.0,2.217,0.0205655
+q037,"RAG-MCP, 1 tool (paper's method)",True,searxng__pdf_splitter,True,1,1266,471,0.066,3.545,0.00977
+q037,"RAG-MCP, 1 tool + reranking",True,searxng__pdf_splitter,True,1,1269,444,0.918,5.005,0.0059786
+q037,"RAG-MCP, 5 tools",True,searxng__pdf_splitter,True,1,2056,361,0.077,3.252,0.01183
+q037,"RAG-MCP, 5 tools + reranking",False,pdf-reader-mcp__read_pdf,True,1,2320,242,0.918,2.026,0.011696000000000002
+q038,No RAG-MCP (all 525 tools),False,desktop-commander__start_process,True,,159047,514,0.0,3.793,0.023661500000000002
+q038,"RAG-MCP, 1 tool (paper's method)",True,searxng__text_encoding_converter,True,1,1319,436,0.062,3.516,0.009632
+q038,"RAG-MCP, 1 tool + reranking",True,searxng__text_encoding_converter,True,1,1318,245,1.47,2.075,0.007717999999999999
+q038,"RAG-MCP, 5 tools",True,searxng__text_encoding_converter,True,1,2592,160,0.063,1.387,0.011963999999999999
+q038,"RAG-MCP, 5 tools + reranking",True,searxng__text_encoding_converter,True,1,2819,362,1.47,3.079,0.014892
+q040,No RAG-MCP (all 525 tools),True,searxng__text_diff,True,,159035,137,0.0,1.858,0.0198435
+q040,"RAG-MCP, 1 tool (paper's method)",False,,False,2,1816,277,0.063,3.022,0.01003
+q040,"RAG-MCP, 1 tool + reranking",True,searxng__text_diff,True,1,1225,137,2.043,1.156,0.006266
+q040,"RAG-MCP, 5 tools",True,searxng__text_diff,True,2,2897,137,0.07,1.714,0.012954
+q040,"RAG-MCP, 5 tools + reranking",True,searxng__text_diff,True,1,2933,137,2.043,1.524,0.013098
+q041,No RAG-MCP (all 525 tools),True,mcp-server-chart__generate_sankey_chart,True,,159042,162,0.0,2.267,0.0201215
+q041,"RAG-MCP, 1 tool (paper's method)",False,mcp-server-chart__generate_flow_diagram,False,2,1580,197,0.064,1.419,0.008286
+q041,"RAG-MCP, 1 tool + reranking",False,,False,2,1547,406,1.262,3.996,0.010244
+q041,"RAG-MCP, 5 tools",True,mcp-server-chart__generate_sankey_chart,True,2,3925,162,0.066,1.279,0.017316
+q041,"RAG-MCP, 5 tools + reranking",True,mcp-server-chart__generate_sankey_chart,True,2,3645,154,1.263,1.235,0.016116
+q042,No RAG-MCP (all 525 tools),True,mcp-server-chart__generate_pie_chart,True,,159033,148,0.0,1.758,0.0199455
+q042,"RAG-MCP, 1 tool (paper's method)",True,mcp-server-chart__generate_pie_chart,True,1,1529,148,0.064,1.26,0.007592
+q042,"RAG-MCP, 1 tool + reranking",True,mcp-server-chart__generate_pie_chart,True,1,1529,148,1.251,1.191,0.007592
+q042,"RAG-MCP, 5 tools",True,mcp-server-chart__generate_pie_chart,True,1,3446,148,0.061,1.265,0.01526
+q042,"RAG-MCP, 5 tools + reranking",True,mcp-server-chart__generate_pie_chart,True,1,3738,148,1.254,1.272,0.016428
+q043,No RAG-MCP (all 525 tools),True,mcp-server-chart__generate_radar_chart,True,,159035,159,0.0,2.417,0.0200635
+q043,"RAG-MCP, 1 tool (paper's method)",False,,False,2,1552,267,0.062,2.342,0.008874
+q043,"RAG-MCP, 1 tool + reranking",False,,False,8,1539,284,1.394,2.644,0.008992
+q043,"RAG-MCP, 5 tools",True,mcp-server-chart__generate_radar_chart,True,2,3475,159,0.063,1.204,0.015486
+q043,"RAG-MCP, 5 tools + reranking",False,,False,8,5047,282,1.395,2.702,0.023004
+q044,No RAG-MCP (all 525 tools),True,mcp-server-chart__generate_fishbone_diagram,True,,159035,303,0.0,2.393,0.0215035
+q044,"RAG-MCP, 1 tool (paper's method)",True,mcp-server-chart__generate_fishbone_diagram,True,1,1553,296,0.062,1.982,0.0056892
+q044,"RAG-MCP, 1 tool + reranking",True,mcp-server-chart__generate_fishbone_diagram,True,1,1552,257,2.016,1.817,0.0052952
+q044,"RAG-MCP, 5 tools",True,mcp-server-chart__generate_fishbone_diagram,True,1,3797,257,0.063,1.843,0.017754000000000002
+q044,"RAG-MCP, 5 tools + reranking",True,mcp-server-chart__generate_fishbone_diagram,True,1,3446,258,2.019,1.842,0.01636
+q045,No RAG-MCP (all 525 tools),True,mcp-server-chart__generate_word_cloud_chart,True,,159024,143,0.0,1.83,0.019859500000000002
+q045,"RAG-MCP, 1 tool (paper's method)",True,mcp-server-chart__generate_word_cloud_chart,True,1,1454,117,0.066,1.081,0.006982
+q045,"RAG-MCP, 1 tool + reranking",True,mcp-server-chart__generate_word_cloud_chart,True,1,1455,143,1.131,1.147,0.007246000000000001
+q045,"RAG-MCP, 5 tools",True,mcp-server-chart__generate_word_cloud_chart,True,1,2978,117,0.065,1.1,0.013078
+q045,"RAG-MCP, 5 tools + reranking",True,mcp-server-chart__generate_word_cloud_chart,True,1,3381,143,1.131,1.205,0.01495
+q046,No RAG-MCP (all 525 tools),True,mcp-server-chart__generate_venn_chart,True,,159024,182,0.0,2.16,0.0202495
+q046,"RAG-MCP, 1 tool (paper's method)",True,mcp-server-chart__generate_venn_chart,True,1,1660,339,0.067,2.95,0.010026
+q046,"RAG-MCP, 1 tool + reranking",True,mcp-server-chart__generate_venn_chart,True,1,1659,180,1.499,1.378,0.008432
+q046,"RAG-MCP, 5 tools",True,mcp-server-chart__generate_venn_chart,True,1,5137,180,0.063,1.401,0.022344
+q046,"RAG-MCP, 5 tools + reranking",True,mcp-server-chart__generate_venn_chart,True,1,3773,249,1.5,2.011,0.017578
+q047,No RAG-MCP (all 525 tools),True,wuwa-mcp__get_character_info,True,,159018,69,0.0,1.442,0.0190955
+q047,"RAG-MCP, 1 tool (paper's method)",True,wuwa-mcp__get_character_info,True,1,1263,69,0.062,1.033,0.005738
+q047,"RAG-MCP, 1 tool + reranking",True,wuwa-mcp__get_character_info,True,1,1262,69,1.191,0.944,0.005734
+q047,"RAG-MCP, 5 tools",True,wuwa-mcp__get_character_info,True,1,5873,69,0.063,1.196,0.024178
+q047,"RAG-MCP, 5 tools + reranking",True,wuwa-mcp__get_character_info,True,1,3762,69,1.192,1.011,0.015733999999999998
+q048,No RAG-MCP (all 525 tools),True,wuwa-mcp__get_artifact_info,True,,159023,77,0.0,1.497,0.0191955
+q048,"RAG-MCP, 1 tool (paper's method)",False,,False,9,1263,213,0.062,2.311,0.007178
+q048,"RAG-MCP, 1 tool + reranking",True,wuwa-mcp__get_artifact_info,True,1,1272,77,1.191,0.999,0.005854000000000001
+q048,"RAG-MCP, 5 tools",False,,False,9,5905,241,0.062,2.772,0.026026
+q048,"RAG-MCP, 5 tools + reranking",True,wuwa-mcp__get_artifact_info,True,1,3734,77,1.192,1.003,0.015702
+q049,No RAG-MCP (all 525 tools),True,yfmcp__get_top,True,,159012,112,0.0,1.601,0.0195015
+q049,"RAG-MCP, 1 tool (paper's method)",True,yfmcp__get_top,True,1,1384,89,0.062,1.061,0.006422
+q049,"RAG-MCP, 1 tool + reranking",True,yfmcp__get_top,True,1,1387,89,1.014,1.123,0.006434
+q049,"RAG-MCP, 5 tools",True,yfmcp__get_top,True,1,2039,89,0.063,1.018,0.009042000000000001
+q049,"RAG-MCP, 5 tools + reranking",True,yfmcp__get_top,True,1,2363,89,1.014,1.117,0.010338
+q050,No RAG-MCP (all 525 tools),True,wikipedia__get_sections,True,,159014,63,0.0,1.386,0.0190195
+q050,"RAG-MCP, 1 tool (paper's method)",True,wikipedia__get_sections,True,1,1141,63,0.079,0.963,0.00519
+q050,"RAG-MCP, 1 tool + reranking",False,wikipedia__get_article,False,4,1138,62,1.927,0.966,0.005168000000000001
+q050,"RAG-MCP, 5 tools",True,wikipedia__get_sections,True,1,1714,63,0.063,0.97,0.007482
+q050,"RAG-MCP, 5 tools + reranking",True,wikipedia__get_sections,True,4,1762,63,1.927,0.944,0.007674
+q051,No RAG-MCP (all 525 tools),True,wikipedia__get_links,True,,159017,64,0.0,1.447,0.0190415
+q051,"RAG-MCP, 1 tool (paper's method)",False,wikipedia__get_related_topics,False,2,1182,89,0.064,1.207,0.005614
+q051,"RAG-MCP, 1 tool + reranking",True,wikipedia__get_links,True,1,1144,64,1.918,1.234,0.005212
+q051,"RAG-MCP, 5 tools",True,wikipedia__get_links,True,2,1620,64,0.062,1.218,0.007116
+q051,"RAG-MCP, 5 tools + reranking",True,wikipedia__get_links,True,1,1742,64,1.922,1.295,0.007604
+q052,No RAG-MCP (all 525 tools),True,okppt__convert_svg_to_png,True,,159016,76,0.0,1.962,0.0191575
+q052,"RAG-MCP, 1 tool (paper's method)",True,okppt__convert_svg_to_png,True,1,1287,76,0.061,1.175,0.0059039999999999995
+q052,"RAG-MCP, 1 tool + reranking",True,okppt__convert_svg_to_png,True,1,1286,76,0.986,1.117,0.0059
+q052,"RAG-MCP, 5 tools",True,okppt__convert_svg_to_png,True,1,3165,107,0.063,1.081,0.013726
+q052,"RAG-MCP, 5 tools + reranking",True,okppt__convert_svg_to_png,True,1,2185,107,0.986,1.237,0.009806
+q053,No RAG-MCP (all 525 tools),True,okppt__insert_svg,True,,159031,136,0.0,1.598,0.019817500000000002
+q053,"RAG-MCP, 1 tool (paper's method)",False,ppt__manage_image,False,11,1739,176,0.061,1.298,0.008712000000000001
+q053,"RAG-MCP, 1 tool + reranking",True,okppt__insert_svg,True,1,2073,136,2.006,1.165,0.009648
+q053,"RAG-MCP, 5 tools",False,ppt__manage_image,False,11,4371,153,0.061,1.291,0.01901
+q053,"RAG-MCP, 5 tools + reranking",True,okppt__insert_svg,True,1,3860,136,2.007,1.19,0.016796
+q054,No RAG-MCP (all 525 tools),True,time__convert_time,True,,159019,125,0.0,2.455,0.019659500000000003
+q054,"RAG-MCP, 1 tool (paper's method)",False,time__get_current_time,False,2,1183,182,0.064,1.538,0.006548
+q054,"RAG-MCP, 1 tool + reranking",True,time__convert_time,True,1,1320,125,1.483,1.103,0.006526
+q054,"RAG-MCP, 5 tools",True,time__convert_time,True,2,2075,125,0.063,1.157,0.009546
+q054,"RAG-MCP, 5 tools + reranking",True,time__convert_time,True,1,2357,125,1.482,1.114,0.010674
+q055,No RAG-MCP (all 525 tools),True,time__get_current_time,True,,159003,64,0.0,1.483,0.0189855
+q055,"RAG-MCP, 1 tool (paper's method)",True,time__get_current_time,True,1,1169,64,0.063,2.98,0.0032059999999999996
+q055,"RAG-MCP, 1 tool + reranking",True,time__get_current_time,True,1,1169,64,1.561,2.077,0.0032059999999999996
+q055,"RAG-MCP, 5 tools",True,time__get_current_time,True,1,2058,64,0.062,1.018,0.003291
+q055,"RAG-MCP, 5 tools + reranking",True,time__get_current_time,True,1,2217,64,1.558,1.036,0.009504
+q056,No RAG-MCP (all 525 tools),True,kospi-kosdaq__get_stock_market_cap,True,,159028,123,0.0,2.012,0.0196755
+q056,"RAG-MCP, 1 tool (paper's method)",True,kospi-kosdaq__get_stock_market_cap,True,1,1592,123,0.07,1.154,0.007594
+q056,"RAG-MCP, 1 tool + reranking",True,kospi-kosdaq__get_stock_market_cap,True,1,1592,123,1.991,1.15,0.007594
+q056,"RAG-MCP, 5 tools",True,kospi-kosdaq__get_stock_market_cap,True,1,2334,123,0.064,1.147,0.010562
+q056,"RAG-MCP, 5 tools + reranking",True,kospi-kosdaq__get_stock_market_cap,True,1,2650,123,1.986,1.115,0.011826000000000001
+q057,No RAG-MCP (all 525 tools),True,kospi-kosdaq__get_stock_trading_volume,True,,159029,124,0.0,1.592,0.0196895
+q057,"RAG-MCP, 1 tool (paper's method)",False,,False,2,1199,451,0.066,3.996,0.009302
+q057,"RAG-MCP, 1 tool + reranking",True,kospi-kosdaq__get_stock_trading_volume,True,1,1478,124,1.205,1.063,0.007148000000000001
+q057,"RAG-MCP, 5 tools",True,kospi-kosdaq__get_stock_trading_volume,True,2,2143,124,0.063,1.126,0.009808
+q057,"RAG-MCP, 5 tools + reranking",True,kospi-kosdaq__get_stock_trading_volume,True,1,2430,124,1.2,1.151,0.010956
+q058,No RAG-MCP (all 525 tools),True,mermaid-validator__validateMermaid,True,,159019,81,0.0,1.708,0.0192195
+q058,"RAG-MCP, 1 tool (paper's method)",True,mermaid-validator__validateMermaid,True,1,1180,81,0.062,1.062,0.005526
+q058,"RAG-MCP, 1 tool + reranking",True,mermaid-validator__validateMermaid,True,1,1180,81,1.058,1.292,0.005526
+q058,"RAG-MCP, 5 tools",True,mermaid-validator__validateMermaid,True,1,2940,81,0.062,1.163,0.012566
+q058,"RAG-MCP, 5 tools + reranking",True,mermaid-validator__validateMermaid,True,1,2652,81,1.056,1.1,0.011414
+q059,No RAG-MCP (all 525 tools),True,playwright__start_codegen_session,True,,159019,76,0.0,1.603,0.019169500000000003
+q059,"RAG-MCP, 1 tool (paper's method)",True,playwright__start_codegen_session,True,1,1282,76,0.074,0.984,0.005884
+q059,"RAG-MCP, 1 tool + reranking",True,playwright__start_codegen_session,True,1,1282,76,0.881,1.018,0.005884
+q059,"RAG-MCP, 5 tools",True,playwright__start_codegen_session,True,1,2185,76,0.063,1.036,0.009496000000000001
+q059,"RAG-MCP, 5 tools + reranking",True,playwright__start_codegen_session,True,1,2159,76,0.879,1.035,0.009392000000000001
+q060,No RAG-MCP (all 525 tools),True,playwright__playwright_save_as_pdf,True,,159016,72,0.0,1.52,0.0191175
+q060,"RAG-MCP, 1 tool (paper's method)",True,playwright__playwright_save_as_pdf,True,1,1329,72,0.061,0.976,0.006032
+q060,"RAG-MCP, 1 tool + reranking",True,playwright__playwright_save_as_pdf,True,1,1327,72,0.897,1.017,0.006024
+q060,"RAG-MCP, 5 tools",True,playwright__playwright_save_as_pdf,True,1,2058,72,0.062,0.977,0.008948000000000001
+q060,"RAG-MCP, 5 tools + reranking",True,playwright__playwright_save_as_pdf,True,1,2270,72,0.895,1.36,0.009796000000000001
+q061,No RAG-MCP (all 525 tools),True,playwright__playwright_drag,True,,159023,97,0.0,1.834,0.0193955
+q061,"RAG-MCP, 1 tool (paper's method)",True,playwright__playwright_drag,True,1,1186,97,0.062,1.284,0.00571
+q061,"RAG-MCP, 1 tool + reranking",True,playwright__playwright_drag,True,1,1187,97,0.925,1.22,0.005714
+q061,"RAG-MCP, 5 tools",True,playwright__playwright_drag,True,1,1647,97,0.062,1.28,0.007554
+q061,"RAG-MCP, 5 tools + reranking",True,playwright__playwright_drag,True,1,1777,97,0.924,1.188,0.008074
+q062,No RAG-MCP (all 525 tools),True,playwright__playwright_console_logs,True,,159008,63,0.0,1.414,0.0189955
+q062,"RAG-MCP, 1 tool (paper's method)",True,playwright__playwright_console_logs,True,1,1282,63,0.063,1.307,0.0057540000000000004
+q062,"RAG-MCP, 1 tool + reranking",True,playwright__playwright_console_logs,True,1,1281,63,1.552,3.214,0.00575
+q062,"RAG-MCP, 5 tools",True,playwright__playwright_console_logs,True,1,1981,63,0.081,1.241,0.008549999999999999
+q062,"RAG-MCP, 5 tools + reranking",True,playwright__playwright_console_logs,True,1,2466,63,1.547,1.2,0.01049
+q067,No RAG-MCP (all 525 tools),True,coin-flip__get-daily-challenge,True,,159007,44,0.0,1.36,0.018801500000000002
+q067,"RAG-MCP, 1 tool (paper's method)",True,coin-flip__get-daily-challenge,True,1,1113,44,0.063,3.209,0.004888
+q067,"RAG-MCP, 1 tool + reranking",False,,False,2,1435,214,1.907,2.762,0.007876000000000001
+q067,"RAG-MCP, 5 tools",True,coin-flip__get-daily-challenge,True,1,2096,44,0.062,1.004,0.00882
+q067,"RAG-MCP, 5 tools + reranking",True,coin-flip__get-daily-challenge,True,2,2238,44,1.902,1.03,0.009388
+q069,No RAG-MCP (all 525 tools),True,youtube-transcript__get_transcript,True,,159031,112,0.0,1.513,0.0195775
+q069,"RAG-MCP, 1 tool (paper's method)",True,youtube-transcript__get_transcript,True,1,1208,112,0.064,1.985,0.005948
+q069,"RAG-MCP, 1 tool + reranking",True,youtube-transcript__get_transcript,True,1,1208,112,1.051,1.175,0.005948
+q069,"RAG-MCP, 5 tools",True,youtube-transcript__get_transcript,True,1,2552,112,0.063,1.1,0.011324
+q069,"RAG-MCP, 5 tools + reranking",True,youtube-transcript__get_transcript,True,1,2482,112,1.049,1.155,0.011044
+q070,No RAG-MCP (all 525 tools),True,datagov__package_search,True,,159007,82,0.0,2.201,0.0191815
+q070,"RAG-MCP, 1 tool (paper's method)",True,datagov__package_search,True,1,1199,82,0.061,1.026,0.005612
+q070,"RAG-MCP, 1 tool + reranking",True,datagov__package_search,True,1,1201,82,1.923,0.978,0.00562
+q070,"RAG-MCP, 5 tools",True,datagov__package_search,True,1,4352,82,0.063,1.02,0.018223999999999997
+q070,"RAG-MCP, 5 tools + reranking",True,datagov__package_search,True,1,2030,82,1.918,1.576,0.008936
+q071,No RAG-MCP (all 525 tools),True,airbnb__airbnb_search,True,,159034,147,0.0,2.239,0.0199395
+q071,"RAG-MCP, 1 tool (paper's method)",True,airbnb__airbnb_search,True,1,1510,147,0.062,1.2,0.0075060000000000005
+q071,"RAG-MCP, 1 tool + reranking",True,airbnb__airbnb_search,True,1,1510,147,1.892,1.254,0.0075060000000000005
+q071,"RAG-MCP, 5 tools",True,airbnb__airbnb_search,True,1,3290,147,0.071,1.186,0.014626
+q071,"RAG-MCP, 5 tools + reranking",True,airbnb__airbnb_search,True,1,3221,147,1.886,1.218,0.01435
+q072,No RAG-MCP (all 525 tools),True,airbnb__airbnb_listing_details,True,,159015,67,0.0,1.623,0.0190635
+q072,"RAG-MCP, 1 tool (paper's method)",True,airbnb__airbnb_listing_details,True,1,1357,67,0.062,0.983,0.0060940000000000005
+q072,"RAG-MCP, 1 tool + reranking",True,airbnb__airbnb_listing_details,True,1,1357,67,1.538,0.957,0.0060940000000000005
+q072,"RAG-MCP, 5 tools",True,airbnb__airbnb_listing_details,True,1,2857,67,0.061,0.963,0.012093999999999999
+q072,"RAG-MCP, 5 tools + reranking",True,airbnb__airbnb_listing_details,True,1,3364,67,1.535,1.045,0.014122
+q073,No RAG-MCP (all 525 tools),True,memory__create_entities,True,,159026,95,0.0,1.732,0.019387500000000002
+q073,"RAG-MCP, 1 tool (paper's method)",False,,False,4,1264,259,0.063,2.671,0.007642000000000001
+q073,"RAG-MCP, 1 tool + reranking",False,memory__add_observations,False,3,1239,156,2.057,1.47,0.006512
+q073,"RAG-MCP, 5 tools",True,memory__create_entities,True,4,1906,93,0.06,1.146,0.00855
+q073,"RAG-MCP, 5 tools + reranking",True,memory__create_entities,True,3,1905,92,2.056,1.121,0.0025144
+q074,No RAG-MCP (all 525 tools),True,memory__create_relations,True,,159030,94,0.0,1.372,0.0193935
+q074,"RAG-MCP, 1 tool (paper's method)",True,memory__create_relations,True,1,1269,92,0.062,3.149,0.0036013
+q074,"RAG-MCP, 1 tool + reranking",False,,False,3,1167,302,1.698,2.698,0.007684
+q074,"RAG-MCP, 5 tools",True,memory__create_relations,True,1,1986,92,0.062,1.128,0.00886
+q074,"RAG-MCP, 5 tools + reranking",True,memory__create_relations,True,3,1758,92,1.697,1.159,0.007948
+q075,No RAG-MCP (all 525 tools),True,memory__read_graph,True,,159008,37,0.0,1.254,0.018735500000000002
+q075,"RAG-MCP, 1 tool (paper's method)",False,memory__search_nodes,False,6,1139,58,0.061,1.077,0.005132
+q075,"RAG-MCP, 1 tool + reranking",False,memory__search_nodes,False,3,1141,58,1.883,1.055,0.0051400000000000005
+q075,"RAG-MCP, 5 tools",False,memory__search_nodes,False,6,2283,193,0.064,2.1,0.011058
+q075,"RAG-MCP, 5 tools + reranking",True,memory__read_graph,True,3,1938,37,1.882,1.139,0.008118
+q076,No RAG-MCP (all 525 tools),True,hackernews__getStories,True,,159005,81,0.0,1.616,0.0191635
+q076,"RAG-MCP, 1 tool (paper's method)",False,hackernews__search,False,2,1223,107,0.063,1.111,0.005958000000000001
+q076,"RAG-MCP, 1 tool + reranking",False,hackernews__search,False,3,1223,80,0.911,0.944,0.005688
+q076,"RAG-MCP, 5 tools",True,hackernews__getStories,True,2,1715,81,0.063,3.048,0.007665999999999999
+q076,"RAG-MCP, 5 tools + reranking",True,hackernews__getStories,True,3,1686,81,0.91,1.139,0.007549999999999999
+q077,No RAG-MCP (all 525 tools),True,hackernews__getUser,True,,159011,60,0.0,1.41,0.0189775
+q077,"RAG-MCP, 1 tool (paper's method)",False,hackernews__getUserSubmissions,False,2,1126,65,0.064,1.334,0.00515
+q077,"RAG-MCP, 1 tool + reranking",False,hackernews__search,False,3,1229,160,1.6,1.503,0.0041993
+q077,"RAG-MCP, 5 tools",True,hackernews__getUser,True,2,1647,60,0.062,1.01,0.007184
+q077,"RAG-MCP, 5 tools + reranking",True,hackernews__getUser,True,3,1651,60,1.598,1.267,0.007200000000000001
+q079,No RAG-MCP (all 525 tools),True,ppt__manage_slide_transitions,True,,159024,136,0.0,1.626,0.0197895
+q079,"RAG-MCP, 1 tool (paper's method)",False,,False,,1302,255,0.062,2.41,0.0077540000000000005
+q079,"RAG-MCP, 1 tool + reranking",False,,False,,2086,171,1.131,1.847,0.01005
+q079,"RAG-MCP, 5 tools",False,,False,,2345,276,0.063,2.413,0.012136000000000001
+q079,"RAG-MCP, 5 tools + reranking",False,,False,,3828,216,1.132,2.153,0.017468
+q080,No RAG-MCP (all 525 tools),True,ppt__set_core_properties,True,,159025,90,0.0,1.711,0.0193335
+q080,"RAG-MCP, 1 tool (paper's method)",False,,False,,2086,284,0.061,2.571,0.0055796000000000005
+q080,"RAG-MCP, 1 tool + reranking",False,,False,,1640,247,1.05,2.669,0.009026
+q080,"RAG-MCP, 5 tools",False,,False,,3190,165,0.063,2.162,0.014405999999999999
+q080,"RAG-MCP, 5 tools + reranking",False,,False,,3316,249,1.051,2.454,0.01575
+q081,No RAG-MCP (all 525 tools),True,ppt__update_chart_data,True,,159057,171,0.0,1.781,0.0202715
+q081,"RAG-MCP, 1 tool (paper's method)",False,,False,15,1793,320,0.074,3.151,0.010368
+q081,"RAG-MCP, 1 tool + reranking",True,ppt__update_chart_data,True,1,1478,166,1.254,1.241,0.007568
+q081,"RAG-MCP, 5 tools",False,,False,15,4359,339,0.073,3.145,0.020822
+q081,"RAG-MCP, 5 tools + reranking",True,ppt__update_chart_data,True,1,3920,166,1.256,1.259,0.017335999999999997
+q082,No RAG-MCP (all 525 tools),True,calculator__calculate,True,,159019,76,0.0,1.52,0.019169500000000003
+q082,"RAG-MCP, 1 tool (paper's method)",True,calculator__calculate,True,1,1143,76,0.08,3.037,0.005328
+q082,"RAG-MCP, 1 tool + reranking",True,calculator__calculate,True,1,1143,76,1.989,1.063,0.005328
+q082,"RAG-MCP, 5 tools",True,calculator__calculate,True,1,3490,76,0.063,1.383,0.014716000000000002
+q082,"RAG-MCP, 5 tools + reranking",True,calculator__calculate,True,1,2333,76,1.989,1.053,0.010088000000000001
+q083,No RAG-MCP (all 525 tools),True,Ant_Design_Components__get-component-docs,True,,159011,73,0.0,1.93,0.0191075
+q083,"RAG-MCP, 1 tool (paper's method)",False,Ant_Design_Components__list-component-examples,False,2,1236,73,0.061,1.005,0.0056700000000000006
+q083,"RAG-MCP, 1 tool + reranking",True,Ant_Design_Components__get-component-docs,True,1,1209,73,0.996,0.953,0.005562
+q083,"RAG-MCP, 5 tools",True,Ant_Design_Components__get-component-docs,True,2,1798,73,0.06,1.026,0.007918
+q083,"RAG-MCP, 5 tools + reranking",True,Ant_Design_Components__get-component-docs,True,1,1886,73,0.996,0.98,0.00827
+q084,No RAG-MCP (all 525 tools),True,Ant_Design_Components__get-component-changelog,True,,159011,71,0.0,1.473,0.0190875
+q084,"RAG-MCP, 1 tool (paper's method)",True,Ant_Design_Components__get-component-changelog,True,1,1253,71,0.063,0.977,0.005718
+q084,"RAG-MCP, 1 tool + reranking",True,Ant_Design_Components__get-component-changelog,True,1,1251,71,1.012,2.979,0.00571
+q084,"RAG-MCP, 5 tools",True,Ant_Design_Components__get-component-changelog,True,1,1916,71,0.062,1.019,0.008369999999999999
+q084,"RAG-MCP, 5 tools + reranking",True,Ant_Design_Components__get-component-changelog,True,1,1916,71,1.013,0.999,0.008369999999999999
+q085,No RAG-MCP (all 525 tools),True,Context7__resolve-library-id,True,,159023,68,0.0,1.475,0.0191055
+q085,"RAG-MCP, 1 tool (paper's method)",True,Context7__resolve-library-id,True,1,1570,68,0.065,1.259,0.0069559999999999995
+q085,"RAG-MCP, 1 tool + reranking",False,Context7__get-library-docs,False,2,1484,283,1.407,2.518,0.008762
+q085,"RAG-MCP, 5 tools",True,Context7__resolve-library-id,True,1,2493,68,0.062,1.034,0.010648000000000001
+q085,"RAG-MCP, 5 tools + reranking",True,Context7__resolve-library-id,True,2,2495,68,1.407,0.979,0.010656
+q088,No RAG-MCP (all 525 tools),True,weather__get_weather_by_city,True,,159019,94,0.0,1.412,0.019349500000000002
+q088,"RAG-MCP, 1 tool (paper's method)",True,weather__get_weather_by_city,True,1,1475,94,0.062,1.036,0.006836
+q088,"RAG-MCP, 1 tool + reranking",True,weather__get_weather_by_city,True,1,1476,94,1.514,1.029,0.006840000000000001
+q088,"RAG-MCP, 5 tools",True,weather__get_weather_by_city,True,1,3075,94,0.061,1.061,0.013236000000000001
+q088,"RAG-MCP, 5 tools + reranking",True,weather__get_weather_by_city,True,1,3098,94,1.515,1.085,0.013328
+q089,No RAG-MCP (all 525 tools),True,taskmanager__request_planning,True,,159025,228,0.0,2.533,0.020713500000000003
+q089,"RAG-MCP, 1 tool (paper's method)",False,,False,2,1130,172,0.063,2.151,0.006236
+q089,"RAG-MCP, 1 tool + reranking",False,,False,2,1251,252,2.081,2.33,0.00752
+q089,"RAG-MCP, 5 tools",True,taskmanager__request_planning,True,2,2554,232,0.061,1.93,0.012532
+q089,"RAG-MCP, 5 tools + reranking",True,taskmanager__request_planning,True,2,2586,215,2.081,1.752,0.01249
+q090,No RAG-MCP (all 525 tools),True,taskmanager__mark_task_done,True,,159014,92,0.0,1.354,0.0193095
+q090,"RAG-MCP, 1 tool (paper's method)",False,taskmanager__approve_task_completion,False,3,1287,93,0.062,1.058,0.0060739999999999995
+q090,"RAG-MCP, 1 tool + reranking",True,taskmanager__mark_task_done,True,1,1279,92,2.057,1.061,0.006032
+q090,"RAG-MCP, 5 tools",True,taskmanager__mark_task_done,True,3,2177,92,0.062,1.011,0.009623999999999999
+q090,"RAG-MCP, 5 tools + reranking",True,taskmanager__mark_task_done,True,1,2273,92,2.058,1.1,0.010008
+q091,No RAG-MCP (all 525 tools),True,sitemap__get_sitemap_pages,True,,159016,71,0.0,1.581,0.0191075
+q091,"RAG-MCP, 1 tool (paper's method)",False,sitemap__get_sitemap_stats,False,2,1182,71,0.064,1.251,0.0054340000000000005
+q091,"RAG-MCP, 1 tool + reranking",True,sitemap__get_sitemap_pages,True,1,1473,71,0.973,1.288,0.0065980000000000006
+q091,"RAG-MCP, 5 tools",True,sitemap__get_sitemap_pages,True,2,2348,71,0.063,1.291,0.010098
+q091,"RAG-MCP, 5 tools + reranking",True,sitemap__get_sitemap_pages,True,1,2412,71,0.973,1.297,0.010353999999999999
+q093,No RAG-MCP (all 525 tools),True,git__git_create_branch,True,,159018,95,0.0,1.32,0.0193555
+q093,"RAG-MCP, 1 tool (paper's method)",False,,False,2,1140,244,0.063,2.491,0.006996
+q093,"RAG-MCP, 1 tool + reranking",False,,False,3,1170,262,1.349,2.566,0.007296
+q093,"RAG-MCP, 5 tools",True,git__git_create_branch,True,2,2751,95,0.063,1.184,0.01195
+q093,"RAG-MCP, 5 tools + reranking",True,git__git_create_branch,True,3,1948,95,1.349,1.261,0.008738000000000001
+q094,No RAG-MCP (all 525 tools),True,git__git_diff_staged,True,,159015,131,0.0,1.625,0.0197035
+q094,"RAG-MCP, 1 tool (paper's method)",False,git__git_status,False,3,1136,65,0.062,0.969,0.00519
+q094,"RAG-MCP, 1 tool + reranking",False,,False,2,1160,340,1.286,3.132,0.008036
+q094,"RAG-MCP, 5 tools",True,git__git_diff_staged,True,3,1708,69,0.062,0.995,0.007518
+q094,"RAG-MCP, 5 tools + reranking",True,git__git_diff_staged,True,2,1695,69,1.286,1.029,0.007466
+q096,No RAG-MCP (all 525 tools),True,magicuidesign_mcp__getButtons,True,,159012,45,0.0,1.37,0.0188315
+q096,"RAG-MCP, 1 tool (paper's method)",False,magicuidesign_mcp__getUIComponents,False,2,1145,47,0.063,0.925,0.005045999999999999
+q096,"RAG-MCP, 1 tool + reranking",True,magicuidesign_mcp__getButtons,True,1,1186,45,1.655,0.961,0.00519
+q096,"RAG-MCP, 5 tools",True,magicuidesign_mcp__getButtons,True,2,1709,45,0.063,0.968,0.007282
+q096,"RAG-MCP, 5 tools + reranking",True,magicuidesign_mcp__getButtons,True,1,1839,45,1.653,0.969,0.007802000000000001
+q098,No RAG-MCP (all 525 tools),True,word-document-server__protect_document,True,,159021,95,0.0,1.731,0.019367500000000003
+q098,"RAG-MCP, 1 tool (paper's method)",True,word-document-server__protect_document,True,1,1156,95,0.065,1.081,0.00557
+q098,"RAG-MCP, 1 tool + reranking",True,word-document-server__protect_document,True,1,1158,95,1.354,1.762,0.005578
+q098,"RAG-MCP, 5 tools",True,word-document-server__protect_document,True,1,1567,95,0.062,1.237,0.007214
+q098,"RAG-MCP, 5 tools + reranking",True,word-document-server__protect_document,True,1,1650,95,1.354,1.238,0.007546
+q100,No RAG-MCP (all 525 tools),True,searxng__docx_to_pdf,True,,159014,111,0.0,1.486,0.019499500000000003
+q100,"RAG-MCP, 1 tool (paper's method)",True,word-document-server__convert_to_pdf,True,1,1160,76,0.062,1.005,0.005396
+q100,"RAG-MCP, 1 tool + reranking",True,searxng__docx_to_pdf,True,1,1181,111,0.856,1.1,0.00583
+q100,"RAG-MCP, 5 tools",True,searxng__docx_to_pdf,True,1,1745,111,0.063,1.053,0.008086
+q100,"RAG-MCP, 5 tools + reranking",True,word-document-server__convert_to_pdf,True,1,1693,76,0.856,1.006,0.007528
+q101,No RAG-MCP (all 525 tools),True,random-number__random_shuffle,True,,159019,83,0.0,1.675,0.019239500000000003
+q101,"RAG-MCP, 1 tool (paper's method)",True,random-number__random_shuffle,True,1,1176,80,0.069,1.022,0.0055
+q101,"RAG-MCP, 1 tool + reranking",True,random-number__random_shuffle,True,1,1177,80,1.97,3.048,0.005504
+q101,"RAG-MCP, 5 tools",True,random-number__random_shuffle,True,1,3004,80,0.062,1.558,0.012812
+q101,"RAG-MCP, 5 tools + reranking",True,random-number__random_shuffle,True,1,1693,80,1.97,1.102,0.007568
+q103,No RAG-MCP (all 525 tools),True,mindmap__convert_markdown_to_mindmap,True,,159027,91,0.0,1.481,0.0193515
+q103,"RAG-MCP, 1 tool (paper's method)",True,mcp-server-chart__generate_mind_map,True,1,1517,110,0.062,1.053,0.007164
+q103,"RAG-MCP, 1 tool + reranking",True,mindmap__convert_markdown_to_mindmap,True,1,1257,91,1.991,1.036,0.005934
+q103,"RAG-MCP, 5 tools",True,mindmap__convert_markdown_to_mindmap,True,1,3116,91,0.065,1.205,0.01337
+q103,"RAG-MCP, 5 tools + reranking",True,mindmap__convert_markdown_to_mindmap,True,1,2672,91,1.991,1.121,0.011594
+q105,No RAG-MCP (all 525 tools),True,basic-memory__recent_activity,True,,159013,66,0.0,1.645,0.019045500000000003
+q105,"RAG-MCP, 1 tool (paper's method)",True,basic-memory__recent_activity,True,1,1440,66,0.064,1.017,0.0032843000000000004
+q105,"RAG-MCP, 1 tool + reranking",False,basic-memory__search_notes,False,2,1424,112,1.975,1.371,0.006812
+q105,"RAG-MCP, 5 tools",True,basic-memory__recent_activity,True,1,2512,66,0.067,1.077,0.010704
+q105,"RAG-MCP, 5 tools + reranking",True,basic-memory__recent_activity,True,2,2622,66,1.973,1.064,0.011144
+q106,No RAG-MCP (all 525 tools),True,docker-mcp__get-logs,True,,159016,64,0.0,1.387,0.0190375
+q106,"RAG-MCP, 1 tool (paper's method)",True,docker-mcp__get-logs,True,1,1129,64,0.063,0.983,0.0051519999999999995
+q106,"RAG-MCP, 1 tool + reranking",True,docker-mcp__get-logs,True,1,1131,64,1.608,0.95,0.00516
+q106,"RAG-MCP, 5 tools",True,docker-mcp__get-logs,True,1,1717,64,0.062,1.033,0.007503999999999999
+q106,"RAG-MCP, 5 tools + reranking",True,docker-mcp__get-logs,True,1,1639,64,1.598,0.981,0.007192
+q107,No RAG-MCP (all 525 tools),True,docker-mcp__list-containers,True,,159006,41,0.0,1.282,0.018767500000000003
+q107,"RAG-MCP, 1 tool (paper's method)",True,docker-mcp__list-containers,True,1,1088,41,0.063,0.94,0.004758
+q107,"RAG-MCP, 1 tool + reranking",True,docker-mcp__list-containers,True,1,1087,41,1.634,1.025,0.004754
+q107,"RAG-MCP, 5 tools",True,docker-mcp__list-containers,True,1,1710,41,0.061,0.916,0.0030379
+q107,"RAG-MCP, 5 tools + reranking",True,docker-mcp__list-containers,True,1,1655,41,1.632,0.908,0.007026
+q108,No RAG-MCP (all 525 tools),True,12306-mcp__get-stations-code-in-city,True,,159020,69,0.0,1.493,0.019103500000000002
+q108,"RAG-MCP, 1 tool (paper's method)",False,12306-mcp__get-station-by-telecode,False,3,1285,566,0.062,4.412,0.010796
+q108,"RAG-MCP, 1 tool + reranking",True,12306-mcp__get-stations-code-in-city,True,1,1232,69,1.565,1.042,0.005614
+q108,"RAG-MCP, 5 tools",True,12306-mcp__get-stations-code-in-city,True,3,2569,69,0.064,1.037,0.010962
+q108,"RAG-MCP, 5 tools + reranking",True,12306-mcp__get-stations-code-in-city,True,1,2572,69,1.566,1.006,0.010974
+q109,No RAG-MCP (all 525 tools),True,desktop-commander__search_code,True,,159017,92,0.0,1.823,0.019321500000000002
+q109,"RAG-MCP, 1 tool (paper's method)",True,desktop-commander__search_code,True,1,1562,92,0.072,1.044,0.007164
+q109,"RAG-MCP, 1 tool + reranking",False,,False,2,1284,338,1.416,3.344,0.008511999999999999
+q109,"RAG-MCP, 5 tools",True,desktop-commander__search_code,True,1,2752,92,0.064,1.055,0.011923999999999999
+q109,"RAG-MCP, 5 tools + reranking",True,desktop-commander__search_code,True,2,2786,92,1.415,1.235,0.01206
+q110,No RAG-MCP (all 525 tools),True,desktop-commander__list_processes,True,,159017,41,0.0,1.423,0.018811500000000002
+q110,"RAG-MCP, 1 tool (paper's method)",True,desktop-commander__list_processes,True,1,1209,41,0.063,0.972,0.005242
+q110,"RAG-MCP, 1 tool + reranking",True,desktop-commander__list_processes,True,1,1210,41,2.005,0.915,0.005246000000000001
+q110,"RAG-MCP, 5 tools",True,desktop-commander__list_processes,True,1,2749,41,0.071,0.914,0.011401999999999999
+q110,"RAG-MCP, 5 tools + reranking",True,desktop-commander__list_processes,True,1,1953,41,1.99,1.003,0.008218
+q112,No RAG-MCP (all 525 tools),True,exchange-rate-mcp__exchange_rate,True,,159008,103,0.0,1.482,0.019395500000000003
+q112,"RAG-MCP, 1 tool (paper's method)",True,exchange-rate-mcp__exchange_rate,True,1,1310,103,0.065,1.028,0.006266
+q112,"RAG-MCP, 1 tool + reranking",True,exchange-rate-mcp__exchange_rate,True,1,1311,103,1.074,1.09,0.00627
+q112,"RAG-MCP, 5 tools",True,exchange-rate-mcp__exchange_rate,True,1,1928,103,0.087,1.146,0.008738
+q112,"RAG-MCP, 5 tools + reranking",True,exchange-rate-mcp__exchange_rate,True,1,2673,103,1.066,1.145,0.011718000000000001
+q114,No RAG-MCP (all 525 tools),True,filesystem__create_directory,True,,159011,69,0.0,1.496,0.0190675
+q114,"RAG-MCP, 1 tool (paper's method)",True,filesystem__create_directory,True,1,1220,69,0.063,0.956,0.005566
+q114,"RAG-MCP, 1 tool + reranking",False,,False,2,1132,309,1.263,3.92,0.007613999999999999
+q114,"RAG-MCP, 5 tools",True,filesystem__create_directory,True,1,2143,69,0.063,0.983,0.009258
+q114,"RAG-MCP, 5 tools + reranking",True,filesystem__create_directory,True,2,2215,69,1.255,1.081,0.009546
+q115,No RAG-MCP (all 525 tools),True,filesystem__move_file,True,,159021,101,0.0,1.39,0.0194275
+q115,"RAG-MCP, 1 tool (paper's method)",True,filesystem__move_file,True,1,1240,101,0.065,1.058,0.005966
+q115,"RAG-MCP, 1 tool + reranking",True,filesystem__move_file,True,1,1240,101,1.389,0.988,0.005966
+q115,"RAG-MCP, 5 tools",True,desktop-commander__move_file,True,1,2676,103,0.061,1.224,0.01173
+q115,"RAG-MCP, 5 tools + reranking",True,filesystem__move_file,True,1,2193,101,1.377,1.353,0.009777999999999998
+q116,No RAG-MCP (all 525 tools),True,arxiv-mcp-server__search_papers,True,,159013,98,0.0,1.479,0.0193655
+q116,"RAG-MCP, 1 tool (paper's method)",True,mcp-simple-arxiv__search_papers,True,1,1410,121,0.071,1.071,0.006846
+q116,"RAG-MCP, 1 tool + reranking",True,mcp-simple-arxiv__search_papers,True,1,1409,121,1.949,1.087,0.006842
+q116,"RAG-MCP, 5 tools",True,arxiv-mcp-server__search_papers,True,1,2805,98,0.075,1.3,0.012196
+q116,"RAG-MCP, 5 tools + reranking",True,arxiv-mcp-server__search_papers,True,1,1925,98,1.93,1.169,0.008676
+q117,No RAG-MCP (all 525 tools),True,arxiv-mcp-server__download_paper,True,,159018,73,0.0,1.598,0.0191355
+q117,"RAG-MCP, 1 tool (paper's method)",False,mcp-simple-arxiv__get_paper_data,False,2,1168,121,0.064,1.216,0.0058779999999999995
+q117,"RAG-MCP, 1 tool + reranking",True,arxiv-mcp-server__download_paper,True,1,1192,73,1.992,0.983,0.005494000000000001
+q117,"RAG-MCP, 5 tools",True,arxiv-mcp-server__download_paper,True,2,1989,73,0.065,1.029,0.008682
+q117,"RAG-MCP, 5 tools + reranking",True,arxiv-mcp-server__download_paper,True,1,1987,73,1.973,1.01,0.008674
+q118,No RAG-MCP (all 525 tools),True,chess__new_game,True,,159009,62,0.0,1.392,0.0189895
+q118,"RAG-MCP, 1 tool (paper's method)",False,chess__get_board_visualization,False,4,1113,40,0.067,0.925,0.004848
+q118,"RAG-MCP, 1 tool + reranking",True,chess__new_game,True,1,1207,62,1.904,0.969,0.005443999999999999
+q118,"RAG-MCP, 5 tools",True,chess__new_game,True,4,1782,62,0.061,0.95,0.007743999999999999
+q118,"RAG-MCP, 5 tools + reranking",True,chess__new_game,True,1,1917,62,1.886,0.955,0.008284
+q119,No RAG-MCP (all 525 tools),True,chess__find_position_in_pgn,True,,159043,122,0.0,1.736,0.0197255
+q119,"RAG-MCP, 1 tool (paper's method)",False,,False,3,1152,485,0.062,4.343,0.009454
+q119,"RAG-MCP, 1 tool + reranking",True,chess__find_position_in_pgn,True,1,1374,122,2.016,1.146,0.006712
+q119,"RAG-MCP, 5 tools",True,chess__find_position_in_pgn,True,3,1775,122,0.064,1.148,0.008316
+q119,"RAG-MCP, 5 tools + reranking",True,chess__find_position_in_pgn,True,1,1862,122,1.996,1.112,0.008664
+q120,No RAG-MCP (all 525 tools),True,whois__whois_domain,True,,159011,62,0.0,1.431,0.0189975
+q120,"RAG-MCP, 1 tool (paper's method)",False,,False,2,1166,316,0.065,3.296,0.00782
+q120,"RAG-MCP, 1 tool + reranking",False,whois__whois_tld,False,3,1167,205,1.564,2.473,0.0067139999999999995
+q120,"RAG-MCP, 5 tools",True,whois__whois_domain,True,2,1738,62,0.063,0.989,0.007568
+q120,"RAG-MCP, 5 tools + reranking",True,whois__whois_domain,True,3,1875,62,1.547,1.001,0.008116
+q121,No RAG-MCP (all 525 tools),True,whois__whois_as,True,,159010,62,0.0,1.418,0.0189935
+q121,"RAG-MCP, 1 tool (paper's method)",True,whois__whois_as,True,1,1172,62,0.065,2.126,0.005304
+q121,"RAG-MCP, 1 tool + reranking",True,whois__whois_as,True,1,1174,62,1.366,0.978,0.005312000000000001
+q121,"RAG-MCP, 5 tools",True,whois__whois_as,True,1,1716,62,0.061,0.948,0.0074800000000000005
+q121,"RAG-MCP, 5 tools + reranking",True,whois__whois_as,True,1,1764,62,1.359,1.017,0.007672
+q122,No RAG-MCP (all 525 tools),True,excel__excel_write_to_sheet,True,,159032,189,0.0,1.733,0.0203515
+q122,"RAG-MCP, 1 tool (paper's method)",True,excel__excel_write_to_sheet,True,1,1418,189,0.067,1.468,0.0075580000000000005
+q122,"RAG-MCP, 1 tool + reranking",False,,False,3,1271,253,1.022,2.63,0.0076100000000000004
+q122,"RAG-MCP, 5 tools",True,excel__excel_write_to_sheet,True,1,2292,189,0.063,1.353,0.011054
+q122,"RAG-MCP, 5 tools + reranking",True,excel__excel_write_to_sheet,True,3,2239,189,1.021,1.397,0.010842
+q123,No RAG-MCP (all 525 tools),True,excel__excel_describe_sheets,True,,159017,82,0.0,1.609,0.0192215
+q123,"RAG-MCP, 1 tool (paper's method)",True,excel__excel_describe_sheets,True,1,1155,82,0.063,0.973,0.005436
+q123,"RAG-MCP, 1 tool + reranking",True,excel__excel_describe_sheets,True,1,1156,82,0.862,2.531,0.00544
+q123,"RAG-MCP, 5 tools",True,excel__excel_describe_sheets,True,1,1831,82,0.063,1.08,0.00814
+q123,"RAG-MCP, 5 tools + reranking",True,excel__excel_describe_sheets,True,1,1884,82,0.862,1.007,0.008352
+q124,No RAG-MCP (all 525 tools),True,mcp-deepwiki__deepwiki_fetch,True,,159013,124,0.0,1.586,0.0196255
+q124,"RAG-MCP, 1 tool (paper's method)",False,,False,10,1209,143,0.063,1.824,0.006262
+q124,"RAG-MCP, 1 tool + reranking",True,mcp-deepwiki__deepwiki_fetch,True,1,1372,74,1.313,1.01,0.0062239999999999995
+q124,"RAG-MCP, 5 tools",False,,False,10,1875,249,0.063,2.162,0.009986
+q124,"RAG-MCP, 5 tools + reranking",True,mcp-deepwiki__deepwiki_fetch,True,1,2045,74,1.312,1.059,0.008916
+q125,No RAG-MCP (all 525 tools),True,mcp-simple-arxiv__list_categories,True,,159007,46,0.0,1.502,0.0188215
+q125,"RAG-MCP, 1 tool (paper's method)",True,mcp-simple-arxiv__list_categories,True,1,1149,46,0.064,0.924,0.005052
+q125,"RAG-MCP, 1 tool + reranking",True,mcp-simple-arxiv__list_categories,True,1,1149,46,1.932,3.181,0.005052
+q125,"RAG-MCP, 5 tools",True,mcp-simple-arxiv__list_categories,True,1,1911,46,0.06,0.958,0.0081
+q125,"RAG-MCP, 5 tools + reranking",True,mcp-simple-arxiv__list_categories,True,1,1911,46,1.933,0.97,0.0081
