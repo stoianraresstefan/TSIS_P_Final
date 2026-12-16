@@ -36,7 +36,13 @@ The paper also grows the number of tools from 1 to 11,100. Below 30 tools the mo
 
 ![The paper shows the model the 1 best tool. We rerank the 20 best and show the model 5](diagrams/paper_vs_ours.svg)
 
-The [README](README.md#how-it-works) has the full diagram of our server. Both diagrams are SVG files in [diagrams/](diagrams/), so you can reuse them in slides.
+### Our server, step by step
+
+![Full flow of our server, from preparing the 525 tools to the answer for the user](diagrams/full_flow.svg)
+
+Our published tests skip step 1: they search with the user's exact question and stop at the first tool call.
+
+The [README](README.md#how-it-works) has a shorter version. All diagrams are SVG files in [diagrams/](diagrams/), so you can reuse them in slides.
 
 ## 4. What we found
 
