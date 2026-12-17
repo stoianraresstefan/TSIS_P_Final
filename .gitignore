@@ -224,3 +224,8 @@ __marimo__/
 
 # RAG-MCP embedding cache
 rag_mcp/.cache/
+
+# vscode
+.vscode/
+.vscode/*
+.vscode/settings.json
