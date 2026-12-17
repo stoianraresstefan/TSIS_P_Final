@@ -134,7 +134,9 @@ def plot_errors(runs: pd.DataFrame):
          "Wrong answers out of 100 queries. Violet: right tool not shown. Gray: shown, but not picked.")
 
 
-def plot_search(runs: pd.DataFrame):
+def plot_search(runs: pd.DataFrame, file: str = "search",
+                subtitle: str = "Queries where the right tool is among the top search results. Vertical axis starts at 50%.",
+                note: str = ""):
     ks = [1, 3, 5, 10, 20]
     fig, axis = plt.subplots(figsize=(9, 4.8))
     axis.axvspan(1.75, 2.25, color="#eef4fc")
@@ -153,8 +155,8 @@ def plot_search(runs: pd.DataFrame):
     axis.set(ylim=(0.5, 1.06), yticks=[], xlim=(-0.5, 4.3))
     axis.set_xticks(range(len(ks)), [f"top {k}" for k in ks])
     axis.spines[["top", "left", "right"]].set_visible(False)
-    save(fig, "search", "Five results are enough: the right tool is nearly always there",
-         "Queries where the right tool is among the top search results. Vertical axis starts at 50%.")
+    axis.text(4.3, 0.56, note, ha="right", va="bottom", color=MUTED)
+    save(fig, file, "Five results are enough: the right tool is nearly always there", subtitle)
 
 
 def plot_stress():
