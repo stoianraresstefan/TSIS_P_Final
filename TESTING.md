@@ -4,6 +4,8 @@ Each run gives the model one question and records the **first tool it calls**. T
 
 Results: [RESULTS.md](RESULTS.md)
 
+Open-source results: [RESULTS_OS.MD](RESULTS_OS.MD) (Qwen3.5-9B and GPT-OSS-20B; plots pending).
+
 ## Methods
 
 | Method | Tools the model sees | From the paper? |
@@ -30,7 +32,7 @@ In the stress test, web search is the only correct tool. Similar tools, such as 
 
 | Role | Ours | Paper |
 |---|---|---|
-| Picks the tool | `claude-sonnet-5-5`, effort `medium` | qwen-max-0125 |
+| Picks the tool | `claude-sonnet-5-5`, effort `medium`; `qwen3.5-9b`; `gpt-oss-20b` | qwen-max-0125 |
 | Search | `Qwen/Qwen3-Embedding-0.6B` | Not named exactly |
 | Reranking | `Qwen/Qwen3-Reranker-0.6B` | None |
 | Judges the answer | None, we compare with a list of correct tools | DeepSeek-v3 |
@@ -45,6 +47,8 @@ In the stress test, web search is the only correct tool. Similar tools, such as 
 | Cost | What the run would cost through the Claude API |
 | 95% interval | Range that likely holds the true accuracy (Wilson) |
 | Significance | Exact McNemar test on the same questions, Holm-corrected |
+
+The open-source CSVs contain the four RAG-MCP methods, but no all-tools baseline or costs. Their report keeps dev and main results separate and makes no statistical-significance claims.
 
 ## Data
 
@@ -89,7 +93,7 @@ Set up [rag_mcp/](rag_mcp/README.md) first, then run in that folder:
 
 ## Not done yet
 
-- Other models, including open-source ones.
+- All-tools baselines and cost measurements for the open-source models.
 - Keyword search, as in the paper's third method.
 - Letting the model write the search query itself.
 

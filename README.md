@@ -16,6 +16,8 @@ Final project for the TSIS course. We test and extend the [RAG-MCP paper](https:
 
 Full results: [RESULTS.md](RESULTS.md)
 
+Open-source results: [RESULTS_OS.MD](RESULTS_OS.MD) for Qwen3.5-9B and GPT-OSS-20B. Matching plots are pending.
+
 ## How it works
 
 This is what happens in our [MCP server](rag_mcp/README.md) with its default settings, from question to answer.
@@ -43,6 +45,7 @@ This is what happens in our [MCP server](rag_mcp/README.md) with its default set
 |---|---|
 | [HANDOFF.md](HANDOFF.md) | Short summary for the team: the paper, its gaps and what we covered |
 | [RESULTS.md](RESULTS.md) | Results and plots |
+| [RESULTS_OS.MD](RESULTS_OS.MD) | Qwen and GPT-OSS results; plots pending |
 | [TESTING.md](TESTING.md) | How we tested |
 | [rag_mcp/](rag_mcp/README.md) | MCP server with tool search, works with any model |
 | [diagrams/](diagrams/) | Diagrams as SVG files, free to reuse and edit |

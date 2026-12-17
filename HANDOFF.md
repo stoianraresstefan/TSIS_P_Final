@@ -1,12 +1,12 @@
 # Team handoff
 
-We rebuilt the method from the [RAG-MCP paper](https://arxiv.org/abs/2505.03275), tested it on Claude Sonnet 5.5 and added two improvements.
+We rebuilt the method from the [RAG-MCP paper](https://arxiv.org/abs/2505.03275), tested it on Claude Sonnet 5.5, Qwen3.5-9B and GPT-OSS-20B, and added two improvements.
 
 | Question | Short answer |
 |---|---|
 | Does the paper's method work on Sonnet 5.5? | It saves 99% of prompt tokens, but accuracy falls from 98% to 63% |
 | Can it be fixed? | Mostly. Showing 5 tools and reranking them brings accuracy back to 96% |
-| What is still open? | Other models, more than 525 tools, and questions that give no hint about the tool |
+| What is still open? | Open-source all-tools baselines, more than 525 tools, and questions that give no hint about the tool |
 
 ## 1. What the paper does
 
@@ -56,6 +56,8 @@ We also asked 20 questions that need a web search but never say so, like "Who is
 
 Time, cost and errors are in [RESULTS.md](RESULTS.md).
 
+Qwen and GPT-OSS main, dev and stress results are in [RESULTS_OS.MD](RESULTS_OS.MD), with matching plots pending. With 5 tools + reranking, main-test accuracy is 97% for Qwen and 94% for GPT-OSS; at 496 stress-test tools it falls to 35% and 40%. Neither model has an all-tools baseline or recorded costs.
+
 ## 5. Which gaps we covered
 
 | Gap | Status | What we did |
@@ -66,7 +68,7 @@ Time, cost and errors are in [RESULTS.md](RESULTS.md).
 | Search model not named, no code | Covered | Both search models are named and the server code is in `rag_mcp/` |
 | Unclear judge | Covered | No judge. We compare with a list of correct tools |
 | No time, cost or margin of error | Covered | All three are reported |
-| Only one model | Partly | Sonnet 5.5 is done, open-source models are not |
+| Only one model | Partly | Three models have results; Qwen and GPT-OSS lack all-tools baselines |
 | Thousands of tools | **Open** | We stop at 525, the paper goes to 11,100 |
 | Keyword filter | **Open** | The server supports keyword search, but we have no results for it |
 | Tasks that need several tools | **Open** | 90 tasks are ready in `data/tasks.json` |
@@ -78,7 +80,7 @@ One difference to remember: we check which tool the model picks and stop there, 
 1. Set up `rag_mcp/` with its [README](rag_mcp/README.md).
 2. Start your model in Ollama, vLLM or LM Studio.
 3. Run the main test with [run_tests.py](rag_mcp/run_tests.py). The commands are in [TESTING.md](TESTING.md#run-the-tests).
-4. Compare the accuracy it prints with [RESULTS.md](RESULTS.md).
+4. Compare the accuracy it prints with [RESULTS.md](RESULTS.md) and [RESULTS_OS.MD](RESULTS_OS.MD).
 
 | Keep in mind | Reason |
 |---|---|
