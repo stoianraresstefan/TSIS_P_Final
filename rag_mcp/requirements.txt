@@ -8,3 +8,6 @@ uvicorn
 openai
 pytest
 ruff
+scipy
+matplotlib
+pandas
