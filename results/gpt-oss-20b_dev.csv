@@ -99,3 +99,4 @@ q113,"RAG-MCP, 1 tool (paper's method)",525,natural,True,filesystem__directory_t
 q113,"RAG-MCP, 1 tool + reranking",525,natural,True,filesystem__directory_tree,True,1,251,75,6.656,0.495,
 q113,"RAG-MCP, 5 tools",525,natural,True,filesystem__directory_tree,True,1,663,130,0.15,0.901,
 q113,"RAG-MCP, 5 tools + reranking",525,natural,True,filesystem__directory_tree,True,1,523,129,6.656,3.152,
+q004,No RAG-MCP (all tools),525,natural,True,npm-sentinel-mcp__npmSize,True,,53882,112,,24.561,

@@ -26,13 +26,13 @@ Open-source results: [RESULTS_OS.MD](RESULTS_OS.MD) (Qwen3.5-9B and GPT-OSS-20B;
 | Main test | 100 requests, each needing one specific tool | 525 |
 | Stress test | 20 web questions that do not say they need a web search | 1, 10, 50, 100, 250 and 496 |
 
-In the stress test, web search is the only correct tool. Similar tools, such as Wikipedia, are left out. With 496 tools shown, we also moved it to the start and end of the list: accuracy stayed at 100%.
+In the stress test, web search is the only correct tool. Similar tools, such as Wikipedia, are left out. With 496 tools shown, we also renamed it to move it to the start and end of the sorted list. Sonnet stayed at 100%; the [local-model results](RESULTS_OS.MD#stress-test) report these positions separately from natural order.
 
 ## Models
 
 | Role | Ours | Paper |
 |---|---|---|
-| Picks the tool | `claude-sonnet-5-5`, effort `medium`; `qwen3.5-9b`; `gpt-oss-20b` | qwen-max-0125 |
+| Picks the tool | `claude-sonnet-5-5`, effort `medium`; Ollama `qwen3.5:9b`; Ollama `gpt-oss:20b` | qwen-max-0125 |
 | Search | `Qwen/Qwen3-Embedding-0.6B` | Not named exactly |
 | Reranking | `Qwen/Qwen3-Reranker-0.6B` | None |
 | Judges the answer | None, we compare with a list of correct tools | DeepSeek-v3 |
@@ -48,7 +48,7 @@ In the stress test, web search is the only correct tool. Similar tools, such as 
 | 95% interval | Range that likely holds the true accuracy (Wilson) |
 | Significance | Exact McNemar test on the same questions, Holm-corrected |
 
-The open-source CSVs contain the four RAG-MCP methods, but no all-tools baseline or costs. Their report keeps dev and main results separate and makes no statistical-significance claims.
+The [local-model results](RESULTS_OS.MD) compare the four RAG-MCP methods with `all` on main and stress. They keep dev separate, omit incomplete groups from the plots, and report no measured costs or statistical significance.
 
 ## Data
 
@@ -84,7 +84,7 @@ Set up [rag_mcp/](rag_mcp/README.md) first, then run in that folder:
 | `--workers 3` | Ask the model up to 3 questions at the same time |
 
 - Results go to `results/MODEL_TEST.csv`. If a run stops, use the same command to continue.
-- Method `all` needs room for about 160,000 tokens. Some servers, such as Ollama, silently cut longer prompts, so set the context size or skip `all`.
+- Method `all` needs room for the rendered tool schemas, question, and generation. The main all-tools prompt used about 159,000 tokens on Sonnet, 94,000 on Qwen, and 54,000 on GPT-OSS. Check the allocated context and server logs before reporting `all`; a successful API response does not rule out truncation.
 
 ## Rules
 
@@ -93,7 +93,7 @@ Set up [rag_mcp/](rag_mcp/README.md) first, then run in that folder:
 
 ## Not done yet
 
-- All-tools baselines and cost measurements for the open-source models.
+- Local compute and energy cost measurements.
 - Keyword search, as in the paper's third method.
 - Letting the model write the search query itself.
 

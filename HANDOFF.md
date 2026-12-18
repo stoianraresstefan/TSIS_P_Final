@@ -6,7 +6,7 @@ We rebuilt the method from the [RAG-MCP paper](https://arxiv.org/abs/2505.03275)
 |---|---|
 | Does the paper's method work on Sonnet 5.5? | It saves 99% of prompt tokens, but accuracy falls from 98% to 63% |
 | Can it be fixed? | Mostly. Showing 5 tools and reranking them brings accuracy back to 96% |
-| What is still open? | Open-source all-tools baselines, more than 525 tools, and questions that give no hint about the tool |
+| What is still open? | More than 525 tools and improving accuracy on questions that give no hint about the tool |
 
 ## 1. What the paper does
 
@@ -56,7 +56,7 @@ We also asked 20 questions that need a web search but never say so, like "Who is
 
 Time, cost and errors are in [RESULTS.md](RESULTS.md).
 
-Qwen and GPT-OSS main, dev and stress results are in [RESULTS_OS.MD](RESULTS_OS.MD), with matching plots pending. With 5 tools + reranking, main-test accuracy is 97% for Qwen and 94% for GPT-OSS; at 496 stress-test tools it falls to 35% and 40%. Neither model has an all-tools baseline or recorded costs.
+Qwen and GPT-OSS results and plots are in [RESULTS_OS.MD](RESULTS_OS.MD). With 5 tools + reranking, main-test accuracy is 97% versus 93% with all tools for Qwen and 94% versus 68% for GPT-OSS. At 496 stress-test tools in natural order, those comparisons reverse: 35% versus 65% and 40% versus 80%. Local costs were not measured.
 
 ## 5. Which gaps we covered
 
@@ -68,7 +68,7 @@ Qwen and GPT-OSS main, dev and stress results are in [RESULTS_OS.MD](RESULTS_OS.
 | Search model not named, no code | Covered | Both search models are named and the server code is in `rag_mcp/` |
 | Unclear judge | Covered | No judge. We compare with a list of correct tools |
 | No time, cost or margin of error | Covered | All three are reported |
-| Only one model | Partly | Three models have results; Qwen and GPT-OSS lack all-tools baselines |
+| Only one model | Extended | Three models have main and stress results with all-tools baselines |
 | Thousands of tools | **Open** | We stop at 525, the paper goes to 11,100 |
 | Keyword filter | **Open** | The server supports keyword search, but we have no results for it |
 | Tasks that need several tools | **Open** | 90 tasks are ready in `data/tasks.json` |
@@ -86,6 +86,6 @@ One difference to remember: we check which tool the model picks and stop there, 
 |---|---|
 | Choose settings on the 25 `dev` questions only | Tuning on `test` makes the results look better than they are |
 | Our numbers skip the `find_tools` step | We searched with the user's exact question, while the server lets the model write the search |
-| Showing all 525 tools needs room for about 160,000 tokens | Many open-source models cannot fit that, so skip that method if needed |
+| Showing all 525 tools takes about 54,000 to 159,000 prompt tokens in our runs | The count depends on the model and tool template. Check the allocated context and truncation logs |
 
 Test rules and data sources are in [TESTING.md](TESTING.md).
