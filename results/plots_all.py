@@ -28,7 +28,7 @@ def shade(color: str, strength: float):
 def load() -> dict[str, pd.DataFrame]:
     data = {"sonnet": load_sonnet()}
     for model in list(MODELS)[1:]:
-        runs = pd.read_csv(FOLDER / f"{model}_main.csv")
+        runs = pd.read_csv(FOLDER / f"{model}_main.csv").replace({"method": {"No RAG-MCP (all tools)": ALL_TOOLS}})
         runs["method"] = pd.Categorical(runs.method, list(METHODS), ordered=True)
         if runs.method.isna().any():
             raise ValueError(f"{model}_main.csv has a method that is missing from METHODS")
@@ -47,7 +47,8 @@ def summarize(runs: pd.DataFrame) -> pd.DataFrame:
         "prompt_tokens": runs.groupby("method", observed=False).prompt_tokens.mean(),
         "cost_usd": runs.groupby("method", observed=False).cost_usd.mean(),
         "model_s": warm.groupby("method", observed=False).model_s.mean(),
-        "search_s": warm.groupby("method", observed=False).search_s.mean(),
+        # The open-source all-tools rows leave search time blank: no search ran.
+        "search_s": warm.groupby("method", observed=False).search_s.mean().fillna(0),
         "missed": wrong[~wrong.right_tool_shown].groupby("method", observed=False).size(),
         "confused": wrong[wrong.right_tool_shown].groupby("method", observed=False).size(),
     }).reindex(list(METHODS)).assign(total=lambda s: s.total.where(s.total > 0))
@@ -75,30 +76,23 @@ def name_in_bar(axis, y, name, strength, limit):
 
 
 def plot_paper(data: dict):
-    ours = data["sonnet"].groupby("method", observed=True).correct.mean()
-    sonnet = (ours[ALL_TOOLS], ours["RAG-MCP, 1 tool (paper's method)"])
-    fig, axis = plt.subplots(figsize=(11, 5))
-    for name, (before, after), color in (("Sonnet 5.5 (ours)", sonnet, ORANGE), ("qwen-max (paper)", PAPER, GRAY)):
-        axis.plot([0, 1], [before, after], color=color, linewidth=4, marker="o", markersize=11)
-        axis.text(-0.05, before, f"{name}  {before:.0%}", ha="right", va="center", weight="bold")
-    change = f"{(PAPER[1] - PAPER[0]) * 100:+.0f} points"
-    axis.text(1.05, PAPER[1], f"{PAPER[1]:.0%}  ({change})", va="center", weight="bold")
-    # The three 1-tool results are within a point of each other, so the open-source dots sit beside Sonnet's,
-    # and each dot gets its own label, joined by a thin line.
-    change = f"{(sonnet[1] - sonnet[0]) * 100:+.0f} points".replace("-", "−")
-    points = [(1, sonnet[1], ORANGE, f"{sonnet[1]:.0%}  Sonnet 5.5 ({change})", "bold", INK)]
-    for x, (model, (name, strength)) in zip((1.09, 1.18), list(MODELS.items())[1:]):
-        value = data[model].groupby("method", observed=True).correct.mean()["RAG-MCP, 1 tool (paper's method)"]
-        points.append((x, value, shade(ORANGE, strength), f"{value:.0%}  {name} (no all-tools run)", "normal", MUTED))
-    for (x, value, color, label, weight, text_color), height in zip(points, (0.08, 0, -0.08)):
-        axis.plot(x, value, "o", markersize=11, color=color, markeredgecolor=ORANGE, zorder=3)
-        axis.annotate(label, (x, value), (1.3, sonnet[1] + height), va="center", weight=weight, color=text_color,
-                      arrowprops={"arrowstyle": "-", "color": LIGHT, "shrinkA": 4, "shrinkB": 7,
-                                       "relpos": (0, 0.5)})
+    fig, axis = plt.subplots(figsize=(11, 5.5))
+    lines = [("qwen-max (paper)", PAPER, GRAY, INK)]
+    for model, (name, strength) in MODELS.items():
+        share = data[model].groupby("method", observed=True).correct.mean()
+        lines.append((name, (share[ALL_TOOLS], share["RAG-MCP, 1 tool (paper's method)"]), shade(ORANGE, strength),
+                      INK))
+    for (name, (before, after), color, _), left, right in zip(lines, spread([line[1][0] for line in lines]),
+                                                               spread([line[1][1] for line in lines])):
+        axis.plot([0, 1], [before, after], color=color, linewidth=4, marker="o", markersize=11,
+                  markeredgecolor=ORANGE if color != GRAY else GRAY)
+        axis.text(-0.05, left, f"{name}  {before:.0%}", ha="right", va="center", weight="bold")
+        change = f"{(after - before) * 100:+.0f} points".replace("-", "\u2212")
+        axis.text(1.05, right, f"{after:.0%}  {name} ({change})", va="center", weight="bold")
     axis.set_xticks([0, 1], ["Without RAG-MCP", "With RAG-MCP\n(1 tool shown)"])
-    axis.set(xlim=(-0.85, 2.4), ylim=(0, 1.08), yticks=[])
+    axis.set(xlim=(-0.85, 2.2), ylim=(0, 1.08), yticks=[])
     axis.spines[:].set_visible(False)
-    save(fig, "all_paper", "With 1 tool, all three of our models land near 63%",
+    save(fig, "all_paper", "With 1 tool, all three of our models fall to about 63%",
          "Queries where the model picked the right tool. Tasks, tools and scoring differ from the paper.")
 
 
@@ -134,7 +128,7 @@ def plot_tokens_and_cost(data: dict):
 
         bars(axis, data, limit, draw)
         axis.set_title(title, loc="left", size=13, color=MUTED)
-    save(fig, "all_tokens_and_cost", "RAG-MCP prompts are tiny next to the 159,020-token all-tools prompt",
+    save(fig, "all_tokens_and_cost", "RAG-MCP prompts are tiny next to the all-tools prompt",
          "Averages per query. Each model counts tokens with its own tokenizer, so compare within a model.")
 
 
